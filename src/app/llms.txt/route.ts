@@ -49,6 +49,8 @@ const SUMMARY: Record<string, string> = {
     "Building a 3D model of any machine you can take apart with Claude Opus 5.5 and Elvar's free teardown skill for Claude Code: the install, the reference picture, and all nine of his prompts word for word (machine and model, console, look, self-check, a page you drive, video with sound, publishing, a stress slider).",
   "/claude-3d-shorts":
     "Making 30-second Roblox-style 3D cartoon Shorts with Claude Code (or Codex) from one prompt that turns the chat into a cartoon studio: blocky toy people, an \"In this town\" story with a twist, a narrator, captions and music. The free prompt to copy, the 5-minute setup with a free ElevenLabs API key, two example videos, how to fix a video one change at a time, how to switch to another style from a reference video, and what it costs.",
+  "/magi-2-prompts":
+    "The seven prompts from Oleg's MAGI-2 tutorial on Higgsfield, word for word and in order: a product image of a protein tub from a logo, a first 5-second test video, a voiceover script with voice details, a rooftop gym scene in Dubai, an AI character, and the final 10-second three-shot video ad made in Cinema Studio with MAGI-2. With the settings and the credits each step cost.",
   "/viral-tweets":
     "Fourteen viral AI posts from X (late October 2026) as a feed, ranked by outlier score: how far each post beat what an account of its size usually gets. Full text, photos, video clips, quoted posts and the reply, repost, like and view counts.",
   "/claude-use-cases":

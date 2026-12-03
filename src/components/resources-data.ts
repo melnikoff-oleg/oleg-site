@@ -163,6 +163,13 @@ export const RESOURCES: Resource[] = [
     icon: Box,
   },
   {
+    slug: "magi-2-prompts",
+    title: "MAGI-2 Prompts for an AI Video Ad",
+    description:
+      "All 7 prompts from my Higgsfield tutorial: product image, first video, voiceover, scene, character and the final 10-second ad",
+    icon: Clapperboard,
+  },
+  {
     slug: "viral-tweets",
     title: "Viral AI Tweets",
     description:
