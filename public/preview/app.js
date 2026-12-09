@@ -1,7 +1,7 @@
-// Instagram page system: one page, six tabs. Everything comes from accounts/<account>/data/site.json.
+// InstaSystem: one page, five tabs. Everything comes from accounts/<account>/data/site.json.
 const Q = new URLSearchParams(location.search);
 const ACCOUNT = Q.get('account') || 'boundedo';
-const TABS = [['account', 'Account'], ['batches', 'Batches'], ['learned', 'What we learned'], ['competitors', 'Competitors'], ['money', 'Money'], ['how', 'How it works']];
+const TABS = [['account', 'Account'], ['batches', 'Batches'], ['learned', 'What we learned'], ['competitors', 'Competitors'], ['money', 'Money']];
 const SHARE = {
   '70': { tag: '70% · Proven', name: 'Proven', text: 'close to what already works' },
   '20': { tag: '20% · Next door', name: 'Next door', text: 'one step away from what works' },
@@ -19,14 +19,6 @@ const cap1 = (s) => s ? s[0].toUpperCase() + s.slice(1) : '';
 const xText = (x) => x == null ? '' : x >= 1.15 ? `${x >= 10 ? Math.round(x) : x}x our normal` : x <= 0.85 ? `${x}x our normal` : 'about our normal';
 const tag = (s) => `<span class="tag s${esc(s)}">${(SHARE[s] || SHARE.test).tag}</span>`;
 const PLAY = '<svg width="11" height="12" viewBox="0 0 11 12"><path d="M1 1l9 5-9 5z" fill="currentColor"/></svg>';
-const IC = {
-  search: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/>',
-  chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
-  plan: '<rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/>',
-  video: '<rect x="3" y="5" width="13" height="14" rx="3"/><path d="M16 10l5-3v10l-5-3z"/>',
-  loop: '<path d="M4 12a8 8 0 0114-5l2 2M20 12a8 8 0 01-14 5l-2-2"/><path d="M20 4v5h-5M4 20v-5h5"/>',
-};
-const icon = (k) => `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
 const frame = (video) => `<video src="${esc(video)}#t=0.5" preload="metadata" muted playsinline style="width:100%;height:100%;object-fit:cover"></video>`;   // no cover file: show a frame of the video
 const placeholder = (label, text) => `<div class="ph"><b>${esc(label)}</b>${esc(text || '')}</div>`;
 
@@ -44,9 +36,8 @@ async function load() {
     css.setProperty('--font', `"${font}"`);
     try { const f = new FontFace(font, `url(${font.replace(/\s+/g, '')}.ttf)`, { weight: '400 800' }); document.fonts.add(f); f.load().catch(() => {}); } catch (e) {}
   }
-  document.title = `${a.name} · Instagram page system`;
-  $('#brand-name').textContent = a.name;
-  $('#brand-sub').textContent = `@${a.instagram} · Instagram page system`;
+  document.title = `InstaSystem · ${a.name}`;
+  $('#brand-sub').textContent = `@${a.instagram}`;
   if (a.avatar) $('#brand-av').src = a.avatar; else $('#brand-av').remove();
   $('#tabs').innerHTML = TABS.map(([k, t]) => `<a href="#${k}" data-k="${k}">${t}</a>`).join('');
   route();
@@ -83,7 +74,7 @@ VIEW.account = () => {
     .concat(S.posts.map((x) => `<button class="tile" data-open="p|${x.code}">${x.cover ? `<img src="${esc(x.cover)}" alt="" loading="lazy">` : placeholder('Reel', x.hook)}<span class="plays">${PLAY}${short(x.plays)}</span></button>`)).join('');
   const asc = [...S.posts].sort((a, b) => a.date.localeCompare(b.date)), max = Math.max(1, ...asc.map((x) => x.plays));
   const bars = asc.map((x) => `<button class="${st.best && x.code === st.best.code ? 'best' : ''}" style="height:${Math.max(2, x.plays / max * 100)}%" title="${esc(day(x.date) + ' · ' + full(x.plays) + ' plays · ' + x.hook)}" data-open="p|${x.code}"></button>`).join('');
-  return `<div class="page-head"><h1>${esc(S.account.name)} on Instagram</h1><p>${esc(S.account.business || '')} Every reel on this page is made with AI.</p></div>
+  return `<div class="page-head"><h1>${esc(S.account.name)} on Instagram</h1></div>
   <section class="acct">
     <div class="phonecol">
       <div class="switch"><button class="${withNext ? '' : 'on'}" data-next="0">Live now</button><button class="${withNext ? 'on' : ''}" data-next="1" ${nb ? '' : 'disabled'}>Live + next batch</button></div>
@@ -97,19 +88,17 @@ VIEW.account = () => {
         <div class="ig-tabs"><span>${PLAY} Reels</span></div>
         <div class="grid3">${tiles}</div>
       </div>
-      <p class="small mute" style="margin-top:10px;text-align:center">${withNext && nb ? `${fresh.length} new videos from “${esc(nb.title)}” are on top.` : nb ? `Tap “Live + next batch” to see the page with the ${nb.videos.filter((v) => !v.live.length).length} new videos.` : 'No new batch is waiting right now.'}</p>
     </div>
     <div class="side">
       <div class="nums five">
-        <div class="num big"><span>Total plays</span><b>${short(st.total_plays)}</b><em>${full(st.total_plays)} plays on ${st.reels} reels</em></div>
+        <div class="num big"><span>Total plays</span><b>${short(st.total_plays)}</b><em>on ${st.reels} reels</em></div>
         <div class="num"><span>Best reel</span><b>${st.best ? short(st.best.plays) : '0'}</b><em>${st.best ? esc(cap1(st.best.hook)) : ''}</em></div>
-        <div class="num"><span>A normal reel gets</span><b>${short(st.median_plays)}</b><em>plays (the middle reel of the page)</em></div>
-        <div class="num"><span>Reels live</span><b>${st.reels}</b><em>all made with AI</em></div>
+        <div class="num"><span>A normal reel gets</span><b>${short(st.median_plays)}</b><em>plays</em></div>
+        <div class="num"><span>Reels live</span><b>${st.reels}</b></div>
         <div class="num"><span>Followers</span><b>${full(p.followersCount)}</b><em>@${esc(S.account.instagram)}</em></div>
       </div>
-      <div class="card chart"><h3>Plays per reel</h3><p class="small mute">One bar is one reel. Oldest on the left. Tap a bar to watch the reel.</p>
+      <div class="card chart"><h3>Plays per reel</h3>
         <div class="bars">${bars}</div><div class="axis"><span>${asc.length ? day(asc[0].date) : ''}</span><span>${asc.length ? day(asc[asc.length - 1].date) : ''}</span></div></div>
-      ${S.account.goal ? `<div class="card" style="margin-top:14px"><span class="lbl">The goal</span><p>${esc(S.account.goal)}</p></div>` : ''}
     </div>
   </section>`;
 };
@@ -133,7 +122,7 @@ function splitBar(b) {
 const OPEN = new Set();
 VIEW.batches = () => {
   if (!S.batches.length) return `<div class="page-head"><h1>Batches</h1><p>No batch yet.</p></div>`;
-  return `<div class="page-head"><h1>Batches</h1><p>We make videos in batches, about once a week. Each batch shows what we made, why we made it and what it cost.</p></div>` + S.batches.map((b, i) => {
+  return `<div class="page-head"><h1>Batches</h1></div>` + S.batches.map((b, i) => {
     const ins = b.insights || {}, c = b.cost, st = (b.status || '').toLowerCase();
     const all = i === 0 || OPEN.has(b.id) || b.videos.length <= 6, vids = all ? b.videos : b.videos.slice(0, 6);
     const col = (t, a) => `<div><h3>${t}</h3>${a && a.length ? `<ul>${a.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p class="small mute" style="margin-top:8px">Nothing noted for this batch.</p>'}</div>`;
@@ -161,17 +150,16 @@ VIEW.learned = () => {
   const groups = (title, note, rows, label) => {
     if (!rows || !rows.length) return '';
     const max = Math.max(1, ...rows.map((r) => r.median));
-    return `<div class="card"><h2>${title}</h2><p class="small mute" style="margin:4px 0 10px">${note}</p>${rows.map((r) => `<div class="hbar"><div>${label(r.name)}<small>${r.count} reel${r.count === 1 ? '' : 's'}</small></div><div class="track"><div style="width:${r.median / max * 100}%"></div></div><div class="v">${short(r.median)}<small>best ${short(r.best)}</small></div></div>`).join('')}</div>`;
+    return `<div class="card"><h2>${title}</h2><div style="height:8px"></div>${rows.map((r) => `<div class="hbar"><div>${label(r.name)}<small>${r.count} reel${r.count === 1 ? '' : 's'}</small></div><div class="track"><div style="width:${r.median / max * 100}%"></div></div><div class="v">${short(r.median)}<small>best ${short(r.best)}</small></div></div>`).join('')}</div>`;
   };
-  return `<div class="page-head"><h1>What we learned</h1><p>We look at our own numbers before every batch. More of what works, less of what does not.</p></div>
+  return `<div class="page-head"><h1>What we learned</h1></div>
   <div class="stack">
-    <div class="card"><h2>The method: play it like a slot machine</h2>
-      <p style="margin-top:8px;max-width:860px">The first ${lim} videos are a <b>wide test</b>. We try many different ideas: our best guess about the audience, plus ideas that went viral for competitors. After ${lim} posted videos we switch to <b>70 / 20 / 10</b>: 70% of new videos stay close to what already works, 20% are one step away, 10% are wild new ideas. It is like a row of slot machines: play more on the one that pays, and keep trying the others, because the next winner may be there.</p>
+    <div class="card"><h2>${n < lim ? 'Wide test' : '70 / 20 / 10'}</h2>
       <div class="path"><div style="width:${Math.min(100, n / lim * 100)}%"></div></div>
-      <p class="small"><b>${n} of ${lim} videos are live.</b> <span class="mute">${n < lim ? `This page is still in the wide test. ${lim - n} more to go.` : 'This page now runs on 70 / 20 / 10.'}</span></p></div>
+      <p class="small"><b>${n} of ${lim} videos are live.</b> <span class="mute">${n < lim ? 'Then 70 / 20 / 10.' : ''}</span></p></div>
     <div class="two">
-      <div class="card"><h2>Top 5 reels</h2><p class="small mute">A normal reel on this page gets ${full(st.median_plays)} plays.</p><ul class="rank">${ranked.slice(0, 5).map((p, i) => rankRow(p, i + 1)).join('')}</ul></div>
-      <div class="card"><h2>Bottom 5 reels</h2><p class="small mute">The weakest ones. We make less of these.</p><ul class="rank">${ranked.slice(-5).reverse().map((p, i) => rankRow(p, ranked.length - i)).join('')}</ul></div>
+      <div class="card"><h2>Top 5 reels</h2><ul class="rank">${ranked.slice(0, 5).map((p, i) => rankRow(p, i + 1)).join('')}</ul></div>
+      <div class="card"><h2>Bottom 5 reels</h2><ul class="rank">${ranked.slice(-5).reverse().map((p, i) => rankRow(p, ranked.length - i)).join('')}</ul></div>
     </div>
     <div class="two">
       ${groups('3D cartoon or realistic?', 'Plays of a normal reel of each look.', L.by_format, (k) => esc(k === '3D' ? '3D cartoon' : cap1(k)))}
@@ -185,11 +173,10 @@ VIEW.learned = () => {
 VIEW.competitors = () => {
   const m = S.outliers_meta || {};
   if (!S.outliers.length) return `<div class="page-head"><h1>Competitors</h1><p>No competitor research yet. It shows up here after the next scrape.</p></div>`;
-  return `<div class="page-head"><h1>Competitors</h1><p>Reels from other pages that got far more plays than is normal for them. We study these and make our own version.${m.scraped ? ` Last check: ${day(m.scraped)}, ${full(m.reels_read)} reels read, cost ${usd(m.usd)}.` : ''}</p></div>
+  return `<div class="page-head"><h1>Competitors</h1></div>
   <div class="comps">${S.outliers.map((r) => `<div class="vc"><a class="thumb" href="${esc(r.url)}" target="_blank" rel="noopener" title="${esc((r.caption || '').slice(0, 200))}">
     ${r.cover ? `<img src="${esc(r.cover)}" alt="" loading="lazy">` : placeholder('Reel', '')}<span class="score">${r.score >= 10 ? Math.round(r.score) : r.score}x</span><span class="vw">${EYE}${short(r.plays)}</span></a>
-    <div class="meta"><b>@${esc(r.account)}</b><div class="row"><span class="chip">${r.score >= 10 ? Math.round(r.score) : r.score}x ${r.source === 'keyword search' ? 'the normal' : 'their normal'}</span><span class="chip">${day(r.date)}</span></div></div></div>`).join('')}</div>
-  <p class="small mute" style="margin-top:16px">“Their normal” = the middle reel of that account. “The normal” = the middle reel of the same Instagram search, for pages we do not follow yet.</p>`;
+    <div class="meta"><b>@${esc(r.account)}</b><div class="row"><span class="chip">${r.score >= 10 ? Math.round(r.score) : r.score}x ${r.source === 'keyword search' ? 'the normal' : 'their normal'}</span><span class="chip">${day(r.date)}</span></div></div></div>`).join('')}</div>`;
 };
 
 VIEW.money = () => {
@@ -197,51 +184,27 @@ VIEW.money = () => {
   const priced = S.batches.filter((b) => b.cost.per_video != null), order = ['Video clips', 'Voice', 'Music', 'Research', 'Other'];
   const cats = order.filter((k) => M.categories[k]).map((k) => [k, M.categories[k]]), cmax = Math.max(1, ...cats.map(([, c]) => c.usd));
   const loose = M.research.filter((r) => !r.in_batch);
-  return `<div class="page-head"><h1>Money</h1><p>Every dollar this page has cost, in plain numbers. If a cost was not written down, we say “not tracked”. We never show it as zero.</p></div>
+  return `<div class="page-head"><h1>Money</h1></div>
   <div class="stack">
     <div class="nums">
-      <div class="num big"><span>Total spent (tracked)</span><b>${usd(M.total_usd)}</b><em>${M.videos_priced} AI videos with tracked cost, plus research</em></div>
-      <div class="num"><span>One AI video costs about</span><b>${usd(M.avg_video_usd)}</b><em>${M.videos_priced ? `average of the ${M.videos_priced} videos with tracked cost` : ''}</em></div>
-      <div class="num"><span>One batch costs about</span><b>${priced.length ? usd(priced.reduce((s, b) => s + b.cost.usd, 0) / priced.length) : usd(null)}</b><em>${priced.length ? `average of ${priced.length} tracked batch${priced.length === 1 ? '' : 'es'}` : ''}</em></div>
-      <div class="num"><span>Research so far</span><b>${M.categories.Research && M.categories.Research.tracked ? usd(M.categories.Research.usd) : usd(null)}</b><em>reading Instagram: our numbers and the competitors</em></div>
+      <div class="num big"><span>Total spent (tracked)</span><b>${usd(M.total_usd)}</b><em>${M.videos_priced} videos + research</em></div>
+      <div class="num"><span>One AI video costs about</span><b>${usd(M.avg_video_usd)}</b></div>
+      <div class="num"><span>One batch costs about</span><b>${priced.length ? usd(priced.reduce((s, b) => s + b.cost.usd, 0) / priced.length) : usd(null)}</b></div>
+      <div class="num"><span>Research so far</span><b>${M.categories.Research && M.categories.Research.tracked ? usd(M.categories.Research.usd) : usd(null)}</b></div>
     </div>
     <div class="card"><h2>Cost per batch</h2><div class="tbl"><table><tr><th>Batch</th><th>Videos</th><th class="mb" style="width:28%"></th><th class="r">Batch cost</th><th class="r">Per video</th></tr>
       ${bs.map((b) => `<tr><td><a href="#batches" data-goto="${esc(b.id)}">${esc(b.title)}</a><div class="small mute">${day(b.date)}</div></td><td>${b.videos.length}</td><td class="mb"><div class="mbar"><div style="width:${(b.cost.usd || 0) / max * 100}%"></div></div></td>
         <td class="r"><b style="font-weight:600">${usd(b.cost.usd)}</b>${b.cost.usd != null && b.cost.partial ? '<div class="small mute">+ parts not tracked</div>' : ''}</td><td class="r">${usd(b.cost.per_video)}</td></tr>`).join('')}
       ${loose.map((r) => `<tr><td>${esc(r.what)}<div class="small mute">${day(r.date)} · not in a batch yet</div></td><td></td><td class="mb"><div class="mbar"><div style="width:${r.usd / max * 100}%"></div></div></td><td class="r"><b style="font-weight:600">${usd(r.usd)}</b></td><td class="r"></td></tr>`).join('')}
-      <tr><td><b style="font-weight:600">Total</b></td><td>${M.videos_total}</td><td class="mb"></td><td class="r"><b style="font-weight:600">${usd(M.total_usd)}</b></td><td class="r"></td></tr></table></div>
-      ${M.batches_untracked ? `<p class="small mute" style="margin-top:12px">The 3D cartoon batches were made with code, not with Higgsfield, and their voice and music cost was not written down. So they show “not tracked”.</p>` : ''}</div>
+      <tr><td><b style="font-weight:600">Total</b></td><td>${M.videos_total}</td><td class="mb"></td><td class="r"><b style="font-weight:600">${usd(M.total_usd)}</b></td><td class="r"></td></tr></table></div></div>
     <div class="two">
-      <div class="card"><h2>Where the money went</h2><div style="margin-top:8px">${cats.map(([k, c]) => `<div class="hbar"><div>${k}</div><div class="track"><div style="width:${c.usd / cmax * 100}%"></div></div><div class="v">${c.tracked ? usd(c.usd) : usd(null)}<small>${c.untracked ? (c.tracked ? 'some not tracked' : '&nbsp;') : '&nbsp;'}</small></div></div>`).join('')}</div>
-        <p class="small mute" style="margin-top:10px">Video clips = AI footage from Higgsfield. Research = reading Instagram with Apify.</p></div>
+      <div class="card"><h2>Where the money went</h2><div style="margin-top:8px">${cats.map(([k, c]) => `<div class="hbar"><div>${k}</div><div class="track"><div style="width:${c.usd / cmax * 100}%"></div></div><div class="v">${c.tracked ? usd(c.usd) : usd(null)}<small>${c.untracked ? (c.tracked ? 'some not tracked' : '&nbsp;') : '&nbsp;'}</small></div></div>`).join('')}</div></div>
       <div class="card"><h2>Credits to dollars</h2>
-        <div class="rate" style="margin-top:10px"><div class="eq">1 credit = $${hf.usd_per_credit ?? '?'}</div>${hf.pack_usd ? `<div class="small mute">$${hf.pack_usd} / ${full(hf.pack_credits)} credits<br>checked ${day(hf.checked)}</div>` : ''}</div>
-        <p style="margin-top:12px">${esc(hf.explain || '')}</p>
-        <p class="small mute" style="margin-top:8px">Example: a video that used 57 credits cost 57 x $${hf.usd_per_credit} = $${(57 * (hf.usd_per_credit || 0)).toFixed(2)}.</p></div>
+        <div class="rate" style="margin-top:10px"><div class="eq">1 credit = $${hf.usd_per_credit ?? '?'}</div>${hf.pack_usd ? `<div class="small mute">$${hf.pack_usd} / ${full(hf.pack_credits)} credits<br>checked ${day(hf.checked)}</div>` : ''}</div></div>
     </div>
     ${S.batches.filter((b) => b.cost.lines.length).map((b) => `<div class="card"><h3>${esc(b.title)}</h3><div class="tbl"><table><tr><th>What</th><th>Tool</th><th class="r">Credits</th><th class="r">Dollars</th></tr>
       ${b.cost.lines.map((l) => `<tr><td>${esc(l.what)}</td><td>${esc(l.tool || '')}</td><td class="r">${l.credits != null ? full(l.credits) : ''}</td><td class="r">${usd(l.usd)}</td></tr>`).join('')}</table></div>
       ${b.cost.note ? `<p class="small mute" style="margin-top:10px">${esc(b.cost.note)}</p>` : ''}</div>`).join('')}
-  </div>`;
-};
-
-VIEW.how = () => {
-  const a = S.account, br = a.brand || {}, steps = [
-    ['search', 'Look at competitors', 'A tool called Apify reads the reels of pages like ours and finds the ones that blew up. It costs about $1 to $5.'],
-    ['chart', 'Read our own numbers', 'Which of our reels got the most plays? Which got the least? We write down what we see.'],
-    ['plan', 'Plan the batch', `First ${S.learn.test_until} videos: a wide test of many ideas. After that: 70% proven, 20% next door, 10% wild.`],
-    ['video', 'Make the videos', 'Higgsfield makes the video, the voice and the music with AI, in the look of the brand. Nobody films anything.'],
-    ['loop', 'Review, post, repeat', 'We check every video on this page, post them, wait a few days and start again.']];
-  return `<div class="page-head"><h1>How it works</h1><p>One loop, about once a week. Five steps.</p></div>
-  <div class="steps">${steps.map(([ic, t, d], i) => `<div class="step"><div class="ic">${icon(ic)}</div><div class="k">Step ${i + 1}</div><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>
-  <div class="two" style="margin-top:18px">
-    <div class="card"><h2>The brand style</h2><p class="small mute">Every video and this page use the same colors and font.</p>
-      <div class="sw">${Object.entries(br.colors || {}).map(([k, v]) => `<div><i style="background:${esc(v)}"></i><span><b style="font-weight:600">${esc(cap1(k))}</b><br>${esc(v)}</span></div>`).join('')}</div>
-      ${br.font ? `<div style="margin-top:18px"><span class="lbl">Font</span><div class="fontdemo">${esc(br.font)}</div></div>` : ''}
-      ${br.look ? `<div style="margin-top:16px"><span class="lbl">The look</span><p>${esc(br.look)}</p></div>` : ''}</div>
-    <div class="card"><h2>The business</h2><p style="margin-top:8px">${esc(a.business || '')}</p>
-      ${a.goal ? `<div style="margin-top:14px"><span class="lbl">The goal</span><p>${esc(a.goal)}</p></div>` : ''}
-      ${(a.competitors || []).length ? `<div style="margin-top:14px"><span class="lbl">Pages we watch</span><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:4px">${a.competitors.map((c) => `<a class="chip" href="https://www.instagram.com/${esc(c)}/" target="_blank" rel="noopener">@${esc(c)}</a>`).join('')}</div></div>` : ''}</div>
   </div>`;
 };
 
