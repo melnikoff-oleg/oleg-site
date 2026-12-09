@@ -1,0 +1,4231 @@
+{
+ "generated": "2026-12-09T12:45:15",
+ "account": {
+  "name": "Bounded",
+  "instagram": "boundedo",
+  "business": "Bounded is a phone app that counts your days in every country and every US state, by itself.",
+  "site": "bounded.app",
+  "goal": "More app downloads from travelers (Schengen 90/180) and from US people who split their year between states.",
+  "brand": {
+   "colors": {
+    "blue": "#0091ff",
+    "red": "#ff4245",
+    "navy": "#040a18",
+    "white": "#ffffff"
+   },
+   "font": "Rethink Sans",
+   "look": "Premium travel: quiet-luxury clothes, silver suitcase, bright clean light."
+  },
+  "media_root": "../../accounts/bounded/boundedo",
+  "competitors": [
+   "charbelac_official",
+   "frankonmoney",
+   "karltondennis",
+   "thefactile",
+   "miquel_girones",
+   "jamal__hansen",
+   "realisamays",
+   "blessfulness4",
+   "amelietravelss",
+   "protect.yourwealth",
+   "ndainternet"
+  ],
+  "keywords": [
+   "overstay visa",
+   "schengen 90 days",
+   "border control passport",
+   "tax residency days",
+   "airport travel rule"
+  ],
+  "id": "boundedo",
+  "avatar": "/preview/m/0905cae7ae58.jpg"
+ },
+ "profile": {
+  "username": "boundedo",
+  "fullName": "Bounded App",
+  "biography": "🌍 Every country counts your days\n👉🏼 Bounded counts them for you\n✨ Trusted by 85K+ travelers",
+  "externalUrl": "http://bounded.app/download/ig/boundedo",
+  "followersCount": 260,
+  "followsCount": 2,
+  "postsCount": 12,
+  "verified": false
+ },
+ "pricing": {
+  "higgsfield": {
+   "usd_per_credit": 0.0556,
+   "pack_credits": 1000,
+   "pack_usd": 55.56,
+   "checked": "2026-12-09",
+   "explain": "Higgsfield sells credits. The 1,000-credit top-up pack costs $55.56, so 1 credit = $55.56 / 1,000 = $0.0556. Every video clip, picture and sound we make costs credits. We turn them into dollars with this rate."
+  },
+  "apify": {
+   "explain": "Apify reads Instagram for us (our own numbers and the competitors). It bills in dollars, so we show its bill as it is."
+  }
+ },
+ "posts": [
+  {
+   "code": "DgsHm_EN6PJ",
+   "url": "https://www.instagram.com/reel/DgsHm_EN6PJ/",
+   "date": "2026-12-08",
+   "caption": "one day late leaving america?\n\n#travel #usa #esta",
+   "seconds": 54,
+   "plays": 2179,
+   "likes": 36,
+   "comments": 0,
+   "shares": 1,
+   "saves": 3,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/07f61ae46812.jpg",
+   "hook": "one day late leaving america?",
+   "x": 0.8,
+   "video": "/preview/m/22a469e60ea3.mp4",
+   "folder": "47_overstay_america_real_gate",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"overstay in America by one day\" got 40,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: the gate turns from green to red. Ending: 8 seconds.",
+   "title": "America, realistic: the gate",
+   "format": "realistic",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgsH1wkNd7z",
+   "url": "https://www.instagram.com/reel/DgsH1wkNd7z/",
+   "date": "2026-12-08",
+   "caption": "overstay the usa by one day. then what?\n\n#usa #visa #travel",
+   "seconds": 50,
+   "plays": 12188,
+   "likes": 333,
+   "comments": 6,
+   "shares": 14,
+   "saves": 41,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/6f07a57f4cc7.jpg",
+   "hook": "overstay the usa by one day. then what?",
+   "x": 4.6,
+   "video": "/preview/m/40d6527f9ff8.mp4",
+   "folder": "46_overstay_america_real_alarm",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"overstay in America by one day\" got 40,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: a red alarm light at the gate. Ending: 5 seconds.",
+   "title": "America, realistic: red alarm",
+   "format": "realistic",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgsIcPstWN0",
+   "url": "https://www.instagram.com/reel/DgsIcPstWN0/",
+   "date": "2026-12-08",
+   "caption": "what if you overstay china by one day?\n\n#travel #china #visa",
+   "seconds": 45,
+   "plays": 2213,
+   "likes": 43,
+   "comments": 1,
+   "shares": 18,
+   "saves": 9,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/978c15259d61.jpg",
+   "hook": "what if you overstay china by one day?",
+   "x": 0.8,
+   "video": "/preview/m/81b2bc8b3f2f.mp4",
+   "folder": "37_overstay_china",
+   "batch_id": "2026-11-30",
+   "batch_title": "Batch 4: twenty videos, half for US people",
+   "share": "70",
+   "why": "The four \"overstay by one day\" reels were our top four, about 10 times the rest. Same question, new place.",
+   "title": "Overstay china",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "Dgptb_6NTjp",
+   "url": "https://www.instagram.com/reel/Dgptb_6NTjp/",
+   "date": "2026-12-07",
+   "caption": "the price of one extra day in the usa\n\n#usa #travel #expat",
+   "seconds": 63,
+   "plays": 2459,
+   "likes": 26,
+   "comments": 0,
+   "shares": 4,
+   "saves": 3,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/10ba176f4274.jpg",
+   "hook": "the price of one extra day in the usa",
+   "x": 0.9,
+   "video": "/preview/m/6b43f088c888.mp4",
+   "folder": "50_overstay_america_real_run",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"overstay in America by one day\" got 40,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: he runs through the airport. Ending: 18 seconds with social proof.",
+   "title": "America, realistic: airport run",
+   "format": "realistic",
+   "matched_by": "code"
+  },
+  {
+   "code": "Dgpt0eqNxNF",
+   "url": "https://www.instagram.com/reel/Dgpt0eqNxNF/",
+   "date": "2026-12-07",
+   "caption": "stayed in america one day too long?\n\n#visa #travel #america",
+   "seconds": 60,
+   "plays": 1957,
+   "likes": 31,
+   "comments": 1,
+   "shares": 4,
+   "saves": 2,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/ecb5571938e5.jpg",
+   "hook": "stayed in america one day too long?",
+   "x": 0.7,
+   "video": "/preview/m/446c343d355e.mp4",
+   "folder": "48_overstay_america_real_street",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"overstay in America by one day\" got 40,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: he looks at his watch and runs. Ending: 15 seconds.",
+   "title": "America, realistic: the street",
+   "format": "realistic",
+   "matched_by": "code"
+  },
+  {
+   "code": "Dgpt_9zghZp",
+   "url": "https://www.instagram.com/reel/Dgpt_9zghZp/",
+   "date": "2026-12-07",
+   "caption": "american abroad flies home a day early?\n\n#taxes #expat #usa",
+   "seconds": 52,
+   "plays": 7676,
+   "likes": 95,
+   "comments": 0,
+   "shares": 15,
+   "saves": 30,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/318366a7c26d.jpg",
+   "hook": "american abroad flies home a day early?",
+   "x": 2.9,
+   "video": "/preview/m/003cca6a8c4c.mp4",
+   "folder": "38_american_abroad_330",
+   "batch_id": "2026-11-30",
+   "batch_title": "Batch 4: twenty videos, half for US people",
+   "share": "70",
+   "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+   "title": "American abroad 330",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgptpO_NijB",
+   "url": "https://www.instagram.com/reel/DgptpO_NijB/",
+   "date": "2026-12-07",
+   "caption": "your us visa can die in one day\n\n#usvisa #travel #usa",
+   "seconds": 58,
+   "plays": 2833,
+   "likes": 71,
+   "comments": 1,
+   "shares": 1,
+   "saves": 19,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/44ce0a8cae46.jpg",
+   "hook": "your us visa can die in one day",
+   "x": 1.1,
+   "video": "/preview/m/e49b744e1e06.mp4",
+   "folder": "49_overstay_america_real_bed",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"overstay in America by one day\" got 40,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: he wakes up in a hotel bed. Ending: 13 seconds with social proof.",
+   "title": "America, realistic: hotel bed",
+   "format": "realistic",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgptLaLNDQP",
+   "url": "https://www.instagram.com/reel/DgptLaLNDQP/",
+   "date": "2026-12-07",
+   "caption": "one day too long in america. now what?\n\n#travel #usa #visa",
+   "seconds": 55,
+   "plays": 1707,
+   "likes": 23,
+   "comments": 0,
+   "shares": 0,
+   "saves": 3,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/6d02fa92b5c0.jpg",
+   "hook": "one day too long in america. now what?",
+   "x": 0.6,
+   "video": null,
+   "folder": "51_overstay_america_3d_cta_early",
+   "batch_id": "2026-12-06",
+   "batch_title": "Three 3D tests: the app in the middle",
+   "share": "test",
+   "why": "The same America story in 3D, with the app shown in the middle of the video and a short reminder at the end. A test of where to put the call to action. Here the app part runs from second 20 to 31.",
+   "title": "America in 3D: app early",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgmPNGtNkRk",
+   "url": "https://www.instagram.com/reel/DgmPNGtNkRk/",
+   "date": "2026-12-06",
+   "caption": "think you left new york? prove it.\n\n#newyork #florida #taxes",
+   "seconds": 55,
+   "plays": 4778,
+   "likes": 111,
+   "comments": 0,
+   "shares": 3,
+   "saves": 16,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/899b2b3a0b4d.jpg",
+   "hook": "think you left new york? prove it.",
+   "x": 1.8,
+   "video": "/preview/m/20d6324c2b59.mp4",
+   "folder": "45_florida_proof_real_folder",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"you moved to Florida? prove it.\" got 24,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: a folder lands on the desk.",
+   "title": "Florida, realistic: the folder",
+   "format": "realistic",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgmkfNKNdV_",
+   "url": "https://www.instagram.com/reel/DgmkfNKNdV_/",
+   "date": "2026-12-06",
+   "caption": "one day late in the usa: $20,000?\n\n#visa #usa #travel",
+   "seconds": 61,
+   "plays": 1634,
+   "likes": 15,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/f792e2228798.jpg",
+   "hook": "one day late in the usa: $20,000?",
+   "x": 0.6,
+   "video": null,
+   "folder": "53_overstay_america_3d_cta_proof",
+   "batch_id": "2026-12-06",
+   "batch_title": "Three 3D tests: the app in the middle",
+   "share": "test",
+   "why": "The same America story in 3D, with the app shown in the middle of the video and a short reminder at the end. A test of where to put the call to action. It opens on the $20,000 deposit and shows 85,000 travelers from second 27 to 40.",
+   "title": "America in 3D: app with social proof",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgmPBM1to8M",
+   "url": "https://www.instagram.com/reel/DgmPBM1to8M/",
+   "date": "2026-12-06",
+   "caption": "you moved to florida. new york still wants proof.\n\n#florida #newyork #taxes",
+   "seconds": 54,
+   "plays": 1869,
+   "likes": 34,
+   "comments": 0,
+   "shares": 1,
+   "saves": 2,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/98f34bcc4a96.jpg",
+   "hook": "you moved to florida. new york still wants proof.",
+   "x": 0.7,
+   "video": "/preview/m/301ca1d771a7.mp4",
+   "folder": "44_florida_proof_real_champagne",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"you moved to Florida? prove it.\" got 24,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: champagne.",
+   "title": "Florida, realistic: champagne",
+   "format": "realistic",
+   "matched_by": "code"
+  },
+  {
+   "code": "Dgmksw-Nz-l",
+   "url": "https://www.instagram.com/reel/Dgmksw-Nz-l/",
+   "date": "2026-12-06",
+   "caption": "one extra day in america kills a visa\n\n#usa #visa #travel",
+   "seconds": 62,
+   "plays": 2025,
+   "likes": 34,
+   "comments": 0,
+   "shares": 1,
+   "saves": 8,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/fb738d7e5691.jpg",
+   "hook": "one extra day in america kills a visa",
+   "x": 0.8,
+   "video": null,
+   "folder": "52_overstay_america_3d_cta_steps",
+   "batch_id": "2026-12-06",
+   "batch_title": "Three 3D tests: the app in the middle",
+   "share": "test",
+   "why": "The same America story in 3D, with the app shown in the middle of the video and a short reminder at the end. A test of where to put the call to action. Here the app is shown in three steps, from second 21 to 38.",
+   "title": "America in 3D: app in three steps",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgjW3aUCw8D",
+   "url": "https://www.instagram.com/reel/DgjW3aUCw8D/",
+   "date": "2026-12-05",
+   "caption": "apply for us citizenship one day early?\n\n#citizenship #usa #immigration",
+   "seconds": 55,
+   "plays": 6456,
+   "likes": 88,
+   "comments": 0,
+   "shares": 19,
+   "saves": 48,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/9d27a39be946.jpg",
+   "hook": "apply for us citizenship one day early?",
+   "x": 2.4,
+   "video": null,
+   "folder": "42_citizenship_days",
+   "batch_id": "2026-11-30",
+   "batch_title": "Batch 4: twenty videos, half for US people",
+   "share": "70",
+   "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+   "title": "Citizenship days",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgjXG6FCNuQ",
+   "url": "https://www.instagram.com/reel/DgjXG6FCNuQ/",
+   "date": "2026-12-05",
+   "caption": "an american overstays europe by one day?\n\n#travel #europe #visa",
+   "seconds": 54,
+   "plays": 6692,
+   "likes": 75,
+   "comments": 3,
+   "shares": 6,
+   "saves": 22,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/407a5e973600.jpg",
+   "hook": "an american overstays europe by one day?",
+   "x": 2.5,
+   "video": "/preview/m/d6072b0a7e1b.mp4",
+   "folder": "39_american_overstays_europe",
+   "batch_id": "2026-11-30",
+   "batch_title": "Batch 4: twenty videos, half for US people",
+   "share": "70",
+   "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+   "title": "American overstays europe",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "Dgj1osxtMLi",
+   "url": "https://www.instagram.com/reel/Dgj1osxtMLi/",
+   "date": "2026-12-05",
+   "caption": "what if you overstay europe by one day?\n\n#travel #europe #visa",
+   "seconds": 59,
+   "plays": 2225,
+   "likes": 40,
+   "comments": 1,
+   "shares": 2,
+   "saves": 5,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/611e240d6498.jpg",
+   "hook": "what if you overstay europe by one day?",
+   "x": 0.8,
+   "video": "/preview/m/bbc8de766e28.mp4",
+   "folder": "40_overstay_one_day_real",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"overstay in Europe by one day\" got 98,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. Two versions went live.",
+   "title": "Overstay in Europe by one day (realistic)",
+   "format": "realistic",
+   "matched_by": "caption"
+  },
+  {
+   "code": "DgkuOz0NBsY",
+   "url": "https://www.instagram.com/reel/DgkuOz0NBsY/",
+   "date": "2026-12-05",
+   "caption": "what if you overstay japan by one day?\n\n#travel #japan #visa",
+   "seconds": 57,
+   "plays": 1662,
+   "likes": 24,
+   "comments": 1,
+   "shares": 2,
+   "saves": 7,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/ee2c47ed3d99.jpg",
+   "hook": "what if you overstay japan by one day?",
+   "x": 0.6,
+   "video": "/preview/m/febe29dd9c99.mp4",
+   "folder": "41_overstay_japan_real_walk",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"overstay in Japan by one day\" got 65,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: he walks.",
+   "title": "Japan, realistic: he walks",
+   "format": "realistic",
+   "matched_by": "code"
+  },
+  {
+   "code": "Dgkud7ANgPX",
+   "url": "https://www.instagram.com/reel/Dgkud7ANgPX/",
+   "date": "2026-12-05",
+   "caption": "one day too long in japan. what happens?\n\n#japan #traveltips #visa",
+   "seconds": 57,
+   "plays": 2227,
+   "likes": 24,
+   "comments": 1,
+   "shares": 1,
+   "saves": 9,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/4a2e94705a5c.jpg",
+   "hook": "one day too long in japan. what happens?",
+   "x": 0.8,
+   "video": "/preview/m/5d055e67fae1.mp4",
+   "folder": "42_overstay_japan_real_stamp",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"overstay in Japan by one day\" got 65,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: the passport stamp.",
+   "title": "Japan, realistic: the stamp",
+   "format": "realistic",
+   "matched_by": "code"
+  },
+  {
+   "code": "Dgj5D9YtgAp",
+   "url": "https://www.instagram.com/reel/Dgj5D9YtgAp/",
+   "date": "2026-12-05",
+   "caption": "what if you overstay europe by one day?\n\n#travel #europe #visa",
+   "seconds": 56,
+   "plays": 2275,
+   "likes": 27,
+   "comments": 1,
+   "shares": 3,
+   "saves": 6,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/1d587d777015.jpg",
+   "hook": "what if you overstay europe by one day?",
+   "x": 0.9,
+   "video": "/preview/m/bbc8de766e28.mp4",
+   "folder": "40_overstay_one_day_real",
+   "batch_id": "2026-12-05",
+   "batch_title": "Realistic batch: our best reels with real-looking footage",
+   "share": "test",
+   "why": "Our 3D reel \"overstay in Europe by one day\" got 98,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. Two versions went live.",
+   "title": "Overstay in Europe by one day (realistic)",
+   "format": "realistic",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgjWpa0CRLI",
+   "url": "https://www.instagram.com/reel/DgjWpa0CRLI/",
+   "date": "2026-12-05",
+   "caption": "a ship with 165 homes that never stops?\n\n#travel #cruise #taxes",
+   "seconds": 56,
+   "plays": 1729,
+   "likes": 15,
+   "comments": 1,
+   "shares": 0,
+   "saves": 0,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/4aec853d91b0.jpg",
+   "hook": "a ship with 165 homes that never stops?",
+   "x": 0.7,
+   "video": null,
+   "folder": "41_ship_never_stops",
+   "batch_id": "2026-11-30",
+   "batch_title": "Batch 4: twenty videos, half for US people",
+   "share": "10",
+   "why": "A wild test: a story far from our winner, to see if a new kind of video can work.",
+   "title": "Ship never stops",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DghuERjN_Li",
+   "url": "https://www.instagram.com/reel/DghuERjN_Li/",
+   "date": "2026-12-04",
+   "caption": "you moved to florida? prove it.\n\n#newyork #taxes #florida",
+   "seconds": 52,
+   "plays": 23972,
+   "likes": 388,
+   "comments": 7,
+   "shares": 31,
+   "saves": 58,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/b1469eecd702.jpg",
+   "hook": "you moved to florida? prove it.",
+   "x": 9.1,
+   "video": null,
+   "folder": "40_florida_duel",
+   "batch_id": "2026-11-30",
+   "batch_title": "Batch 4: twenty videos, half for US people",
+   "share": "20",
+   "why": "A step away from the winner: the same audience, a new shape of video.",
+   "title": "Florida duel",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DghFCOYtq9Q",
+   "url": "https://www.instagram.com/reel/DghFCOYtq9Q/",
+   "date": "2026-12-04",
+   "caption": "fly home on day 90? you do europe wrong\n\n#travel #europe #visa",
+   "seconds": 53,
+   "plays": 2194,
+   "likes": 35,
+   "comments": 3,
+   "shares": 2,
+   "saves": 14,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/976f701d97cf.jpg",
+   "hook": "fly home on day 90? you do europe wrong",
+   "x": 0.8,
+   "video": null,
+   "folder": "36_year_in_europe",
+   "batch_id": "2026-11-30",
+   "batch_title": "Batch 4: twenty videos, half for US people",
+   "share": "20",
+   "why": "A step away from the winner: the same audience, a new shape of video.",
+   "title": "Year in europe",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgelxNrNo2L",
+   "url": "https://www.instagram.com/reel/DgelxNrNo2L/",
+   "date": "2026-12-03",
+   "caption": "what if you overstay australia by 1 day?\n\n#travel #australia #visa",
+   "seconds": 48,
+   "plays": 14284,
+   "likes": 202,
+   "comments": 1,
+   "shares": 59,
+   "saves": 40,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/274bada389a2.jpg",
+   "hook": "what if you overstay australia by 1 day?",
+   "x": 5.4,
+   "video": null,
+   "folder": "33_overstay_australia",
+   "batch_id": "2026-11-30",
+   "batch_title": "Batch 4: twenty videos, half for US people",
+   "share": "70",
+   "why": "The four \"overstay by one day\" reels were our top four, about 10 times the rest. Same question, new place.",
+   "title": "Overstay australia",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgaWg1oggjK",
+   "url": "https://www.instagram.com/reel/DgaWg1oggjK/",
+   "date": "2026-12-01",
+   "caption": "what if you overstay mexico by one day?\n\n#travel #mexico #visa",
+   "seconds": 50,
+   "plays": 16757,
+   "likes": 473,
+   "comments": 9,
+   "shares": 54,
+   "saves": 74,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/c697d2bf2dc1.jpg",
+   "hook": "what if you overstay mexico by one day?",
+   "x": 6.3,
+   "video": null,
+   "folder": "27_overstay_mexico",
+   "batch_id": "2026-11-30",
+   "batch_title": "Batch 4: twenty videos, half for US people",
+   "share": "70",
+   "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+   "title": "Overstay mexico",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgZMW4VgUt1",
+   "url": "https://www.instagram.com/reel/DgZMW4VgUt1/",
+   "date": "2026-12-01",
+   "caption": "what if you overstay korea by one day?\n\n#travel #korea #visa",
+   "seconds": 45,
+   "plays": 27365,
+   "likes": 694,
+   "comments": 12,
+   "shares": 160,
+   "saves": 159,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/c3c50f5cf0a8.jpg",
+   "hook": "what if you overstay korea by one day?",
+   "x": 10.3,
+   "video": null,
+   "folder": "25_overstay_korea",
+   "batch_id": "2026-11-30",
+   "batch_title": "Batch 4: twenty videos, half for US people",
+   "share": "70",
+   "why": "The four \"overstay by one day\" reels were our top four, about 10 times the rest. Same question, new place.",
+   "title": "Overstay korea",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgT9OtnohgG",
+   "url": "https://www.instagram.com/reel/DgT9OtnohgG/",
+   "date": "2026-11-29",
+   "caption": "what if you overstay japan by one day?\n\n#travel #japan #visa",
+   "seconds": 48,
+   "plays": 75733,
+   "likes": 2525,
+   "comments": 35,
+   "shares": 422,
+   "saves": 493,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/16e16371002a.jpg",
+   "hook": "what if you overstay japan by one day?",
+   "x": 28.6,
+   "video": null,
+   "folder": "14_overstay_japan",
+   "batch_id": "2026-11-26",
+   "batch_title": "Batch 3: ten videos built on the winner",
+   "share": "70",
+   "why": "Our reel \"overstay in Europe by one day\" got 88,000 plays, 39 times more than the others. This video stays close to it: the same kind of question with a new place or a new slip.",
+   "title": "Overstay japan",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgRcHpuPi0S",
+   "url": "https://www.instagram.com/reel/DgRcHpuPi0S/",
+   "date": "2026-11-28",
+   "caption": "what if you overstay britain by one day?\n\n#travel #uk #visa",
+   "seconds": 50,
+   "plays": 12876,
+   "likes": 211,
+   "comments": 3,
+   "shares": 92,
+   "saves": 97,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/186fddaf49a7.jpg",
+   "hook": "what if you overstay britain by one day?",
+   "x": 4.9,
+   "video": null,
+   "folder": "19_overstay_britain",
+   "batch_id": "2026-11-26",
+   "batch_title": "Batch 3: ten videos built on the winner",
+   "share": "70",
+   "why": "Our reel \"overstay in Europe by one day\" got 88,000 plays, 39 times more than the others. This video stays close to it: the same kind of question with a new place or a new slip.",
+   "title": "Overstay britain",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgNqSSjAwY9",
+   "url": "https://www.instagram.com/reel/DgNqSSjAwY9/",
+   "date": "2026-11-26",
+   "caption": "what if you overstay america by one day?\n\n#travel #usa #visa",
+   "seconds": 49,
+   "plays": 41735,
+   "likes": 601,
+   "comments": 15,
+   "shares": 362,
+   "saves": 207,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/4eff64e6e30c.jpg",
+   "hook": "what if you overstay america by one day?",
+   "x": 15.8,
+   "video": "/preview/m/54e132b2f903.mp4",
+   "folder": "13_overstay_america",
+   "batch_id": "2026-11-26",
+   "batch_title": "Batch 3: ten videos built on the winner",
+   "share": "70",
+   "why": "Our reel \"overstay in Europe by one day\" got 88,000 plays, 39 times more than the others. This video stays close to it: the same kind of question with a new place or a new slip.",
+   "title": "Overstay america",
+   "format": "3D",
+   "matched_by": "code"
+  },
+  {
+   "code": "DgJxkNhMO1J",
+   "url": "https://www.instagram.com/reel/DgJxkNhMO1J/",
+   "date": "2026-11-25",
+   "caption": "what if you overstay europe by one day?\n\n#travel #europe #visa",
+   "seconds": 49,
+   "plays": 98746,
+   "likes": 2175,
+   "comments": 73,
+   "shares": 720,
+   "saves": 365,
+   "in_grid": false,
+   "pinned": false,
+   "cover": "/preview/m/37037c469ead.jpg",
+   "hook": "what if you overstay europe by one day?",
+   "x": 37.3,
+   "video": "/preview/m/a9a6fd198c55.mp4",
+   "folder": "08_overstay_one_day",
+   "batch_id": "2026-11-23",
+   "batch_title": "Batch 2: the ending test",
+   "share": "test",
+   "why": "People stopped watching when the app came up at the end of the first four videos. So this batch tests three endings. This one ends with: the app in the last shots.",
+   "title": "Overstay in Europe by one day",
+   "format": "3D",
+   "matched_by": "code"
+  }
+ ],
+ "stats": {
+  "reels": 28,
+  "total_plays": 380446,
+  "median_plays": 2646,
+  "best": {
+   "code": "DgJxkNhMO1J",
+   "plays": 98746,
+   "hook": "what if you overstay europe by one day?",
+   "x": 37.3
+  },
+  "likes": 8449,
+  "shares": 1997,
+  "saves": 1740,
+  "matched": 28,
+  "with_video": 16
+ },
+ "batches": [
+  {
+   "id": "2026-12-09",
+   "title": "Batch 6: ten realistic reels, Higgsfield only",
+   "date": "2026-12-09",
+   "status": "ready for review",
+   "phase": "wide test, 28 of 30 reels live (the 70/20/10 mix is already tried here)",
+   "summary": "Ten realistic reels with one human avatar. Everything is made with Higgsfield (video, voice, music, sounds, hosted Blender for the first shot) and Apify (research). Seven repeat what works on our page, two copy a competitor format, one is brand new.",
+   "insights": {
+    "own": [
+     "\"Overstay X by one day\" is our winner: Europe 98,746 plays, Japan 75,733, America 41,735, Korea 27,365.",
+     "Realistic reels got about 2,000 plays. One got 12,188: it opened on an alarm, ran 50 seconds and showed the app for only 5 seconds at the end. All ten reels copy that shape.",
+     "US-people topics get a steady 6,500 to 7,700 plays, and New York against Florida got 23,972. Four of the ten are for US people."
+    ],
+    "competitors": [
+     "@immigrationtv: an AI border interview with a \"will he get in\" meter got 13.1 million and 4.5 million plays (reel 55).",
+     "@blessfulness4: airport warnings (\"stop throwing away your boarding pass\") got 52 and 38 times the account's normal (reel 58).",
+     "@protect.yourwealth: the series \"sounds too good to be legal... it is legal\" beats their normal in every part (reel 61)."
+    ],
+    "new": [
+     "First positive reel on the page: good news, not a scare (reel 61).",
+     "First batch with no Kie and no ElevenLabs account: Higgsfield does the voice, the music and the sounds too.",
+     "The first shot of every reel is planned in Blender (a grey 3D sketch with the camera move), then Higgsfield paints it real."
+    ]
+   },
+   "spend": {
+    "usd_per_credit": 0.0556,
+    "apify_usd": 0.6,
+    "lines": [
+     {
+      "what": "Research: our own numbers (28 reels)",
+      "tool": "Apify",
+      "usd": 0.1
+     },
+     {
+      "what": "Research: 310 competitor reels, 37 outliers",
+      "tool": "Apify",
+      "usd": 0.5
+     },
+     {
+      "what": "Video clips (MAGI-2, 2.5 credits a second)",
+      "tool": "Higgsfield",
+      "credits": 965.0
+     },
+     {
+      "what": "Voice for every reel (Seed Audio, voice Arthur)",
+      "tool": "Higgsfield",
+      "credits": 34.8,
+      "note": "worked out from the bill"
+     },
+     {
+      "what": "Two music tracks and three sounds, shared by all reels, plus one voice test",
+      "tool": "Higgsfield",
+      "credits": 10.7
+     },
+     {
+      "what": "Blender first-shot sketches (hosted 3D Jutsu)",
+      "tool": "Higgsfield",
+      "credits": 0,
+      "note": "free"
+     }
+    ],
+    "note": "Bill check: the Higgsfield balance fell from 2,202.7 to 1,192.3 credits, so the whole batch cost 1,010.5 credits ($56.18). The per-reel numbers are each worker's own count and add up to about 18 credits more. The man, the two ending shots and some airport shots are reused from the batch of 2026-12-06, so they cost nothing here."
+   },
+   "videos": [
+    {
+     "n": 54,
+     "folder": "54_overstay_korea_real",
+     "title": "Overstay in Korea by one day",
+     "hook": "What if you overstay in South Korea by just one day?",
+     "caption": "overstay korea by one day?\n\n#southkorea #traveltips #visa",
+     "share": "70",
+     "why": "Our \"overstay X by one day\" reels are the clear winner (Europe 98,746 plays, Japan 75,733, Korea 27,365 in 3D). This is the Korea story again, now with a real-looking man and the shape of our best realistic reel: an alarm in the first second, about 45 seconds, a 5-second app line at the end.",
+     "source": {
+      "type": "own",
+      "label": "Our 3D reel \"overstay korea by one day\": 27,365 plays",
+      "url": "https://www.instagram.com/reel/DgZMW4VgUt1/",
+      "cover": "/preview/m/c3c50f5cf0a8.jpg"
+     },
+     "seconds": 45,
+     "credits": 120.3,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": null,
+     "on_disk": true,
+     "video": "/preview/m/851efc0d976b.mp4",
+     "cover": "/preview/m/be18c5c57f65.jpg",
+     "posts": [],
+     "usd": 6.69,
+     "live": []
+    },
+    {
+     "n": 55,
+     "folder": "55_border_questions_real",
+     "title": "Border officer questions with a meter",
+     "hook": "Will this man get into America? Watch his answers.",
+     "caption": "will this man get into america?\n\n#travel #usa #bordercontrol",
+     "share": "20",
+     "why": "A competitor got 13.1 million and 4.5 million plays with an AI border interview where a meter shows \"will he get in\". We take that format and fill it with our checked facts about what to answer at the US border.",
+     "source": {
+      "type": "competitor",
+      "label": "@immigrationtv \"Will they let him in?\": 13.1 million plays, 130 times their normal",
+      "url": "https://www.instagram.com/reel/DffOhJCBlgt/",
+      "cover": "/preview/m/b34d365d874e.jpg"
+     },
+     "seconds": 47,
+     "credits": 97.8,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": null,
+     "on_disk": true,
+     "video": "/preview/m/4060aa887b15.mp4",
+     "cover": "/preview/m/f10d7dc339d6.jpg",
+     "posts": [],
+     "usd": 5.44,
+     "live": []
+    },
+    {
+     "n": 56,
+     "folder": "56_green_card_abroad_real",
+     "title": "Green card: abroad one day too long",
+     "hook": "What if a green card holder stays abroad one day too long?",
+     "caption": "green card: one day too long abroad?\n\n#greencard #immigration #travel",
+     "share": "70",
+     "why": "Half of our viewers should be US people. Our US topics get a steady 6,500 to 7,700 plays. Same \"one day too long\" idea that wins for us, aimed at green card holders.",
+     "source": {
+      "type": "own",
+      "label": "Our US-people reels: 6,500 to 7,700 plays each",
+      "url": "https://www.instagram.com/reel/Dgpt_9zghZp/",
+      "cover": "/preview/m/318366a7c26d.jpg"
+     },
+     "seconds": 39,
+     "credits": 85.3,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": null,
+     "on_disk": true,
+     "video": "/preview/m/3396052d43f9.mp4",
+     "cover": "/preview/m/4b0e96a3ce57.jpg",
+     "posts": [],
+     "usd": 4.74,
+     "live": []
+    },
+    {
+     "n": 57,
+     "folder": "57_overstay_mexico_real",
+     "title": "Overstay in Mexico by one day",
+     "hook": "What if you overstay in Mexico by just one day?",
+     "caption": "overstay in mexico by one day?\n\n#mexico #traveltips #visa",
+     "share": "70",
+     "why": "The overstay series works and Mexico is the trip Americans take most. 16,757 plays in 3D. Now realistic, with an event in the first shot.",
+     "source": {
+      "type": "own",
+      "label": "Our 3D reel \"overstay mexico by one day\": 16,757 plays",
+      "url": "https://www.instagram.com/reel/DgaWg1oggjK/",
+      "cover": "/preview/m/c697d2bf2dc1.jpg"
+     },
+     "seconds": 45,
+     "credits": 97.8,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": null,
+     "on_disk": true,
+     "video": "/preview/m/7437cfa8e3e0.mp4",
+     "cover": "/preview/m/990bf053ea32.jpg",
+     "posts": [],
+     "usd": 5.44,
+     "live": []
+    },
+    {
+     "n": 58,
+     "folder": "58_one_word_border_real",
+     "title": "Never say this one word at the border",
+     "hook": "Never say this one word at the border.",
+     "caption": "never say this one word at the border\n\n#travel #digitalnomad #traveltips",
+     "share": "20",
+     "why": "A small competitor account got 52 and 38 times its normal plays with airport warnings (\"stop doing X\"). We use that warning shape for our checked story about the word \"work\" on a tourist visa.",
+     "source": {
+      "type": "competitor",
+      "label": "@blessfulness4 \"STOP throwing away your boarding pass\": 52 times their normal",
+      "url": "https://www.instagram.com/reel/DgYEDvotqwj/",
+      "cover": "/preview/m/92c064d30dc9.jpg"
+     },
+     "seconds": 47,
+     "credits": 105.3,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": null,
+     "on_disk": true,
+     "video": "/preview/m/8ee461134ef3.mp4",
+     "cover": "/preview/m/516b52413963.jpg",
+     "posts": [],
+     "usd": 5.85,
+     "live": []
+    },
+    {
+     "n": 59,
+     "folder": "59_passport_5_months_real",
+     "title": "Passport expires in 5 months",
+     "hook": "Your passport expires in 5 months. The airline may not let you board.",
+     "caption": "passport expires in 5 months?\n\n#passport #traveltips #bounded",
+     "share": "70",
+     "why": "A \"one small thing ruins your trip\" story like our winners, on a topic every traveller has: the six-month passport rule. The 3D version was made before; this is the realistic one with an event first shot.",
+     "source": {
+      "type": "own",
+      "label": "Our series of \"one small thing ruins the trip\" reels",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/",
+      "cover": "/preview/m/37037c469ead.jpg"
+     },
+     "seconds": 46,
+     "credits": 102.5,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": null,
+     "on_disk": true,
+     "video": "/preview/m/9c688d4cf138.mp4",
+     "cover": "/preview/m/df6bd97348ae.jpg",
+     "posts": [],
+     "usd": 5.7,
+     "live": []
+    },
+    {
+     "n": 60,
+     "folder": "60_new_york_one_day_real",
+     "title": "New York: one day too long",
+     "hook": "What if you stay in New York",
+     "caption": "one extra day in new york costs you?\n\n#newyork #taxes #digitalnomad",
+     "share": "70",
+     "why": "Our best US-people reel is about New York and Florida taxes: 23,972 plays. This is the other half of the same story: day 184 in New York.",
+     "source": {
+      "type": "own",
+      "label": "Our 3D reel \"you moved to florida? prove it.\": 23,972 plays",
+      "url": "https://www.instagram.com/reel/DghuERjN_Li/",
+      "cover": "/preview/m/b1469eecd702.jpg"
+     },
+     "seconds": 39,
+     "credits": 107.8,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": null,
+     "on_disk": true,
+     "video": "/preview/m/2dbbb3140756.mp4",
+     "cover": "/preview/m/a85c18aff7c7.jpg",
+     "posts": [],
+     "usd": 5.99,
+     "live": []
+    },
+    {
+     "n": 61,
+     "folder": "61_too_good_to_be_legal_real",
+     "title": "Sounds illegal: a year in Europe with no visa",
+     "hook": "This sounds illegal. An American can live in Europe for a whole year, with no visa.",
+     "caption": "a year in europe with no visa. legal?\n\n#albania #digitalnomad #travelhacks",
+     "share": "10",
+     "why": "Brand new for us: a positive reel, not a scare. A competitor runs a whole series \"this sounds too good to be legal... it is legal\" and every part beats their normal. Our checked fact: Americans can stay in Albania for a year.",
+     "source": {
+      "type": "competitor",
+      "label": "@protect.yourwealth \"sounds too good to be legal\" series: up to 6.6 times their normal",
+      "url": "https://www.instagram.com/reel/Dgk0omnOZPp/",
+      "cover": "/preview/m/93590abc179c.jpg"
+     },
+     "seconds": 49,
+     "credits": 97.8,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": null,
+     "on_disk": true,
+     "video": "/preview/m/441ce5d1cba4.mp4",
+     "cover": "/preview/m/116953b2c79e.jpg",
+     "posts": [],
+     "usd": 5.44,
+     "live": []
+    },
+    {
+     "n": 62,
+     "folder": "62_overstay_thailand_real",
+     "title": "Overstay in Thailand by one day",
+     "hook": "What if you overstay in Thailand by just one day?",
+     "caption": "overstay in thailand by one day?\n\n#thailand #traveltips #visa",
+     "share": "70",
+     "why": "One more country in the series that wins. Asia did well for us (Japan 75,733 plays, Korea 27,365). Thailand is new for the page.",
+     "source": {
+      "type": "own",
+      "label": "Our 3D reel \"overstay japan by one day\": 75,733 plays",
+      "url": "https://www.instagram.com/reel/DgT9OtnohgG/",
+      "cover": "/preview/m/16e16371002a.jpg"
+     },
+     "seconds": 39,
+     "credits": 107.8,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": null,
+     "on_disk": true,
+     "video": "/preview/m/7d7807228996.mp4",
+     "cover": "/preview/m/b66dae536580.jpg",
+     "posts": [],
+     "usd": 5.99,
+     "live": []
+    },
+    {
+     "n": 63,
+     "folder": "63_work_other_state_real",
+     "title": "Work from another state for one day",
+     "hook": "What if you work from another state for just one day?",
+     "caption": "one work day in another state = tax?\n\n#remotework #taxes #businesstravel",
+     "share": "70",
+     "why": "A US-people topic in the \"one day\" shape: one work day in another state can mean a tax return there. Speaks to Americans who travel for work, who are the people that pay for the app.",
+     "source": {
+      "type": "own",
+      "label": "Our 3D reel \"you moved to florida? prove it.\": 23,972 plays",
+      "url": "https://www.instagram.com/reel/DghuERjN_Li/",
+      "cover": "/preview/m/b1469eecd702.jpg"
+     },
+     "seconds": 47,
+     "credits": 95.3,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": null,
+     "on_disk": true,
+     "video": "/preview/m/ed28ae331f7c.mp4",
+     "cover": "/preview/m/37118771bc54.jpg",
+     "posts": [],
+     "usd": 5.3,
+     "live": []
+    }
+   ],
+   "cost": {
+    "usd": 56.78,
+    "partial": false,
+    "rate": 0.0556,
+    "lines": [
+     {
+      "what": "Research: our own numbers (28 reels)",
+      "tool": "Apify",
+      "credits": null,
+      "usd": 0.1,
+      "category": "Research"
+     },
+     {
+      "what": "Research: 310 competitor reels, 37 outliers",
+      "tool": "Apify",
+      "credits": null,
+      "usd": 0.5,
+      "category": "Research"
+     },
+     {
+      "what": "Video clips (MAGI-2, 2.5 credits a second)",
+      "tool": "Higgsfield",
+      "credits": 965.0,
+      "usd": 53.65,
+      "category": "Video clips"
+     },
+     {
+      "what": "Voice for every reel (Seed Audio, voice Arthur)",
+      "tool": "Higgsfield",
+      "credits": 34.8,
+      "usd": 1.93,
+      "category": "Voice"
+     },
+     {
+      "what": "Two music tracks and three sounds, shared by all reels, plus one voice test",
+      "tool": "Higgsfield",
+      "credits": 10.7,
+      "usd": 0.59,
+      "category": "Voice"
+     },
+     {
+      "what": "Blender first-shot sketches (hosted 3D Jutsu)",
+      "tool": "Higgsfield",
+      "credits": 0,
+      "usd": 0.0,
+      "category": "Video clips"
+     }
+    ],
+    "note": "Bill check: the Higgsfield balance fell from 2,202.7 to 1,192.3 credits, so the whole batch cost 1,010.5 credits ($56.18). The per-reel numbers are each worker's own count and add up to about 18 credits more. The man, the two ending shots and some airport shots are reused from the batch of 2026-12-06, so they cost nothing here.",
+    "credits": 1010.5,
+    "per_video": 5.68
+   },
+   "split": {
+    "70": 7,
+    "20": 2,
+    "10": 1,
+    "test": 0
+   },
+   "posted_count": 0,
+   "plays": 0
+  },
+  {
+   "id": "2026-12-06",
+   "title": "Three 3D tests: the app in the middle",
+   "date": "2026-12-06",
+   "status": "posted",
+   "phase": "wide test",
+   "summary": "Three 3D versions of \"overstay in America by one day\". Each shows the app in the middle of the story, in a different way.",
+   "insights": {
+    "own": [
+     "\"Overstay in America by one day\" got 40,000 plays in 3D.",
+     "Until now the app came only in the last seconds."
+    ],
+    "competitors": [],
+    "new": [
+     "The app part sits in the middle (from second 20), with a short reminder at the end.",
+     "Three ways to show it: early, in three steps, with social proof."
+    ]
+   },
+   "spend": {
+    "usd_per_credit": 0.0556,
+    "apify_usd": 0,
+    "lines": [
+     {
+      "what": "Video pictures (3D cartoon made with code, no Higgsfield)",
+      "tool": "Code",
+      "credits": null,
+      "note": "not tracked"
+     },
+     {
+      "what": "Voice, music and sounds",
+      "tool": "ElevenLabs",
+      "usd": null,
+      "note": "not tracked"
+     }
+    ]
+   },
+   "videos": [
+    {
+     "n": 51,
+     "folder": "51_overstay_america_3d_cta_early",
+     "title": "America in 3D: app early",
+     "hook": "What if you overstay in America by just one day?",
+     "caption": "one day too long in america. now what?\n\n#travel #usa #visa",
+     "share": "test",
+     "why": "The same America story in 3D, with the app shown in the middle of the video and a short reminder at the end. A test of where to put the call to action. Here the app part runs from second 20 to 31.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay America by one day\"",
+      "url": "https://www.instagram.com/reel/DgNqSSjAwY9/"
+     },
+     "seconds": 55,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgptLaLNDQP",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DgptLaLNDQP"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgptLaLNDQP",
+       "url": "https://www.instagram.com/reel/DgptLaLNDQP/",
+       "date": "2026-12-07",
+       "plays": 1707,
+       "likes": 23,
+       "comments": 0,
+       "shares": 0,
+       "saves": 3,
+       "x": 0.6,
+       "cover": "/preview/m/6d02fa92b5c0.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/6d02fa92b5c0.jpg"
+    },
+    {
+     "n": 52,
+     "folder": "52_overstay_america_3d_cta_steps",
+     "title": "America in 3D: app in three steps",
+     "hook": "What if you overstay in America by just one day?",
+     "caption": "one extra day in america kills a visa\n\n#usa #visa #travel",
+     "share": "test",
+     "why": "The same America story in 3D, with the app shown in the middle of the video and a short reminder at the end. A test of where to put the call to action. Here the app is shown in three steps, from second 21 to 38.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay America by one day\"",
+      "url": "https://www.instagram.com/reel/DgNqSSjAwY9/"
+     },
+     "seconds": 62,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "Dgmksw-Nz-l",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "Dgmksw-Nz-l"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "Dgmksw-Nz-l",
+       "url": "https://www.instagram.com/reel/Dgmksw-Nz-l/",
+       "date": "2026-12-06",
+       "plays": 2025,
+       "likes": 34,
+       "comments": 0,
+       "shares": 1,
+       "saves": 8,
+       "x": 0.8,
+       "cover": "/preview/m/fb738d7e5691.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/fb738d7e5691.jpg"
+    },
+    {
+     "n": 53,
+     "folder": "53_overstay_america_3d_cta_proof",
+     "title": "America in 3D: app with social proof",
+     "hook": "What if you overstay in America by just one day?",
+     "caption": "one day late in the usa: $20,000?\n\n#visa #usa #travel",
+     "share": "test",
+     "why": "The same America story in 3D, with the app shown in the middle of the video and a short reminder at the end. A test of where to put the call to action. It opens on the $20,000 deposit and shows 85,000 travelers from second 27 to 40.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay America by one day\"",
+      "url": "https://www.instagram.com/reel/DgNqSSjAwY9/"
+     },
+     "seconds": 61,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgmkfNKNdV_",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DgmkfNKNdV_"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgmkfNKNdV_",
+       "url": "https://www.instagram.com/reel/DgmkfNKNdV_/",
+       "date": "2026-12-06",
+       "plays": 1634,
+       "likes": 15,
+       "comments": 0,
+       "shares": 0,
+       "saves": 0,
+       "x": 0.6,
+       "cover": "/preview/m/f792e2228798.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/f792e2228798.jpg"
+    }
+   ],
+   "cost": {
+    "usd": null,
+    "partial": true,
+    "rate": 0.0556,
+    "lines": [
+     {
+      "what": "Video pictures (3D cartoon made with code, no Higgsfield)",
+      "tool": "Code",
+      "credits": null,
+      "usd": null,
+      "category": "Video clips"
+     },
+     {
+      "what": "Voice, music and sounds",
+      "tool": "ElevenLabs",
+      "credits": null,
+      "usd": null,
+      "category": "Voice"
+     }
+    ],
+    "note": null,
+    "credits": null,
+    "per_video": null
+   },
+   "split": {
+    "70": 0,
+    "20": 0,
+    "10": 0,
+    "test": 3
+   },
+   "posted_count": 3,
+   "plays": 5366
+  },
+  {
+   "id": "2026-12-05",
+   "title": "Realistic batch: our best reels with real-looking footage",
+   "date": "2026-12-05",
+   "status": "posted",
+   "phase": "wide test",
+   "summary": "We took our most played 3D reels and made them again with real-looking AI footage. Several versions of each, with different first shots and endings.",
+   "insights": {
+    "own": [
+     "Our top reels are all \"overstay by one day\": Europe, Japan, America.",
+     "The Florida reel for US people did well right after posting."
+    ],
+    "competitors": [],
+    "new": [
+     "Real-looking footage (Higgsfield) in place of the 3D cartoon.",
+     "Several versions of one story: a new first shot in each.",
+     "Five endings from 5 to 18 seconds, two of them with social proof.",
+     "A premium look: quiet-luxury clothes, a silver suitcase, bright light."
+    ]
+   },
+   "spend": {
+    "usd_per_credit": 0.0556,
+    "apify_usd": 0,
+    "note": "Credits come from the Higgsfield balance before and after each job. Each job made several versions of one story, so its credits are split evenly across them.",
+    "lines": [
+     {
+      "what": "Video clips: Europe remake (1 video)",
+      "tool": "Higgsfield",
+      "credits": 185
+     },
+     {
+      "what": "Video clips: Japan remake (3 videos, with reshoots)",
+      "tool": "Higgsfield",
+      "credits": 287
+     },
+     {
+      "what": "Video clips: Florida (2 videos)",
+      "tool": "Higgsfield",
+      "credits": 270
+     },
+     {
+      "what": "Video clips: America remake (5 videos)",
+      "tool": "Higgsfield",
+      "credits": 286
+     },
+     {
+      "what": "Voice for the new endings",
+      "tool": "ElevenLabs",
+      "usd": null,
+      "note": "not tracked"
+     },
+     {
+      "what": "Music (reused tracks)",
+      "tool": "ElevenLabs",
+      "usd": null,
+      "note": "not tracked"
+     }
+    ]
+   },
+   "videos": [
+    {
+     "n": 40,
+     "folder": "40_overstay_one_day_real",
+     "title": "Overstay in Europe by one day (realistic)",
+     "hook": "What if you overstay in Europe by just one day?",
+     "caption": "what if you overstay europe by one day?\n\n#travel #europe #visa",
+     "share": "test",
+     "why": "Our 3D reel \"overstay in Europe by one day\" got 98,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. Two versions went live.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 56,
+     "credits": 185,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": "Dgj5D9YtgAp",
+     "note": "Credits: 185 for this one reel (175 + 10 for a new first shot).",
+     "on_disk": true,
+     "video": "/preview/m/bbc8de766e28.mp4",
+     "cover": "/preview/m/d6ecc276ea4c.jpg",
+     "posts": [
+      "Dgj5D9YtgAp",
+      "Dgj1osxtMLi"
+     ],
+     "usd": 10.29,
+     "live": [
+      {
+       "code": "Dgj5D9YtgAp",
+       "url": "https://www.instagram.com/reel/Dgj5D9YtgAp/",
+       "date": "2026-12-05",
+       "plays": 2275,
+       "likes": 27,
+       "comments": 1,
+       "shares": 3,
+       "saves": 6,
+       "x": 0.9,
+       "cover": "/preview/m/1d587d777015.jpg"
+      },
+      {
+       "code": "Dgj1osxtMLi",
+       "url": "https://www.instagram.com/reel/Dgj1osxtMLi/",
+       "date": "2026-12-05",
+       "plays": 2225,
+       "likes": 40,
+       "comments": 1,
+       "shares": 2,
+       "saves": 5,
+       "x": 0.8,
+       "cover": "/preview/m/611e240d6498.jpg"
+      }
+     ]
+    },
+    {
+     "n": 41,
+     "folder": "41_overstay_japan_real_walk",
+     "title": "Japan, realistic: he walks",
+     "hook": "What if you overstay in Japan by just one day?",
+     "caption": "what if you overstay japan by one day?\n\n#travel #japan #visa",
+     "share": "test",
+     "why": "Our 3D reel \"overstay in Japan by one day\" got 65,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: he walks.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay Japan by one day\"",
+      "url": "https://www.instagram.com/reel/DgT9OtnohgG/"
+     },
+     "seconds": 57,
+     "credits": 95.67,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": "DgkuOz0NBsY",
+     "note": "Credits: 287 for three Japan versions, split evenly (95.67 each).",
+     "on_disk": true,
+     "video": "/preview/m/febe29dd9c99.mp4",
+     "cover": null,
+     "posts": [
+      "DgkuOz0NBsY"
+     ],
+     "usd": 5.32,
+     "live": [
+      {
+       "code": "DgkuOz0NBsY",
+       "url": "https://www.instagram.com/reel/DgkuOz0NBsY/",
+       "date": "2026-12-05",
+       "plays": 1662,
+       "likes": 24,
+       "comments": 1,
+       "shares": 2,
+       "saves": 7,
+       "x": 0.6,
+       "cover": "/preview/m/ee2c47ed3d99.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/ee2c47ed3d99.jpg"
+    },
+    {
+     "n": 42,
+     "folder": "42_overstay_japan_real_stamp",
+     "title": "Japan, realistic: the stamp",
+     "hook": "What if you overstay in Japan by just one day?",
+     "caption": "one day too long in japan. what happens?\n\n#japan #traveltips #visa",
+     "share": "test",
+     "why": "Our 3D reel \"overstay in Japan by one day\" got 65,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: the passport stamp.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay Japan by one day\"",
+      "url": "https://www.instagram.com/reel/DgT9OtnohgG/"
+     },
+     "seconds": 57,
+     "credits": 95.67,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": "Dgkud7ANgPX",
+     "note": "Credits: 287 for three Japan versions, split evenly (95.67 each).",
+     "on_disk": true,
+     "video": "/preview/m/5d055e67fae1.mp4",
+     "cover": null,
+     "posts": [
+      "Dgkud7ANgPX"
+     ],
+     "usd": 5.32,
+     "live": [
+      {
+       "code": "Dgkud7ANgPX",
+       "url": "https://www.instagram.com/reel/Dgkud7ANgPX/",
+       "date": "2026-12-05",
+       "plays": 2227,
+       "likes": 24,
+       "comments": 1,
+       "shares": 1,
+       "saves": 9,
+       "x": 0.8,
+       "cover": "/preview/m/4a2e94705a5c.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/4a2e94705a5c.jpg"
+    },
+    {
+     "n": 43,
+     "folder": "43_overstay_japan_real_run",
+     "title": "Japan, realistic: he runs",
+     "hook": "What if you overstay in Japan by just one day?",
+     "caption": "you leave japan on day 91. now what?\n\n#japantravel #travel #passport",
+     "share": "test",
+     "why": "Our 3D reel \"overstay in Japan by one day\" got 65,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: he runs.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay Japan by one day\"",
+      "url": "https://www.instagram.com/reel/DgT9OtnohgG/"
+     },
+     "seconds": null,
+     "credits": 95.67,
+     "status": "ready",
+     "format": "realistic",
+     "note": "Credits: 287 for three Japan versions, split evenly (95.67 each).",
+     "on_disk": true,
+     "video": "/preview/m/784103637e14.mp4",
+     "cover": null,
+     "posts": [],
+     "usd": 5.32,
+     "live": []
+    },
+    {
+     "n": 44,
+     "folder": "44_florida_proof_real_champagne",
+     "title": "Florida, realistic: champagne",
+     "hook": "You moved to Florida? New York wants proof.",
+     "caption": "you moved to florida. new york still wants proof.\n\n#florida #newyork #taxes",
+     "share": "test",
+     "why": "Our 3D reel \"you moved to Florida? prove it.\" got 24,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: champagne.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"you moved to Florida? prove it.\"",
+      "url": "https://www.instagram.com/reel/DghuERjN_Li/"
+     },
+     "seconds": 54,
+     "credits": 135,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": "DgmPBM1to8M",
+     "note": "Credits: 270 for two Florida versions, split evenly (135 each).",
+     "on_disk": true,
+     "video": "/preview/m/301ca1d771a7.mp4",
+     "cover": "/preview/m/7385fa7954c5.jpg",
+     "posts": [
+      "DgmPBM1to8M"
+     ],
+     "usd": 7.51,
+     "live": [
+      {
+       "code": "DgmPBM1to8M",
+       "url": "https://www.instagram.com/reel/DgmPBM1to8M/",
+       "date": "2026-12-06",
+       "plays": 1869,
+       "likes": 34,
+       "comments": 0,
+       "shares": 1,
+       "saves": 2,
+       "x": 0.7,
+       "cover": "/preview/m/98f34bcc4a96.jpg"
+      }
+     ]
+    },
+    {
+     "n": 45,
+     "folder": "45_florida_proof_real_folder",
+     "title": "Florida, realistic: the folder",
+     "hook": "You moved to Florida? New York wants proof.",
+     "caption": "think you left new york? prove it.\n\n#newyork #florida #taxes",
+     "share": "test",
+     "why": "Our 3D reel \"you moved to Florida? prove it.\" got 24,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: a folder lands on the desk.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"you moved to Florida? prove it.\"",
+      "url": "https://www.instagram.com/reel/DghuERjN_Li/"
+     },
+     "seconds": 55,
+     "credits": 135,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": "DgmPNGtNkRk",
+     "note": "Credits: 270 for two Florida versions, split evenly (135 each).",
+     "on_disk": true,
+     "video": "/preview/m/20d6324c2b59.mp4",
+     "cover": "/preview/m/73ed275b1e77.jpg",
+     "posts": [
+      "DgmPNGtNkRk"
+     ],
+     "usd": 7.51,
+     "live": [
+      {
+       "code": "DgmPNGtNkRk",
+       "url": "https://www.instagram.com/reel/DgmPNGtNkRk/",
+       "date": "2026-12-06",
+       "plays": 4778,
+       "likes": 111,
+       "comments": 0,
+       "shares": 3,
+       "saves": 16,
+       "x": 1.8,
+       "cover": "/preview/m/899b2b3a0b4d.jpg"
+      }
+     ]
+    },
+    {
+     "n": 46,
+     "folder": "46_overstay_america_real_alarm",
+     "title": "America, realistic: red alarm",
+     "hook": "What if you overstay in America by just one day?",
+     "caption": "overstay the usa by one day. then what?\n\n#usa #visa #travel",
+     "share": "test",
+     "why": "Our 3D reel \"overstay in America by one day\" got 40,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: a red alarm light at the gate. Ending: 5 seconds.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay America by one day\"",
+      "url": "https://www.instagram.com/reel/DgNqSSjAwY9/"
+     },
+     "seconds": 50,
+     "credits": 57.2,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": "DgsH1wkNd7z",
+     "note": "Credits: 286 for five America versions, split evenly (57.2 each).",
+     "on_disk": true,
+     "video": "/preview/m/40d6527f9ff8.mp4",
+     "cover": "/preview/m/11f8543bc4ee.jpg",
+     "posts": [
+      "DgsH1wkNd7z"
+     ],
+     "usd": 3.18,
+     "live": [
+      {
+       "code": "DgsH1wkNd7z",
+       "url": "https://www.instagram.com/reel/DgsH1wkNd7z/",
+       "date": "2026-12-08",
+       "plays": 12188,
+       "likes": 333,
+       "comments": 6,
+       "shares": 14,
+       "saves": 41,
+       "x": 4.6,
+       "cover": "/preview/m/6f07a57f4cc7.jpg"
+      }
+     ]
+    },
+    {
+     "n": 47,
+     "folder": "47_overstay_america_real_gate",
+     "title": "America, realistic: the gate",
+     "hook": "What if you overstay in America by just one day?",
+     "caption": "one day late leaving america?\n\n#travel #usa #esta",
+     "share": "test",
+     "why": "Our 3D reel \"overstay in America by one day\" got 40,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: the gate turns from green to red. Ending: 8 seconds.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay America by one day\"",
+      "url": "https://www.instagram.com/reel/DgNqSSjAwY9/"
+     },
+     "seconds": 54,
+     "credits": 57.2,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": "DgsHm_EN6PJ",
+     "note": "Credits: 286 for five America versions, split evenly (57.2 each).",
+     "on_disk": true,
+     "video": "/preview/m/22a469e60ea3.mp4",
+     "cover": "/preview/m/6fa1c9aa3f55.jpg",
+     "posts": [
+      "DgsHm_EN6PJ"
+     ],
+     "usd": 3.18,
+     "live": [
+      {
+       "code": "DgsHm_EN6PJ",
+       "url": "https://www.instagram.com/reel/DgsHm_EN6PJ/",
+       "date": "2026-12-08",
+       "plays": 2179,
+       "likes": 36,
+       "comments": 0,
+       "shares": 1,
+       "saves": 3,
+       "x": 0.8,
+       "cover": "/preview/m/07f61ae46812.jpg"
+      }
+     ]
+    },
+    {
+     "n": 48,
+     "folder": "48_overstay_america_real_street",
+     "title": "America, realistic: the street",
+     "hook": "What if you overstay in America by just one day?",
+     "caption": "stayed in america one day too long?\n\n#visa #travel #america",
+     "share": "test",
+     "why": "Our 3D reel \"overstay in America by one day\" got 40,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: he looks at his watch and runs. Ending: 15 seconds.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay America by one day\"",
+      "url": "https://www.instagram.com/reel/DgNqSSjAwY9/"
+     },
+     "seconds": 60,
+     "credits": 57.2,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": "Dgpt0eqNxNF",
+     "note": "Credits: 286 for five America versions, split evenly (57.2 each).",
+     "on_disk": true,
+     "video": "/preview/m/446c343d355e.mp4",
+     "cover": "/preview/m/6a7f76944def.jpg",
+     "posts": [
+      "Dgpt0eqNxNF"
+     ],
+     "usd": 3.18,
+     "live": [
+      {
+       "code": "Dgpt0eqNxNF",
+       "url": "https://www.instagram.com/reel/Dgpt0eqNxNF/",
+       "date": "2026-12-07",
+       "plays": 1957,
+       "likes": 31,
+       "comments": 1,
+       "shares": 4,
+       "saves": 2,
+       "x": 0.7,
+       "cover": "/preview/m/ecb5571938e5.jpg"
+      }
+     ]
+    },
+    {
+     "n": 49,
+     "folder": "49_overstay_america_real_bed",
+     "title": "America, realistic: hotel bed",
+     "hook": "What if you overstay in America by just one day?",
+     "caption": "your us visa can die in one day\n\n#usvisa #travel #usa",
+     "share": "test",
+     "why": "Our 3D reel \"overstay in America by one day\" got 40,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: he wakes up in a hotel bed. Ending: 13 seconds with social proof.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay America by one day\"",
+      "url": "https://www.instagram.com/reel/DgNqSSjAwY9/"
+     },
+     "seconds": 58,
+     "credits": 57.2,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": "DgptpO_NijB",
+     "note": "Credits: 286 for five America versions, split evenly (57.2 each).",
+     "on_disk": true,
+     "video": "/preview/m/e49b744e1e06.mp4",
+     "cover": "/preview/m/3e1e0f35b73e.jpg",
+     "posts": [
+      "DgptpO_NijB"
+     ],
+     "usd": 3.18,
+     "live": [
+      {
+       "code": "DgptpO_NijB",
+       "url": "https://www.instagram.com/reel/DgptpO_NijB/",
+       "date": "2026-12-07",
+       "plays": 2833,
+       "likes": 71,
+       "comments": 1,
+       "shares": 1,
+       "saves": 19,
+       "x": 1.1,
+       "cover": "/preview/m/44ce0a8cae46.jpg"
+      }
+     ]
+    },
+    {
+     "n": 50,
+     "folder": "50_overstay_america_real_run",
+     "title": "America, realistic: airport run",
+     "hook": "What if you overstay in America by just one day?",
+     "caption": "the price of one extra day in the usa\n\n#usa #travel #expat",
+     "share": "test",
+     "why": "Our 3D reel \"overstay in America by one day\" got 40,000 plays. This is the same story with real-looking footage, to see if a realistic look gets more views. First shot: he runs through the airport. Ending: 18 seconds with social proof.",
+     "source": {
+      "type": "own",
+      "label": "Our reel: \"overstay America by one day\"",
+      "url": "https://www.instagram.com/reel/DgNqSSjAwY9/"
+     },
+     "seconds": 63,
+     "credits": 57.2,
+     "status": "ready",
+     "format": "realistic",
+     "posted_code": "Dgptb_6NTjp",
+     "note": "Credits: 286 for five America versions, split evenly (57.2 each).",
+     "on_disk": true,
+     "video": "/preview/m/6b43f088c888.mp4",
+     "cover": "/preview/m/3e57abcabe82.jpg",
+     "posts": [
+      "Dgptb_6NTjp"
+     ],
+     "usd": 3.18,
+     "live": [
+      {
+       "code": "Dgptb_6NTjp",
+       "url": "https://www.instagram.com/reel/Dgptb_6NTjp/",
+       "date": "2026-12-07",
+       "plays": 2459,
+       "likes": 26,
+       "comments": 0,
+       "shares": 4,
+       "saves": 3,
+       "x": 0.9,
+       "cover": "/preview/m/10ba176f4274.jpg"
+      }
+     ]
+    }
+   ],
+   "cost": {
+    "usd": 57.16,
+    "partial": true,
+    "rate": 0.0556,
+    "lines": [
+     {
+      "what": "Video clips: Europe remake (1 video)",
+      "tool": "Higgsfield",
+      "credits": 185,
+      "usd": 10.29,
+      "category": "Video clips"
+     },
+     {
+      "what": "Video clips: Japan remake (3 videos, with reshoots)",
+      "tool": "Higgsfield",
+      "credits": 287,
+      "usd": 15.96,
+      "category": "Video clips"
+     },
+     {
+      "what": "Video clips: Florida (2 videos)",
+      "tool": "Higgsfield",
+      "credits": 270,
+      "usd": 15.01,
+      "category": "Video clips"
+     },
+     {
+      "what": "Video clips: America remake (5 videos)",
+      "tool": "Higgsfield",
+      "credits": 286,
+      "usd": 15.9,
+      "category": "Video clips"
+     },
+     {
+      "what": "Voice for the new endings",
+      "tool": "ElevenLabs",
+      "credits": null,
+      "usd": null,
+      "category": "Voice"
+     },
+     {
+      "what": "Music (reused tracks)",
+      "tool": "ElevenLabs",
+      "credits": null,
+      "usd": null,
+      "category": "Music"
+     }
+    ],
+    "note": "Credits come from the Higgsfield balance before and after each job. Each job made several versions of one story, so its credits are split evenly across them.",
+    "credits": 1028,
+    "per_video": 5.2
+   },
+   "split": {
+    "70": 0,
+    "20": 0,
+    "10": 0,
+    "test": 11
+   },
+   "posted_count": 10,
+   "plays": 36652
+  },
+  {
+   "id": "2026-11-30",
+   "title": "Batch 4: twenty videos, half for US people",
+   "date": "2026-11-30",
+   "status": "posted",
+   "phase": "70/20/10",
+   "summary": "The \"overstay by one day\" question was the top four of our page. So 14 of 20 videos repeat it with new places, and half of the batch speaks to people who live in the United States.",
+   "insights": {
+    "own": [
+     "All four \"overstay by one day\" reels are our top four: a middle value of 40,000 plays against 4,100 for the rest.",
+     "The place matters: Europe 95K, Japan 48K, America 33K, Britain 11K.",
+     "Tax stories with famous names stay low (2K to 5K plays).",
+     "\"Born in America\" got one share per 35 plays: US topics get sent to friends."
+    ],
+    "competitors": [
+     "Before this batch we studied 10 viral reels from other pages and wrote down 40 ideas."
+    ],
+    "new": [
+     "Half of the videos are for people who live in the United States (days per state).",
+     "Wild tests: Jeff Bezos moving to Florida, a ship with 165 homes."
+    ]
+   },
+   "spend": {
+    "usd_per_credit": 0.0556,
+    "apify_usd": 0.74,
+    "lines": [
+     {
+      "what": "Video pictures (3D cartoon made with code, no Higgsfield)",
+      "tool": "Code",
+      "credits": null,
+      "note": "not tracked"
+     },
+     {
+      "what": "Voice, music and sounds",
+      "tool": "ElevenLabs",
+      "usd": null,
+      "note": "not tracked"
+     },
+     {
+      "what": "Reading our own numbers (research)",
+      "tool": "Apify",
+      "usd": 0.19
+     },
+     {
+      "what": "Competitor research (10 viral reels)",
+      "tool": "Apify",
+      "usd": 0.55
+     }
+    ]
+   },
+   "videos": [
+    {
+     "n": 23,
+     "folder": "23_overstay_bali",
+     "title": "Overstay bali",
+     "hook": "What if you overstay in Bali by just one day?",
+     "caption": null,
+     "share": "70",
+     "why": "The four \"overstay by one day\" reels were our top four, about 10 times the rest. Same question, new place.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 52,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 24,
+     "folder": "24_albania_guess",
+     "title": "Albania guess",
+     "hook": "Americans can live in one European country for a whole year. No visa.",
+     "caption": null,
+     "share": "20",
+     "why": "A step away from the winner: the same audience, a new shape of video.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": 45,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 25,
+     "folder": "25_overstay_korea",
+     "title": "Overstay korea",
+     "hook": "What if you overstay in South Korea by just one day?",
+     "caption": "what if you overstay korea by one day?\n\n#travel #korea #visa",
+     "share": "70",
+     "why": "The four \"overstay by one day\" reels were our top four, about 10 times the rest. Same question, new place.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 45,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgZMW4VgUt1",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DgZMW4VgUt1"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgZMW4VgUt1",
+       "url": "https://www.instagram.com/reel/DgZMW4VgUt1/",
+       "date": "2026-12-01",
+       "plays": 27365,
+       "likes": 694,
+       "comments": 12,
+       "shares": 160,
+       "saves": 159,
+       "x": 10.3,
+       "cover": "/preview/m/c3c50f5cf0a8.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/c3c50f5cf0a8.jpg"
+    },
+    {
+     "n": 26,
+     "folder": "26_new_york_one_day",
+     "title": "New york one day",
+     "hook": "What if you stay in New York one day too long?",
+     "caption": null,
+     "share": "70",
+     "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 53,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 27,
+     "folder": "27_overstay_mexico",
+     "title": "Overstay mexico",
+     "hook": "What if you overstay in Mexico by just one day?",
+     "caption": "what if you overstay mexico by one day?\n\n#travel #mexico #visa",
+     "share": "70",
+     "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 50,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgaWg1oggjK",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DgaWg1oggjK"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgaWg1oggjK",
+       "url": "https://www.instagram.com/reel/DgaWg1oggjK/",
+       "date": "2026-12-01",
+       "plays": 16757,
+       "likes": 473,
+       "comments": 9,
+       "shares": 54,
+       "saves": 74,
+       "x": 6.3,
+       "cover": "/preview/m/c697d2bf2dc1.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/c697d2bf2dc1.jpg"
+    },
+    {
+     "n": 28,
+     "folder": "28_green_card_abroad",
+     "title": "Green card abroad",
+     "hook": "What if a green card holder stays abroad one day too long?",
+     "caption": null,
+     "share": "70",
+     "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 51,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 29,
+     "folder": "29_overstay_thailand",
+     "title": "Overstay thailand",
+     "hook": "What if you overstay in Thailand by just one day?",
+     "caption": null,
+     "share": "70",
+     "why": "The four \"overstay by one day\" reels were our top four, about 10 times the rest. Same question, new place.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 47,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 30,
+     "folder": "30_how_long_american",
+     "title": "How long american",
+     "hook": "How long can an American stay?",
+     "caption": null,
+     "share": "20",
+     "why": "A step away from the winner: the same audience, a new shape of video.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": 25,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 31,
+     "folder": "31_overstay_europe_one_hour",
+     "title": "Overstay europe one hour",
+     "hook": "What if you overstay in Europe by just one hour?",
+     "caption": null,
+     "share": "70",
+     "why": "The four \"overstay by one day\" reels were our top four, about 10 times the rest. Same question, new place.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 47,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 32,
+     "folder": "32_work_other_state",
+     "title": "Work other state",
+     "hook": "What if you work from another state for just one day?",
+     "caption": null,
+     "share": "70",
+     "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 56,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 33,
+     "folder": "33_overstay_australia",
+     "title": "Overstay australia",
+     "hook": "What if you overstay in Australia by just one day?",
+     "caption": "what if you overstay australia by 1 day?\n\n#travel #australia #visa",
+     "share": "70",
+     "why": "The four \"overstay by one day\" reels were our top four, about 10 times the rest. Same question, new place.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 48,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgelxNrNo2L",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DgelxNrNo2L"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgelxNrNo2L",
+       "url": "https://www.instagram.com/reel/DgelxNrNo2L/",
+       "date": "2026-12-03",
+       "plays": 14284,
+       "likes": 202,
+       "comments": 1,
+       "shares": 59,
+       "saves": 40,
+       "x": 5.4,
+       "cover": "/preview/m/274bada389a2.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/274bada389a2.jpg"
+    },
+    {
+     "n": 34,
+     "folder": "34_bezos_florida",
+     "title": "Bezos florida",
+     "hook": "Jeff Bezos moved to Florida. It saved him about a billion dollars.",
+     "caption": null,
+     "share": "10",
+     "why": "A wild test: a story far from our winner, to see if a new kind of video can work.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": 54,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 35,
+     "folder": "35_overstay_singapore",
+     "title": "Overstay singapore",
+     "hook": "What if you overstay in Singapore by just one day?",
+     "caption": null,
+     "share": "70",
+     "why": "The four \"overstay by one day\" reels were our top four, about 10 times the rest. Same question, new place.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 49,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 36,
+     "folder": "36_year_in_europe",
+     "title": "Year in europe",
+     "hook": "If you fly home on day 90, you are doing Europe wrong.",
+     "caption": "fly home on day 90? you do europe wrong\n\n#travel #europe #visa",
+     "share": "20",
+     "why": "A step away from the winner: the same audience, a new shape of video.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": 53,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DghFCOYtq9Q",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DghFCOYtq9Q"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DghFCOYtq9Q",
+       "url": "https://www.instagram.com/reel/DghFCOYtq9Q/",
+       "date": "2026-12-04",
+       "plays": 2194,
+       "likes": 35,
+       "comments": 3,
+       "shares": 2,
+       "saves": 14,
+       "x": 0.8,
+       "cover": "/preview/m/976f701d97cf.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/976f701d97cf.jpg"
+    },
+    {
+     "n": 37,
+     "folder": "37_overstay_china",
+     "title": "Overstay china",
+     "hook": "What if you overstay in China by just one day?",
+     "caption": "what if you overstay china by one day?\n\n#travel #china #visa",
+     "share": "70",
+     "why": "The four \"overstay by one day\" reels were our top four, about 10 times the rest. Same question, new place.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 45,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgsIcPstWN0",
+     "on_disk": true,
+     "video": "/preview/m/81b2bc8b3f2f.mp4",
+     "cover": "/preview/m/e1d1f11780e3.jpg",
+     "posts": [
+      "DgsIcPstWN0"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgsIcPstWN0",
+       "url": "https://www.instagram.com/reel/DgsIcPstWN0/",
+       "date": "2026-12-08",
+       "plays": 2213,
+       "likes": 43,
+       "comments": 1,
+       "shares": 18,
+       "saves": 9,
+       "x": 0.8,
+       "cover": "/preview/m/978c15259d61.jpg"
+      }
+     ]
+    },
+    {
+     "n": 38,
+     "folder": "38_american_abroad_330",
+     "title": "American abroad 330",
+     "hook": "What if an American abroad flies home one day too early?",
+     "caption": "american abroad flies home a day early?\n\n#taxes #expat #usa",
+     "share": "70",
+     "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 52,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "Dgpt_9zghZp",
+     "on_disk": true,
+     "video": "/preview/m/003cca6a8c4c.mp4",
+     "cover": "/preview/m/2b41a0858712.jpg",
+     "posts": [
+      "Dgpt_9zghZp"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "Dgpt_9zghZp",
+       "url": "https://www.instagram.com/reel/Dgpt_9zghZp/",
+       "date": "2026-12-07",
+       "plays": 7676,
+       "likes": 95,
+       "comments": 0,
+       "shares": 15,
+       "saves": 30,
+       "x": 2.9,
+       "cover": "/preview/m/318366a7c26d.jpg"
+      }
+     ]
+    },
+    {
+     "n": 39,
+     "folder": "39_american_overstays_europe",
+     "title": "American overstays europe",
+     "hook": "What if an American overstays in Europe by just one day?",
+     "caption": "an american overstays europe by one day?\n\n#travel #europe #visa",
+     "share": "70",
+     "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 54,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgjXG6FCNuQ",
+     "on_disk": true,
+     "video": "/preview/m/d6072b0a7e1b.mp4",
+     "cover": "/preview/m/65f2dc501f27.jpg",
+     "posts": [
+      "DgjXG6FCNuQ"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgjXG6FCNuQ",
+       "url": "https://www.instagram.com/reel/DgjXG6FCNuQ/",
+       "date": "2026-12-05",
+       "plays": 6692,
+       "likes": 75,
+       "comments": 3,
+       "shares": 6,
+       "saves": 22,
+       "x": 2.5,
+       "cover": "/preview/m/407a5e973600.jpg"
+      }
+     ]
+    },
+    {
+     "n": 40,
+     "folder": "40_florida_duel",
+     "title": "Florida duel",
+     "hook": "You moved to Florida? New York wants proof.",
+     "caption": "you moved to florida? prove it.\n\n#newyork #taxes #florida",
+     "share": "20",
+     "why": "A step away from the winner: the same audience, a new shape of video.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": 52,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DghuERjN_Li",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DghuERjN_Li"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DghuERjN_Li",
+       "url": "https://www.instagram.com/reel/DghuERjN_Li/",
+       "date": "2026-12-04",
+       "plays": 23972,
+       "likes": 388,
+       "comments": 7,
+       "shares": 31,
+       "saves": 58,
+       "x": 9.1,
+       "cover": "/preview/m/b1469eecd702.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/b1469eecd702.jpg"
+    },
+    {
+     "n": 41,
+     "folder": "41_ship_never_stops",
+     "title": "Ship never stops",
+     "hook": "There is a ship with 165 homes that never stops sailing.",
+     "caption": "a ship with 165 homes that never stops?\n\n#travel #cruise #taxes",
+     "share": "10",
+     "why": "A wild test: a story far from our winner, to see if a new kind of video can work.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": 56,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgjWpa0CRLI",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DgjWpa0CRLI"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgjWpa0CRLI",
+       "url": "https://www.instagram.com/reel/DgjWpa0CRLI/",
+       "date": "2026-12-05",
+       "plays": 1729,
+       "likes": 15,
+       "comments": 1,
+       "shares": 0,
+       "saves": 0,
+       "x": 0.7,
+       "cover": "/preview/m/4aec853d91b0.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/4aec853d91b0.jpg"
+    },
+    {
+     "n": 42,
+     "folder": "42_citizenship_days",
+     "title": "Citizenship days",
+     "hook": "What if you apply for US citizenship one day too early?",
+     "caption": "apply for us citizenship one day early?\n\n#citizenship #usa #immigration",
+     "share": "70",
+     "why": "The same \"one day too long\" question, moved to people who live in the United States. The app counts days in every US state too, and US topics got shared a lot.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 55,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgjW3aUCw8D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DgjW3aUCw8D"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgjW3aUCw8D",
+       "url": "https://www.instagram.com/reel/DgjW3aUCw8D/",
+       "date": "2026-12-05",
+       "plays": 6456,
+       "likes": 88,
+       "comments": 0,
+       "shares": 19,
+       "saves": 48,
+       "x": 2.4,
+       "cover": "/preview/m/9d27a39be946.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/9d27a39be946.jpg"
+    }
+   ],
+   "cost": {
+    "usd": 0.74,
+    "partial": true,
+    "rate": 0.0556,
+    "lines": [
+     {
+      "what": "Video pictures (3D cartoon made with code, no Higgsfield)",
+      "tool": "Code",
+      "credits": null,
+      "usd": null,
+      "category": "Video clips"
+     },
+     {
+      "what": "Voice, music and sounds",
+      "tool": "ElevenLabs",
+      "credits": null,
+      "usd": null,
+      "category": "Voice"
+     },
+     {
+      "what": "Reading our own numbers (research)",
+      "tool": "Apify",
+      "credits": null,
+      "usd": 0.19,
+      "category": "Research"
+     },
+     {
+      "what": "Competitor research (10 viral reels)",
+      "tool": "Apify",
+      "credits": null,
+      "usd": 0.55,
+      "category": "Research"
+     }
+    ],
+    "note": null,
+    "credits": null,
+    "per_video": null
+   },
+   "split": {
+    "70": 14,
+    "20": 4,
+    "10": 2,
+    "test": 0
+   },
+   "posted_count": 10,
+   "plays": 109338
+  },
+  {
+   "id": "2026-11-26",
+   "title": "Batch 3: ten videos built on the winner",
+   "date": "2026-11-26",
+   "status": "posted",
+   "phase": "70/20/10",
+   "summary": "One reel got 88,000 plays, the rest about 2,000. So seven of ten new videos stay close to that winner, two step aside, one is a wild test.",
+   "insights": {
+    "own": [
+     "\"Overstay in Europe by one day\" got 88,000 plays in one day. The other ten reels had a middle value of 2,232 plays.",
+     "The winner asks a \"what if\" question about a small slip with a big price."
+    ],
+    "competitors": [],
+    "new": [
+     "New shapes: passport power, a baby born on a plane.",
+     "A first-person video: three border questions."
+    ]
+   },
+   "spend": {
+    "usd_per_credit": 0.0556,
+    "apify_usd": 0.15,
+    "lines": [
+     {
+      "what": "Video pictures (3D cartoon made with code, no Higgsfield)",
+      "tool": "Code",
+      "credits": null,
+      "note": "not tracked"
+     },
+     {
+      "what": "Voice, music and sounds",
+      "tool": "ElevenLabs",
+      "usd": null,
+      "note": "not tracked"
+     },
+     {
+      "what": "Reading our own numbers (research)",
+      "tool": "Apify",
+      "usd": 0.15
+     }
+    ]
+   },
+   "videos": [
+    {
+     "n": 13,
+     "folder": "13_overstay_america",
+     "title": "Overstay america",
+     "hook": "What if you overstay in America by just one day?",
+     "caption": "what if you overstay america by one day?\n\n#travel #usa #visa",
+     "share": "70",
+     "why": "Our reel \"overstay in Europe by one day\" got 88,000 plays, 39 times more than the others. This video stays close to it: the same kind of question with a new place or a new slip.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 49,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgNqSSjAwY9",
+     "on_disk": true,
+     "video": "/preview/m/54e132b2f903.mp4",
+     "cover": "/preview/m/3211696d50ee.jpg",
+     "posts": [
+      "DgNqSSjAwY9"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgNqSSjAwY9",
+       "url": "https://www.instagram.com/reel/DgNqSSjAwY9/",
+       "date": "2026-11-26",
+       "plays": 41735,
+       "likes": 601,
+       "comments": 15,
+       "shares": 362,
+       "saves": 207,
+       "x": 15.8,
+       "cover": "/preview/m/4eff64e6e30c.jpg"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "folder": "14_overstay_japan",
+     "title": "Overstay japan",
+     "hook": "What if you overstay in Japan by just one day?",
+     "caption": "what if you overstay japan by one day?\n\n#travel #japan #visa",
+     "share": "70",
+     "why": "Our reel \"overstay in Europe by one day\" got 88,000 plays, 39 times more than the others. This video stays close to it: the same kind of question with a new place or a new slip.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 48,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgT9OtnohgG",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DgT9OtnohgG"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgT9OtnohgG",
+       "url": "https://www.instagram.com/reel/DgT9OtnohgG/",
+       "date": "2026-11-29",
+       "plays": 75733,
+       "likes": 2525,
+       "comments": 35,
+       "shares": 422,
+       "saves": 493,
+       "x": 28.6,
+       "cover": "/preview/m/16e16371002a.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/16e16371002a.jpg"
+    },
+    {
+     "n": 15,
+     "folder": "15_overstay_dubai",
+     "title": "Overstay dubai",
+     "hook": "What if you overstay in Dubai by just one day?",
+     "caption": null,
+     "share": "70",
+     "why": "Our reel \"overstay in Europe by one day\" got 88,000 plays, 39 times more than the others. This video stays close to it: the same kind of question with a new place or a new slip.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 52,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 16,
+     "folder": "16_flight_cancelled_day_90",
+     "title": "Flight cancelled day 90",
+     "hook": "What if your flight is cancelled on day 90 in Europe?",
+     "caption": "flight cancelled on day 90 in europe?\n\n#travel #europe #visa",
+     "share": "70",
+     "why": "Our reel \"overstay in Europe by one day\" got 88,000 plays, 39 times more than the others. This video stays close to it: the same kind of question with a new place or a new slip.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 50,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/cd39e0329113.mp4",
+     "cover": "/preview/m/2c4529436b43.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 17,
+     "folder": "17_passport_expires_5_months",
+     "title": "Passport expires 5 months",
+     "hook": "What if your passport expires in 5 months?",
+     "caption": null,
+     "share": "70",
+     "why": "Our reel \"overstay in Europe by one day\" got 88,000 plays, 39 times more than the others. This video stays close to it: the same kind of question with a new place or a new slip.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 50,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 18,
+     "folder": "18_leave_europe_one_day",
+     "title": "Leave europe one day",
+     "hook": "What if you leave Europe for one day and come back?",
+     "caption": null,
+     "share": "70",
+     "why": "Our reel \"overstay in Europe by one day\" got 88,000 plays, 39 times more than the others. This video stays close to it: the same kind of question with a new place or a new slip.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 46,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 19,
+     "folder": "19_overstay_britain",
+     "title": "Overstay britain",
+     "hook": "What if you overstay in Britain by just one day?",
+     "caption": "what if you overstay britain by one day?\n\n#travel #uk #visa",
+     "share": "70",
+     "why": "Our reel \"overstay in Europe by one day\" got 88,000 plays, 39 times more than the others. This video stays close to it: the same kind of question with a new place or a new slip.",
+     "source": {
+      "type": "own",
+      "label": "Our top reel: \"overstay Europe by one day\"",
+      "url": "https://www.instagram.com/reel/DgJxkNhMO1J/"
+     },
+     "seconds": 50,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgRcHpuPi0S",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [
+      "DgRcHpuPi0S"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgRcHpuPi0S",
+       "url": "https://www.instagram.com/reel/DgRcHpuPi0S/",
+       "date": "2026-11-28",
+       "plays": 12876,
+       "likes": 211,
+       "comments": 3,
+       "shares": 92,
+       "saves": 97,
+       "x": 4.9,
+       "cover": "/preview/m/186fddaf49a7.jpg"
+      }
+     ],
+     "cover_fallback": "/preview/m/186fddaf49a7.jpg"
+    },
+    {
+     "n": 20,
+     "folder": "20_passport_power",
+     "title": "Passport power",
+     "hook": "One passport opens 193 countries. Another opens 22.",
+     "caption": null,
+     "share": "20",
+     "why": "A step away from the winner: the same travelers, a new shape of video.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": 57,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 21,
+     "folder": "21_born_on_a_plane",
+     "title": "Born on a plane",
+     "hook": "What if a baby is born on a plane?",
+     "caption": null,
+     "share": "20",
+     "why": "A step away from the winner: the same travelers, a new shape of video.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": 48,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 22,
+     "folder": "22_three_border_questions",
+     "title": "Three border questions",
+     "hook": "The border officer asks you 3 questions. Get one wrong and you fly home.",
+     "caption": null,
+     "share": "10",
+     "why": "A wild test: a first-person video with three border questions. Nothing like our winner.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": 52,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    }
+   ],
+   "cost": {
+    "usd": 0.15,
+    "partial": true,
+    "rate": 0.0556,
+    "lines": [
+     {
+      "what": "Video pictures (3D cartoon made with code, no Higgsfield)",
+      "tool": "Code",
+      "credits": null,
+      "usd": null,
+      "category": "Video clips"
+     },
+     {
+      "what": "Voice, music and sounds",
+      "tool": "ElevenLabs",
+      "credits": null,
+      "usd": null,
+      "category": "Voice"
+     },
+     {
+      "what": "Reading our own numbers (research)",
+      "tool": "Apify",
+      "credits": null,
+      "usd": 0.15,
+      "category": "Research"
+     }
+    ],
+    "note": null,
+    "credits": null,
+    "per_video": null
+   },
+   "split": {
+    "70": 7,
+    "20": 2,
+    "10": 1,
+    "test": 0
+   },
+   "posted_count": 3,
+   "plays": 130344
+  },
+  {
+   "id": "2026-11-23",
+   "title": "Batch 2: the ending test",
+   "date": "2026-11-23",
+   "status": "posted",
+   "phase": "wide test",
+   "summary": "Eight new stories that test three endings: a loop, \"save or send\", and the app. One of them became the big winner.",
+   "insights": {
+    "own": [
+     "In the first four videos people left when the app came up at the end."
+    ],
+    "competitors": [],
+    "new": [
+     "Three endings: loop, save or send, app.",
+     "Famous names: Formula 1 drivers, Michael Jordan, Boris Johnson.",
+     "New \"what if\" questions: overstay by one day, work on a tourist visa, born in America."
+    ]
+   },
+   "spend": {
+    "usd_per_credit": 0.0556,
+    "apify_usd": 0,
+    "lines": [
+     {
+      "what": "Video pictures (3D cartoon made with code, no Higgsfield)",
+      "tool": "Code",
+      "credits": null,
+      "note": "not tracked"
+     },
+     {
+      "what": "Voice, music and sounds",
+      "tool": "ElevenLabs",
+      "usd": null,
+      "note": "not tracked"
+     }
+    ]
+   },
+   "videos": [
+    {
+     "n": 5,
+     "folder": "05_f1_monaco",
+     "title": "F1 monaco",
+     "hook": "Lewis Hamilton, Max Verstappen and Lando Norris are neighbours.",
+     "caption": null,
+     "share": "test",
+     "why": "People stopped watching when the app came up at the end of the first four videos. So this batch tests three endings. This one ends with: a loop (the last line runs into the first, no app).",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": false,
+     "video": null,
+     "cover": null,
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 6,
+     "folder": "06_jordan_jock_tax",
+     "title": "Jordan jock tax",
+     "hook": "Michael Jordan won a final. Then California sent him a tax bill.",
+     "caption": "why did california tax michael jordan?\n\n#nba #michaeljordan #tax",
+     "share": "test",
+     "why": "People stopped watching when the app came up at the end of the first four videos. So this batch tests three endings. This one ends with: a loop (the last line runs into the first, no app).",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/e4ce8184e5dd.mp4",
+     "cover": "/preview/m/1304e53fba12.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 7,
+     "folder": "07_boris_johnson_us_tax",
+     "title": "Boris johnson us tax",
+     "hook": "Boris Johnson sold his house in London. America sent him the tax bill.",
+     "caption": "why did america tax boris johnson?\n\n#borisjohnson #usa #tax",
+     "share": "test",
+     "why": "People stopped watching when the app came up at the end of the first four videos. So this batch tests three endings. This one ends with: save or send (no app).",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/c621c1d65cc8.mp4",
+     "cover": "/preview/m/5b6a3238dca1.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 8,
+     "folder": "08_overstay_one_day",
+     "title": "Overstay in Europe by one day",
+     "hook": "What if you overstay in Europe by just one day?",
+     "caption": "what if you overstay europe by one day?\n\n#travel #europe #visa",
+     "share": "test",
+     "why": "People stopped watching when the app came up at the end of the first four videos. So this batch tests three endings. This one ends with: the app in the last shots.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": 49,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "posted_code": "DgJxkNhMO1J",
+     "on_disk": true,
+     "video": "/preview/m/a9a6fd198c55.mp4",
+     "cover": "/preview/m/2208043d94da.jpg",
+     "posts": [
+      "DgJxkNhMO1J"
+     ],
+     "usd": null,
+     "live": [
+      {
+       "code": "DgJxkNhMO1J",
+       "url": "https://www.instagram.com/reel/DgJxkNhMO1J/",
+       "date": "2026-11-25",
+       "plays": 98746,
+       "likes": 2175,
+       "comments": 73,
+       "shares": 720,
+       "saves": 365,
+       "x": 37.3,
+       "cover": "/preview/m/37037c469ead.jpg"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "folder": "09_laptop_tourist_visa",
+     "title": "Laptop tourist visa",
+     "hook": "What if you work on your laptop on a tourist visa?",
+     "caption": "can you work on a tourist visa?\n\n#digitalnomad #travel #visa",
+     "share": "test",
+     "why": "People stopped watching when the app came up at the end of the first four videos. So this batch tests three endings. This one ends with: save or send (no app).",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/a6901c8d2553.mp4",
+     "cover": "/preview/m/80100bbda630.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 10,
+     "folder": "10_born_in_america",
+     "title": "Born in america",
+     "hook": "What if you are born in America and leave as a baby?",
+     "caption": "what if you were born in america?\n\n#usa #tax #expat",
+     "share": "test",
+     "why": "People stopped watching when the app came up at the end of the first four videos. So this batch tests three endings. This one ends with: save or send (no app).",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/5ffb0510e89a.mp4",
+     "cover": "/preview/m/62a5a7bb04d6.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 11,
+     "folder": "11_uk_midnight_rule",
+     "title": "Uk midnight rule",
+     "hook": "You leave Britain at 11:59 pm. Did that day count?",
+     "caption": "you leave at 11:59 pm. did it count?\n\n#uk #tax #travel",
+     "share": "test",
+     "why": "People stopped watching when the app came up at the end of the first four videos. So this batch tests three endings. This one ends with: the app in the last shots.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/0c5ad59da1c4.mp4",
+     "cover": "/preview/m/9f23d6a53322.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 12,
+     "folder": "12_europe_face_scan",
+     "title": "Europe face scan",
+     "hook": "Europe no longer stamps your passport. It scans your face.",
+     "caption": "europe scans your face now. why?\n\n#travel #europe #passport",
+     "share": "test",
+     "why": "People stopped watching when the app came up at the end of the first four videos. So this batch tests three endings. This one ends with: the app in the last shots.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/e3f407f144c3.mp4",
+     "cover": "/preview/m/af7a7482a37e.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    }
+   ],
+   "cost": {
+    "usd": null,
+    "partial": true,
+    "rate": 0.0556,
+    "lines": [
+     {
+      "what": "Video pictures (3D cartoon made with code, no Higgsfield)",
+      "tool": "Code",
+      "credits": null,
+      "usd": null,
+      "category": "Video clips"
+     },
+     {
+      "what": "Voice, music and sounds",
+      "tool": "ElevenLabs",
+      "credits": null,
+      "usd": null,
+      "category": "Voice"
+     }
+    ],
+    "note": null,
+    "credits": null,
+    "per_video": null
+   },
+   "split": {
+    "70": 0,
+    "20": 0,
+    "10": 0,
+    "test": 8
+   },
+   "posted_count": 1,
+   "plays": 98746
+  },
+  {
+   "id": "2026-11-20",
+   "title": "Batch 1: the first four videos",
+   "date": "2026-11-20",
+   "status": "posted",
+   "phase": "wide test",
+   "summary": "The first four 3D cartoon videos. Four different day-count stories to see what people watch.",
+   "insights": {
+    "own": [
+     "No numbers yet: this was the very first batch."
+    ],
+    "competitors": [
+     "We looked at three viral reels before writing."
+    ],
+    "new": [
+     "A 3D cartoon made fully with code.",
+     "Four different topics: tax days, living in no country, a star caught by day counting, 91 days in Europe."
+    ]
+   },
+   "spend": {
+    "usd_per_credit": 0.0556,
+    "apify_usd": 0.02,
+    "lines": [
+     {
+      "what": "Video pictures (3D cartoon made with code, no Higgsfield)",
+      "tool": "Code",
+      "credits": null,
+      "note": "not tracked"
+     },
+     {
+      "what": "Voice, music and sounds",
+      "tool": "ElevenLabs",
+      "usd": null,
+      "note": "not tracked"
+     },
+     {
+      "what": "Competitor research (three reels)",
+      "tool": "Apify",
+      "usd": 0.02
+     }
+    ]
+   },
+   "videos": [
+    {
+     "n": 1,
+     "folder": "01_tax_resident_16_days",
+     "title": "Tax resident 16 days",
+     "hook": "You can become a tax resident in 16 days.",
+     "caption": "a tax resident in just 16 days?\n\n#tax #expat #travel",
+     "share": "test",
+     "why": "One of the first four videos. A guess about what travelers care about: a day-count rule told as a short \"what if\" story.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/f30e51c83a68.mp4",
+     "cover": "/preview/m/15462d91b2ee.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 2,
+     "folder": "02_resident_of_nowhere",
+     "title": "Resident of nowhere",
+     "hook": "What if you never stayed in one country for 183 days?",
+     "caption": "what if you lived in no country at all?\n\n#travel #tax #nomad",
+     "share": "test",
+     "why": "One of the first four videos. A guess about what travelers care about: a day-count rule told as a short \"what if\" story.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/f133e31f7b5e.mp4",
+     "cover": "/preview/m/0a3b1869974d.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 3,
+     "folder": "03_shakira_days",
+     "title": "Shakira days",
+     "hook": "How did Spain catch Shakira? They counted her days.",
+     "caption": "how did spain catch shakira?\n\n#shakira #spain #tax",
+     "share": "test",
+     "why": "One of the first four videos. A guess about what travelers care about: a day-count rule told as a short \"what if\" story.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/f90b36ab93cf.mp4",
+     "cover": "/preview/m/04162ef5b5e2.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    },
+    {
+     "n": 4,
+     "folder": "04_europe_91_days",
+     "title": "Europe 91 days",
+     "hook": "Stay in Europe for 91 days. Here is what happens.",
+     "caption": "what if you stay in europe for 91 days?\n\n#travel #europe #visa",
+     "share": "test",
+     "why": "One of the first four videos. A guess about what travelers care about: a day-count rule told as a short \"what if\" story.",
+     "source": {
+      "type": "new",
+      "label": "Our own idea"
+     },
+     "seconds": null,
+     "credits": null,
+     "status": "ready",
+     "format": "3D",
+     "note": "Posted in November. Not on the page now.",
+     "on_disk": true,
+     "video": "/preview/m/01e953fdec0f.mp4",
+     "cover": "/preview/m/74c60cfac77a.jpg",
+     "posts": [],
+     "usd": null,
+     "live": []
+    }
+   ],
+   "cost": {
+    "usd": 0.02,
+    "partial": true,
+    "rate": 0.0556,
+    "lines": [
+     {
+      "what": "Video pictures (3D cartoon made with code, no Higgsfield)",
+      "tool": "Code",
+      "credits": null,
+      "usd": null,
+      "category": "Video clips"
+     },
+     {
+      "what": "Voice, music and sounds",
+      "tool": "ElevenLabs",
+      "credits": null,
+      "usd": null,
+      "category": "Voice"
+     },
+     {
+      "what": "Competitor research (three reels)",
+      "tool": "Apify",
+      "credits": null,
+      "usd": 0.02,
+      "category": "Research"
+     }
+    ],
+    "note": null,
+    "credits": null,
+    "per_video": null
+   },
+   "split": {
+    "70": 0,
+    "20": 0,
+    "10": 0,
+    "test": 4
+   },
+   "posted_count": 0,
+   "plays": 0
+  }
+ ],
+ "money": {
+  "total_usd": 114.85,
+  "categories": {
+   "Research": {
+    "usd": 1.51,
+    "tracked": 6,
+    "untracked": 0
+   },
+   "Video clips": {
+    "usd": 110.81,
+    "tracked": 6,
+    "untracked": 5
+   },
+   "Voice": {
+    "usd": 2.52,
+    "tracked": 2,
+    "untracked": 6
+   },
+   "Music": {
+    "usd": 0.0,
+    "tracked": 0,
+    "untracked": 1
+   }
+  },
+  "research": [
+   {
+    "what": "Reading our own numbers",
+    "tool": "Apify",
+    "date": "2026-12-09",
+    "usd": 0.1,
+    "in_batch": true
+   },
+   {
+    "what": "Competitor research",
+    "tool": "Apify",
+    "date": "2026-12-09",
+    "usd": 0.51,
+    "in_batch": true
+   }
+  ],
+  "videos_priced": 21,
+  "videos_total": 66,
+  "avg_video_usd": 5.42,
+  "batches_untracked": 6
+ },
+ "learn": {
+  "by_format": [
+   {
+    "name": "3D",
+    "count": 17,
+    "median": 7676,
+    "average": 20223,
+    "best": 98746
+   },
+   {
+    "name": "realistic",
+    "count": 11,
+    "median": 2227,
+    "average": 3332,
+    "best": 12188
+   }
+  ],
+  "by_share": [
+   {
+    "name": "70",
+    "count": 10,
+    "median": 13580,
+    "average": 21179,
+    "best": 75733
+   },
+   {
+    "name": "20",
+    "count": 2,
+    "median": 13083,
+    "average": 13083,
+    "best": 23972
+   },
+   {
+    "name": "10",
+    "count": 1,
+    "median": 1729,
+    "average": 1729,
+    "best": 1729
+   },
+   {
+    "name": "test",
+    "count": 15,
+    "median": 2225,
+    "average": 9384,
+    "best": 98746
+   }
+  ],
+  "test_until": 30
+ },
+ "outliers": [
+  {
+   "code": "DffOhJCBlgt",
+   "url": "https://www.instagram.com/reel/DffOhJCBlgt/",
+   "account": "immigrationtv",
+   "date": "2026-11-08",
+   "age_days": 31,
+   "plays": 13086369,
+   "likes": 234568,
+   "comments": 1144,
+   "seconds": 59,
+   "caption": "🇺🇸✈️ U.S. Airport Immigration Check: Will They Let Me Enter with My Tourist Visa?\n\nWhat happens when you arrive at a U.S. airport with a B1/B2 tourist visa?\n\nIn this video, I show you what an interview with a U.S. immigration officer might look like when going through passport control at the airport.\n\nThe Immigration officer asks me several questions to determine whether I can be admitted to the U",
+   "score": 129.5,
+   "basis": "median of the keyword search",
+   "source": "keyword search",
+   "cover": "/preview/m/b34d365d874e.jpg"
+  },
+  {
+   "code": "Df4kLVjCJ61",
+   "url": "https://www.instagram.com/reel/Df4kLVjCJ61/",
+   "account": "jeffandlaurenshow",
+   "date": "2026-11-18",
+   "age_days": 21,
+   "plays": 11794259,
+   "likes": 390223,
+   "comments": 2894,
+   "seconds": 172,
+   "caption": "Holiday Air Travel and Airpot Tips! ✈️\nQuick tips for navigating one of the busiest travel times of the year! #airport #holidaytravel #travel",
+   "score": 116.7,
+   "basis": "median of the keyword search",
+   "source": "keyword search",
+   "cover": "/preview/m/336b41deb960.jpg"
+  },
+  {
+   "code": "DgciIgpRhQ6",
+   "url": "https://www.instagram.com/reel/DgciIgpRhQ6/",
+   "account": "sakshimehrotraa",
+   "date": "2026-12-02",
+   "age_days": 7,
+   "plays": 7232082,
+   "likes": 122591,
+   "comments": 1949,
+   "seconds": 11,
+   "caption": "Lost aura but saved money🌝🤡\n\n#travelvideos #airport #extraluggage \n\n[Travelling, Travelling hacks, Solo travel, Solo, Airport hacks, Airport, Luggage hack, Extra Luggage, Relatable Videos, Travel Funny Videos, Funny videos, Funny Video ]",
+   "score": 71.6,
+   "basis": "median of the keyword search",
+   "source": "keyword search",
+   "cover": "/preview/m/a60a12560a62.jpg"
+  },
+  {
+   "code": "DgYEDvotqwj",
+   "url": "https://www.instagram.com/reel/DgYEDvotqwj/",
+   "account": "blessfulness4",
+   "date": "2026-11-30",
+   "age_days": 9,
+   "plays": 72823,
+   "likes": 1385,
+   "comments": 21,
+   "seconds": 88,
+   "caption": "STOP throwing away your boarding pass! ✈️🚨\n\nThat “harmless” piece of paper holds the key to your passport details, home address, and private life. Watch till the end for 5 rules that could save you! 🔒\n\nTag someone who always leaves theirs in the seat pocket or airport bin 👇🧳\n\n#TravelTips #TravelSafety #AirportHacks #BoardingPass #FlightTips PrivacyMatters TravelSmart",
+   "score": 51.7,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/92c064d30dc9.jpg"
+  },
+  {
+   "code": "DgVa8y1te05",
+   "url": "https://www.instagram.com/reel/DgVa8y1te05/",
+   "account": "blessfulness4",
+   "date": "2026-11-29",
+   "age_days": 10,
+   "plays": 71542,
+   "likes": 2622,
+   "comments": 41,
+   "seconds": 125,
+   "caption": "Be kind, not careless: Their luggage. Their responsibility. Your freedom! 🧳⚠️\nWould you help a stranger with their bag on a flight? 👇💬\n\n#TravelTips #AirportSafety #DubaiFlight #TravelAlert #FlightSafety KnowBeforeYouFly TravelWarning SmartTravel ViralStory",
+   "score": 50.8,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/60abcb14e8b9.jpg"
+  },
+  {
+   "code": "DgV3EoUh3TR",
+   "url": "https://www.instagram.com/reel/DgV3EoUh3TR/",
+   "account": "immigrationtv",
+   "date": "2026-11-29",
+   "age_days": 10,
+   "plays": 4450265,
+   "likes": 138311,
+   "comments": 319,
+   "seconds": 64,
+   "caption": "🇺🇸 A tourist lands in the USA and faces the immigration officer. Follow the meter with every answer: will he get in or not?\n\nAI-simulated video. We are not immigration officers and do not work for the U.S. government.\n\n#immigration #touristvisa #airport #usa #unitedstates",
+   "score": 44.0,
+   "basis": "median of the keyword search",
+   "source": "keyword search",
+   "cover": "/preview/m/65c815f26b47.jpg"
+  },
+  {
+   "code": "DgMXxuztebl",
+   "url": "https://www.instagram.com/reel/DgMXxuztebl/",
+   "account": "blessfulness4",
+   "date": "2026-11-26",
+   "age_days": 13,
+   "plays": 53897,
+   "likes": 1706,
+   "comments": 34,
+   "seconds": 99,
+   "caption": "✈️ YOUR SUITCASE COULD GET YOU INTO TROUBLE WITHOUT YOU KNOWING IT! 😳\n\nImagine arriving in another country only to discover that someone has switched your luggage tag and attached your identity to someone else’s suitcase. 😱\n\nBefore your next flight, watch this video. These 5 simple precautions could save you a serious nightmare at the airport.\n\nNever travel carelessly. CHECK YOUR BAG BEFORE YOU FL",
+   "score": 38.3,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/da01f2068831.jpg"
+  },
+  {
+   "code": "Dfo-9xTDD45",
+   "url": "https://www.instagram.com/reel/Dfo-9xTDD45/",
+   "account": "thefactile",
+   "date": "2026-11-12",
+   "age_days": 27,
+   "plays": 34846,
+   "likes": 846,
+   "comments": 9,
+   "seconds": 269,
+   "caption": "Most USELESS Coastlines Ever!\n\nHaving a coastline sounds like a huge advantage, but what if your coastline is almost useless?\n\nSome countries have access to the ocean but barely have any room to reach it. Others have thousands of kilometers of coastline, yet much of it is frozen, dangerous, or difficult to use.\n\nIn this video, we're looking at 10 countries with some of the strangest and most usele",
+   "score": 10.1,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/8b94e8ad95dc.jpg"
+  },
+  {
+   "code": "Dgs32bziYCP",
+   "url": "https://www.instagram.com/reel/Dgs32bziYCP/",
+   "account": "freedomwatchgb",
+   "date": "2026-12-08",
+   "age_days": 1,
+   "plays": 979157,
+   "likes": 50514,
+   "comments": 4034,
+   "seconds": 131,
+   "caption": "The IQ Is Struggling With This One.",
+   "score": 9.7,
+   "basis": "median of the keyword search",
+   "source": "keyword search",
+   "cover": "/preview/m/517abf8712cc.jpg"
+  },
+  {
+   "code": "Dgf0gENhqoH",
+   "url": "https://www.instagram.com/reel/Dgf0gENhqoH/",
+   "account": "blessfulness4",
+   "date": "2026-12-03",
+   "age_days": 6,
+   "plays": 12005,
+   "likes": 261,
+   "comments": 8,
+   "seconds": 99,
+   "caption": "She arrived with ONLY a handbag… and got arrested at the airport! 😳✈️\n\nA suitcase packed with 100+ bottles of codeine was allegedly checked in under HER name before she even got to the terminal. 🚨\n\nWatch till the end for 5 airport rules that could save you on your next trip—SAVE this before you fly & TAG a frequent traveller! 🧳👇\n\nWhat would you do if officers handed you a bag with your name on it?",
+   "score": 8.5,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/11ce0eb9a339.jpg"
+  },
+  {
+   "code": "Df8HKXhpi56",
+   "url": "https://www.instagram.com/reel/Df8HKXhpi56/",
+   "account": "karltondennis",
+   "date": "2026-11-19",
+   "age_days": 20,
+   "plays": 242122,
+   "likes": 5685,
+   "comments": 56,
+   "seconds": 44,
+   "caption": "A $400,000 salary and $250,000 in business profit can leave you with almost the same take home pay. \n\nWhich one would you pick?\n\nIf you're a millionaire and want to keep more of what you make, comment \"WEALTH\" and I'll send you the link to book a call with my team at Tax Alchemy.",
+   "score": 8.0,
+   "basis": "18 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/d55a3763fc7b.jpg"
+  },
+  {
+   "code": "Dgha20bAeN_",
+   "url": "https://www.instagram.com/reel/Dgha20bAeN_/",
+   "account": "hypercrow_music",
+   "date": "2026-12-04",
+   "age_days": 5,
+   "plays": 810588,
+   "likes": 71114,
+   "comments": 1308,
+   "seconds": 27,
+   "caption": "Purpose of your trip🔥🔥🥀🔥🥀🔥🔥🥀",
+   "score": 8.0,
+   "basis": "median of the keyword search",
+   "source": "keyword search",
+   "cover": "/preview/m/eccca0931520.jpg"
+  },
+  {
+   "code": "Df9-KvytCl8",
+   "url": "https://www.instagram.com/reel/Df9-KvytCl8/",
+   "account": "realisamays",
+   "date": "2026-11-20",
+   "age_days": 19,
+   "plays": 155625,
+   "likes": 2812,
+   "comments": 131,
+   "seconds": 146,
+   "caption": "Reindeer sleds in January. Tulips in spring. LEGOLAND in July. Christmas on a beach in December. One trip for every month, all of them kid-approved.\n\nWhich month is your family’s? Comment LEARN for how I pay for these with points 📅\n\n#FamilyTravel #TravelWithKids #FamilyVacationIdeas #BucketListTravel #TravelMom\n\n©️ 2026 The Miles Academy LLC. All Rights Reserved.\nOriginal content created by Lisa M",
+   "score": 7.2,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/ecee5370ff37.jpg"
+  },
+  {
+   "code": "Dgk0omnOZPp",
+   "url": "https://www.instagram.com/reel/Dgk0omnOZPp/",
+   "account": "protect.yourwealth",
+   "date": "2026-12-05",
+   "age_days": 4,
+   "plays": 85544,
+   "likes": 1723,
+   "comments": 43,
+   "seconds": 65,
+   "caption": "RUNNING YOUR OWN COMPANY AND PAYING 1% TAX IN THE EU SOUNDS TOO GOOD TO BE LEGAL... IT IS LEGAL. IF YOU SET IT UP RIGHT IN ROMANIA. 🇷🇴\n\nthe \"company tax eats everything\" trap:\nyou think opening a company in europe means 20-30% on your profits, an accountant on speed dial and a mountain of forms. you assume tiny company taxes only exist on far-away islands. you are wrong. romania has one inside the",
+   "score": 6.6,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/93590abc179c.jpg"
+  },
+  {
+   "code": "Dfuv3kXAgcP",
+   "url": "https://www.instagram.com/reel/Dfuv3kXAgcP/",
+   "account": "protect.yourwealth",
+   "date": "2026-11-14",
+   "age_days": 25,
+   "plays": 67958,
+   "likes": 888,
+   "comments": 27,
+   "seconds": 73,
+   "caption": "PAYING 9% ON YOUR COMPANY'S FIRST €100,000 OF PROFIT SOUNDS TOO GOOD TO BE LEGAL... IT IS LEGAL. IF YOU REALLY MOVE TO MONTENEGRO. 🇲🇪\n\nthe \"low tax means sketchy\" trap:\nyou think that a 9% company tax only exists on some island nobody can find on a map. you assume that opening a company there is enough. you are wrong. you are confusing a registered company with a real move.\n\nthe brutal truth:\nmont",
+   "score": 5.3,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/5a60cb3e9ed2.jpg"
+  },
+  {
+   "code": "Dgrn8mJx816",
+   "url": "https://www.instagram.com/reel/Dgrn8mJx816/",
+   "account": "miquel_girones",
+   "date": "2026-12-08",
+   "age_days": 1,
+   "plays": 13588,
+   "likes": 192,
+   "comments": 70,
+   "seconds": 31,
+   "caption": "0% On Dividends For 6 Years 🇪🇸💰\n\nComment the word \"BECKHAM\" and I'll send you the guide to Spain's Beckham Law.\n\n#BeckhamLaw #Spain #MoveToSpain #Marbella #TaxResidency",
+   "score": 4.7,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/f694f52fd91c.jpg"
+  },
+  {
+   "code": "DgpBuXkCQpe",
+   "url": "https://www.instagram.com/reel/DgpBuXkCQpe/",
+   "account": "miquel_girones",
+   "date": "2026-12-07",
+   "age_days": 2,
+   "plays": 13020,
+   "likes": 399,
+   "comments": 178,
+   "seconds": 31,
+   "caption": "20+ Banks You Can Open Remotely 📱🏦\n\nComment the word \"BANKS\" and I'll send you the full list of banks you can open remotely.\n\n#RemoteBanking #OffshoreBanking #Panama #Gibraltar #CryptoBanking",
+   "score": 4.5,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/e24a37032781.jpg"
+  },
+  {
+   "code": "DgDWL6YDfH7",
+   "url": "https://www.instagram.com/reel/DgDWL6YDfH7/",
+   "account": "protect.yourwealth",
+   "date": "2026-11-22",
+   "age_days": 17,
+   "plays": 54345,
+   "likes": 897,
+   "comments": 14,
+   "seconds": 67,
+   "caption": "LIVING IN THE EU FOR 18 MONTHS AND PAYING 0 CROATIAN INCOME TAX ON YOUR REMOTE PAY SOUNDS TOO GOOD TO BE LEGAL... IT IS LEGAL. IF YOU'RE NOT AN EU CITIZEN AND WORK FOR A COMPANY OUTSIDE CROATIA. 🇭🇷\n\nthe \"laptop in europe\" trap:\nyou think working from a laptop in europe means paying european income tax, or hiding from it. you assume there's no official way to live there and work for clients abroad.",
+   "score": 4.2,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/2abb56ed2c43.jpg"
+  },
+  {
+   "code": "DgahjioMGvF",
+   "url": "https://www.instagram.com/reel/DgahjioMGvF/",
+   "account": "protect.yourwealth",
+   "date": "2026-12-01",
+   "age_days": 8,
+   "plays": 50380,
+   "likes": 876,
+   "comments": 7,
+   "seconds": 80,
+   "caption": "PAYING ABOUT €4 A MONTH OF INCOME TAX AS A FREELANCER IN THE EU SOUNDS TOO GOOD TO BE LEGAL... IT IS LEGAL. IF YOU REALLY LIVE IN THE CZECH REPUBLIC AND STAY UNDER THE LIMIT. 🇨🇿\n\nthe \"freelancer in europe\" trap:\nyou think working for yourself in the eu means paying half your income in tax and social charges, plus an accountant to fill in the forms. you assume flat, simple taxes only exist on islan",
+   "score": 3.9,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/936478e86b63.jpg"
+  },
+  {
+   "code": "DfhpfzsOkC3",
+   "url": "https://www.instagram.com/reel/DfhpfzsOkC3/",
+   "account": "charbelac_official",
+   "date": "2026-11-09",
+   "age_days": 30,
+   "plays": 9980,
+   "likes": 203,
+   "comments": 4,
+   "seconds": 32,
+   "caption": "Not every passport belongs in your strategy.",
+   "score": 3.7,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/86d4e2798572.jpg"
+  },
+  {
+   "code": "DfQKVoDDpXB",
+   "url": "https://www.instagram.com/reel/DfQKVoDDpXB/",
+   "account": "ndainternet",
+   "date": "2026-11-02",
+   "age_days": 37,
+   "plays": 164203,
+   "likes": 7899,
+   "comments": 54,
+   "seconds": 82,
+   "caption": "Do you like this Minecraft server system? #minecraft #gaming #fyp",
+   "score": 3.7,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/dd41a3e1b641.jpg"
+  },
+  {
+   "code": "DgavywyJuIg",
+   "url": "https://www.instagram.com/reel/DgavywyJuIg/",
+   "account": "realisamays",
+   "date": "2026-12-01",
+   "age_days": 8,
+   "plays": 77870,
+   "likes": 2344,
+   "comments": 72,
+   "seconds": 86,
+   "caption": "Which one would you have done on your first day there? 🗾\n\n#JapanTravel #FirstTimeInJapan #JapanEtiquette #TravelTips #JapanTrip\n\n©️ 2026 The Miles Academy LLC. All Rights Reserved.\nOriginal content created by Lisa Mays. Filmed on November 21, 2026.\nCreator: Lisa Mays\nCopyright Owner: The Miles Academy LLC\nOfficial Creator Account: @realisamays\n\nThis original audiovisual work is owned by The Miles ",
+   "score": 3.6,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/27f9e65cea08.jpg"
+  },
+  {
+   "code": "De94dUuN-1A",
+   "url": "https://www.instagram.com/reel/De94dUuN-1A/",
+   "account": "amelietravelss",
+   "date": "2026-10-26",
+   "age_days": 44,
+   "plays": 8832,
+   "likes": 308,
+   "comments": 4,
+   "seconds": 15,
+   "caption": "I just came back from a trip to London 🇬🇧\n\nI’ve been to London 4 times and I still haven’t seen the whole city. There’s so many things to do, areas to see - it’s impossible to see in only a days.\n\nWho has London on their 2027 travel bucket list?",
+   "score": 3.6,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/53006b97d4ea.jpg"
+  },
+  {
+   "code": "Df727iVDAf6",
+   "url": "https://www.instagram.com/reel/Df727iVDAf6/",
+   "account": "thefactile",
+   "date": "2026-11-19",
+   "age_days": 20,
+   "plays": 11230,
+   "likes": 164,
+   "comments": 2,
+   "seconds": 29,
+   "caption": "One City, Two Different States! 🇺🇸\n\nDid you know some American cities are actually divided by state borders? 🤯\n\nFrom Bristol, split between Tennessee and Virginia, to Texarkana, shared by Texas and Arkansas, and the famous Kansas City area, where Missouri and Kansas meet!\n\nThese unusual state borders create some of the most fascinating geographical locations in America.\n\nWhich city surprised you t",
+   "score": 3.3,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/6714d0880fdb.jpg"
+  },
+  {
+   "code": "DgQtaz3qQHo",
+   "url": "https://www.instagram.com/reel/DgQtaz3qQHo/",
+   "account": "karltondennis",
+   "date": "2026-11-27",
+   "age_days": 12,
+   "plays": 90222,
+   "likes": 2525,
+   "comments": 144,
+   "seconds": 105,
+   "caption": "Jeff Bezos asked why a nurse in Queens making $75,000 pays more than $1,000 a month in taxes.\n\nI talk about this all the time. You spend years in school to help people, then work the first several months of every year for the government before a dollar is yours.\n\nThe bottom half of earners pay about 3% of the income taxes in this country. The system was not supposed to be set up this way.\n\nIf you'",
+   "score": 3.0,
+   "basis": "18 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/c246f0265e9d.jpg"
+  },
+  {
+   "code": "DgqSiczhCOY",
+   "url": "https://www.instagram.com/reel/DgqSiczhCOY/",
+   "account": "blessfulness4",
+   "date": "2026-12-07",
+   "age_days": 2,
+   "plays": 4236,
+   "likes": 106,
+   "comments": 4,
+   "seconds": 126,
+   "caption": "✈️ NEVER do these 3 things at the airport… #3 gets almost everyone! 👀🚨\n\nBeing “nice” or careless at the terminal could cost you your freedom, your money, or your privacy. Watch till the end & SAVE this before your next flight! 🧳🔐\n#AirportSafety #TravelTips #FlightHacks #TravelSmart SafeTravels AirportHacks TravelWarning FrequentFlyer TravelAlert SafetyFirst",
+   "score": 3.0,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/7314c6af07ac.jpg"
+  },
+  {
+   "code": "DfSvJT7lNEF",
+   "url": "https://www.instagram.com/reel/DfSvJT7lNEF/",
+   "account": "ndainternet",
+   "date": "2026-11-03",
+   "age_days": 36,
+   "plays": 117202,
+   "likes": 6483,
+   "comments": 194,
+   "seconds": 64,
+   "caption": "Should GTA 7 be in Liberty City? #gta #grandtheftauto #gtaonline #gaming #fyp",
+   "score": 2.7,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/fe23eb255c03.jpg"
+  },
+  {
+   "code": "DgpZhWDB1py",
+   "url": "https://www.instagram.com/reel/DgpZhWDB1py/",
+   "account": "miquel_girones",
+   "date": "2026-12-07",
+   "age_days": 2,
+   "plays": 7769,
+   "likes": 87,
+   "comments": 22,
+   "seconds": 34,
+   "caption": "Bank ANYWHERE And Still Pay 0% 🇵🇾🏦\n\nComment the word \"PARAGUAY\" and I'll send you the complete Paraguay tax residency guide.\n\n#Paraguay #ParaguayResidency #TerritorialTax #USLLC #ZeroTax",
+   "score": 2.7,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/6ece1590d37c.jpg"
+  },
+  {
+   "code": "DfxUjygm5FL",
+   "url": "https://www.instagram.com/reel/DfxUjygm5FL/",
+   "account": "protect.yourwealth",
+   "date": "2026-11-15",
+   "age_days": 24,
+   "plays": 33173,
+   "likes": 550,
+   "comments": 9,
+   "seconds": 71,
+   "caption": "IF I HAD $10,000 AND A LAPTOP, I'D APPLY FOR AN ISLAND VISA THAT COSTS $0. HERE'S EXACTLY HOW THE MAURITIUS PREMIUM VISA WORKS. 🇲🇺\n\nthe \"laptop on an island\" trap:\nyou think that working from a laptop on an island means nobody can tax you. you assume a visa decides where you pay. you are wrong. you are confusing where you sit with where your income is taxed.\n\nthe brutal truth:\nmauritius gives a pr",
+   "score": 2.6,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/3f91d2b54d98.jpg"
+  },
+  {
+   "code": "Dgpo2kAIq0m",
+   "url": "https://www.instagram.com/reel/Dgpo2kAIq0m/",
+   "account": "miquel_girones",
+   "date": "2026-12-07",
+   "age_days": 2,
+   "plays": 7221,
+   "likes": 147,
+   "comments": 40,
+   "seconds": 30,
+   "caption": "Forget Bugattis, Collect Passports 🪪💎\n\nComment the word \"CITIZENSHIP\" and I'll send you the guide to second passports.\n\n#SecondPassport #Citizenship #Passport #DualCitizenship #PlanB",
+   "score": 2.5,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/f6938934e21e.jpg"
+  },
+  {
+   "code": "DgVXzWNBhYJ",
+   "url": "https://www.instagram.com/reel/DgVXzWNBhYJ/",
+   "account": "protect.yourwealth",
+   "date": "2026-11-29",
+   "age_days": 10,
+   "plays": 29254,
+   "likes": 473,
+   "comments": 2,
+   "seconds": 77,
+   "caption": "0% PROFIT TAX ON THE SOFTWARE YOUR COMPANY SELLS ABROAD SOUNDS TOO GOOD TO BE LEGAL... IT IS LEGAL. IF THE WORK REALLY HAPPENS IN GEORGIA. 🇬🇪\n\nthe \"a company means 20% tax\" trap:\nyou think every company pays 20 or 25% on its profit, wherever you open it. you assume the only alternatives are tropical islands and shady structures. you are wrong. georgia has a status written for small it companies.\n\n",
+   "score": 2.3,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/b81415edea65.jpg"
+  },
+  {
+   "code": "Dfm_6bhtXne",
+   "url": "https://www.instagram.com/reel/Dfm_6bhtXne/",
+   "account": "charbelac_official",
+   "date": "2026-11-11",
+   "age_days": 28,
+   "plays": 5922,
+   "likes": 91,
+   "comments": 3,
+   "seconds": 34,
+   "caption": "Your nationality shouldn’t limit your global mobility.",
+   "score": 2.2,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/ef7c373993a7.jpg"
+  },
+  {
+   "code": "DgqGTxRzXfy",
+   "url": "https://www.instagram.com/reel/DgqGTxRzXfy/",
+   "account": "protect.yourwealth",
+   "date": "2026-12-07",
+   "age_days": 2,
+   "plays": 28858,
+   "likes": 441,
+   "comments": 5,
+   "seconds": 64,
+   "caption": "RUNNING YOUR OWN COMPANY AND PAYING 0% COMPANY TAX IN THE EU SOUNDS TOO GOOD TO BE LEGAL... IT IS LEGAL. IF YOU SET IT UP RIGHT IN LITHUANIA. 🇱🇹\n\nthe \"company tax eats everything\" trap:\nyou think opening a company in europe means 20-30% on your profits, an accountant on speed dial and a mountain of forms. you assume a zero rate only exists on far-away islands. you are wrong. lithuania has one insi",
+   "score": 2.2,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/bc3c6a749852.jpg"
+  },
+  {
+   "code": "Df7oQW1NsTx",
+   "url": "https://www.instagram.com/reel/Df7oQW1NsTx/",
+   "account": "realisamays",
+   "date": "2026-11-19",
+   "age_days": 20,
+   "plays": 45896,
+   "likes": 989,
+   "comments": 9,
+   "seconds": 117,
+   "caption": "Everyone keeps booking the same beach. These five spots took my breath away and none of them need a flight overseas.\nSave this for a surprise weekend with the kids 🗺️\n#WeekendGetaways #HiddenGems #RoadTripUSA #FamilyTravel #USTravel\n\n©️ 2026 The Miles Academy LLC. All Rights Reserved.\nOriginal content created by Lisa Mays. Filmed on November 7, 2026.\nCreator: Lisa Mays\nCopyright Owner: The Miles A",
+   "score": 2.1,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/b49803dd38f1.jpg"
+  },
+  {
+   "code": "DfAG_YnNCAL",
+   "url": "https://www.instagram.com/reel/DfAG_YnNCAL/",
+   "account": "amelietravelss",
+   "date": "2026-10-27",
+   "age_days": 43,
+   "plays": 5239,
+   "likes": 102,
+   "comments": 2,
+   "seconds": 8,
+   "caption": "Putting the French Riviera on your 2027 list and this is your sign.\n\nNice, Èze, Cap Ferrat, Villefranche, Menton, Antibes. All of it within an hour of each other, all of it on the same train line, and most people only ever see Nice and Monaco.\n\nIf you want the full breakdown of where to base yourself, which towns are actually worth your time and how to do the Riviera properly, comment NICE and I’l",
+   "score": 2.1,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/3fa22bcfa65f.jpg"
+  },
+  {
+   "code": "DgX5T0stPfH",
+   "url": "https://www.instagram.com/reel/DgX5T0stPfH/",
+   "account": "realisamays",
+   "date": "2026-11-30",
+   "age_days": 9,
+   "plays": 42555,
+   "likes": 844,
+   "comments": 12,
+   "seconds": 58,
+   "caption": "Two pairs of pants. Six tops. That’s twelve outfits and half a suitcase left for shopping. Here’s the simple math.\n\nSave this before your next trip 🧳\n\n#PackingTips #PackingHacks #CarryOnOnly #TravelTips #CapsuleWardrobe\n\n©️ 2026 The Miles Academy LLC. All Rights Reserved.\nOriginal content created by Lisa Mays. Filmed on November 7, 2026.\nCreator: Lisa Mays\nCopyright Owner: The Miles Academy LLC\nOf",
+   "score": 2.0,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/91d4e103af1b.jpg"
+  },
+  {
+   "code": "DgnxNL-hfAM",
+   "url": "https://www.instagram.com/reel/DgnxNL-hfAM/",
+   "account": "blessfulness4",
+   "date": "2026-12-06",
+   "age_days": 3,
+   "plays": 2826,
+   "likes": 115,
+   "comments": 4,
+   "seconds": 153,
+   "caption": "If you EVER see “SSSS” on your boarding pass… get to security immediately! 🚨✈️\n\nYour ticket is valid—but your airport experience is about to change completely. Save this before your next flight & send it to your travel buddy! 👇🧳\n\n#TravelTips #AirportHacks #FlightTips #TravelWarning #BoardingPass TravelSmart Wanderlust",
+   "score": 2.0,
+   "basis": "19 other reels of the account",
+   "source": "watched account",
+   "cover": "/preview/m/2340f863d1ef.jpg"
+  }
+ ],
+ "outliers_meta": {
+  "scraped": "2026-12-09",
+  "usd": 0.505,
+  "reels_read": 310
+ }
+}

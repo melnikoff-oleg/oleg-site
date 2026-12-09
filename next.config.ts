@@ -44,6 +44,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // oleg.ae/preview: the Instagram page system (static copy from the MS repo, insta_system/tools/export_static.py).
+      { source: "/preview", destination: "/preview/index.html", permanent: false },
       // Tracked short links for YouTube descriptions (oleg.ae/yt-ig and so on), see short-links.ts.
       ...shortLinks.map(({ path, to }) => ({ source: path, destination: to, permanent: false })),
       // oleg.ae/27: the short link for the "27 Genius Ways to Use Claude" video description. It lives
