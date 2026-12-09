@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:55:34",
+ "generated": "2026-12-09T16:05:08",
  "account": {
   "name": "Bounded",
   "instagram": "boundedo",
@@ -4528,25 +4528,76 @@
  ],
  "playbook": {
   "rules": [
-   "Safe zone: nothing important in the top part of the frame",
-   "No white screen in the first frame",
-   "High-contrast thumbnails",
-   "Thumbnails in the Nick Saraev style",
-   "Covers in one batch look different: no red face, titles half red and half blue",
-   "Voice as fast as our posted reels: 900 characters per minute or more",
-   "Pinned comment on every reel",
-   "Story highlights on the profile"
+   {
+    "text": "Safe zone (frame 1080 x 1920): titles, captions and faces stay 250 px from the top, 420 px from the bottom, 70 px from the left and 55 px from the right. Below 1,110 px from the top, stay 193 px from the right: the like and share buttons sit there.",
+    "image": "/preview/m/79b9cb81ff07.jpg"
+   },
+   {
+    "text": "No white screen in the first frame",
+    "image": null
+   },
+   {
+    "text": "High-contrast thumbnails",
+    "image": null
+   },
+   {
+    "text": "Thumbnails in the Nick Saraev style",
+    "image": null
+   },
+   {
+    "text": "Covers in one batch look different: no red face, titles half red and half blue",
+    "image": null
+   },
+   {
+    "text": "Voice as fast as our posted reels: 900 characters per minute or more",
+    "image": null
+   },
+   {
+    "text": "Pinned comment on every reel",
+    "image": null
+   },
+   {
+    "text": "Story highlights on the profile",
+    "image": null
+   }
   ],
   "ideas": [
-   "More human voiceover",
-   "Shorter link in bio",
-   "Optimize drop timings",
-   "Try completely new formats",
-   "Try a very different CTA ending",
-   "CTA earlier",
-   "Use trending music",
-   "Looped ending",
-   "Change the reel cover to a CTA after it blew up"
+   {
+    "text": "More human voiceover",
+    "image": null
+   },
+   {
+    "text": "Shorter link in bio",
+    "image": null
+   },
+   {
+    "text": "Optimize drop timings",
+    "image": null
+   },
+   {
+    "text": "Try completely new formats",
+    "image": null
+   },
+   {
+    "text": "Try a very different CTA ending",
+    "image": null
+   },
+   {
+    "text": "CTA earlier",
+    "image": null
+   },
+   {
+    "text": "Use trending music",
+    "image": null
+   },
+   {
+    "text": "Looped ending",
+    "image": null
+   },
+   {
+    "text": "Change the reel cover to a CTA after it blew up",
+    "image": null
+   }
   ]
  }
 }

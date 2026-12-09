@@ -10,6 +10,7 @@ const short = (n) => n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace('.0'
 const usd = (x) => '$' + (x >= 100 ? Math.round(x).toLocaleString('en-US') : x.toFixed(2));
 const day = (d, y) => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', ...(y ? { year: 'numeric' } : {}) }) : '';
 const cap1 = (s) => s ? s[0].toUpperCase() + s.slice(1) : '';
+const ago = (d) => { const n = Math.max(0, Math.round((Date.now() - new Date(d + 'T12:00:00')) / 864e5)), f = (k, w) => `${k} ${w}${k === 1 ? '' : 's'} ago`; return n < 1 ? 'today' : n < 7 ? f(n, 'day') : n < 30 ? f(Math.round(n / 7), 'week') : n < 365 ? f(Math.round(n / 30), 'month') : f(Math.round(n / 365), 'year'); };
 const x = (n) => (n >= 10 ? Math.round(n) : n) + 'x';
 const PLAY = '<svg viewBox="0 0 24 24"><path d="M6 3.5v17a1 1 0 001.5.86l14-8.5a1 1 0 000-1.72l-14-8.5A1 1 0 006 3.5z"/></svg>';
 const views = (n) => `<span class="vw">${PLAY}${short(n)}</span>`;
@@ -58,12 +59,12 @@ VIEW.research = (id) => {
   const h = S.hunts.find((q) => q.id === id) || S.hunts[0];
   LIST = h.outliers.map((r) => ({ kind: 'r', r, h }));
   const body = head(h.title, [day(h.date, 1), `${h.outliers.length} reels`, h.reels_read && `${full(h.reels_read)} read`, h.usd != null && usd(h.usd)])
-    + `<div class="grid wide">${h.outliers.map((r, i) => `<div><button class="tile" data-i="${i}">${pic(r.cover, r.video)}${views(r.plays)}${r.used.length ? '<span class="used">Used</span>' : ''}</button><p class="under"><b>${x(r.score)}</b>@${esc(r.account)}</p></div>`).join('')}</div>`;
+    + `<div class="grid wide">${h.outliers.map((r, i) => `<div><button class="tile" data-i="${i}">${pic(r.cover, r.video)}${views(r.plays)}${r.used.length ? '<span class="used">Used</span>' : ''}</button><p class="under"><b>${x(r.score)}</b>@${esc(r.account)}</p><p class="under">${ago(r.date)}</p></div>`).join('')}</div>`;
   return split('research', S.hunts.map((q) => ({ id: q.id, title: q.title, date: q.date, count: `${q.outliers.length} reels` })), h, body);
 };
 
 VIEW.playbook = () => {
-  const p = S.playbook, col = (t, sub, a) => `<section><h2>${t}<span>${a.length}</span></h2><p class="mute">${sub}</p><ol>${a.map((q) => `<li>${esc(q)}</li>`).join('')}</ol></section>`;
+  const p = S.playbook, col = (t, sub, a) => `<section><h2>${t}<span>${a.length}</span></h2><p class="mute">${sub}</p><ol>${a.map((q) => `<li><span>${esc(q.text)}</span>${q.image ? `<button class="thumb" data-img="${esc(q.image)}"><img src="${esc(q.image)}" alt=""></button>` : ''}</li>`).join('')}</ol></section>`;
   return `<div class="book"><h1>Playbook</h1><div class="cols">${col('Rules', 'Every new video follows these.', p.rules)}${col('Ideas', 'Not tried yet.', p.ideas)}</div></div>`;
 };
 
@@ -80,7 +81,7 @@ function openCard(i) {
       <p class="facts">${[l ? `${full(plays(v))} views` : 'Not posted', l && `${full(l.likes)} likes`, l && `${full(l.shares)} shares`, l && `${l.x}x our normal`, l && `<a href="${esc(l.url)}" target="_blank" rel="noopener">Instagram</a>`, v.usd != null && usd(v.usd), v.seconds && `${esc(v.seconds)} s`].filter(Boolean).join('<i>·</i>')}</p>
       ${row('Caption', v.caption && `<p class="pre">${esc(v.caption)}</p>`)}
       ${row('Why we made it', v.why && `<p class="pre">${esc(v.why)}</p>`)}
-      ${row('Idea from', src.label && `<a class="ref" ${ref ? `href="#research/${esc(ref.h.id)}"` : src.url ? `href="${esc(src.url)}" target="_blank" rel="noopener"` : ''}>${(ref && ref.r.cover) || src.cover ? `<img src="${esc((ref && ref.r.cover) || src.cover)}" alt="">` : ''}<span>${esc(src.label)}</span></a>`)}`;
+      ${row('Idea from', src.label && `<a class="ref" ${ref ? `href="#research/${esc(ref.h.id)}"` : src.url ? `href="${esc(src.url)}" target="_blank" rel="noopener"` : ''}>${(ref && ref.r.cover) || src.cover ? `<img src="${esc((ref && ref.r.cover) || src.cover)}" alt="">` : ''}<span>${esc(src.label)}${ref ? `<small>${PLAY}${short(ref.r.plays)} views<i>·</i><b>${x(ref.r.score)}</b> their normal<i>·</i>${ago(ref.r.date)}</small>` : ''}</span></a>`)}`;
   } else {
     const { r } = it;
     media = r.video ? `<video src="${esc(r.video)}" ${r.cover ? `poster="${esc(r.cover)}"` : ''} controls autoplay playsinline></video>` : `${r.cover ? `<img src="${esc(r.cover)}" alt="">` : ''}<p class="nofile"><a href="${esc(r.url)}" target="_blank" rel="noopener">Watch on Instagram</a></p>`;
@@ -98,6 +99,7 @@ const step = (d) => { if (AT >= 0 && LIST[AT + d]) openCard(AT + d); };
 document.addEventListener('click', (e) => {
   const t = e.target;
   if (t.closest('[data-close]') || t === $('#card')) return closeCard();
+  const g = t.closest('[data-img]'); if (g) { $('#card').innerHTML = `<img class="zoom" src="${esc(g.dataset.img)}" alt="" data-close>`; $('#card').hidden = false; return; }
   const s = t.closest('[data-step]'); if (s) return step(+s.dataset.step);
   const o = t.closest('[data-i]'); if (o) return openCard(+o.dataset.i);
 });
