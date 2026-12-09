@@ -163,6 +163,13 @@ export const RESOURCES: Resource[] = [
     icon: Box,
   },
   {
+    slug: "insta-system",
+    title: "Insta System for Claude Code",
+    description:
+      "One line sets up a system that studies viral reels in your niche and makes AI reels for your brand, with a local page to review them",
+    icon: Film,
+  },
+  {
     slug: "magi-2-prompts",
     title: "MAGI-2 Prompts for an AI Video Ad",
     description:
