@@ -15,6 +15,8 @@ const x = (n) => (n >= 10 ? Math.round(n) : n) + 'x';
 const PLAY = '<svg viewBox="0 0 24 24"><path d="M6 3.5v17a1 1 0 001.5.86l14-8.5a1 1 0 000-1.72l-14-8.5A1 1 0 006 3.5z"/></svg>';
 const views = (n) => `<span class="vw">${PLAY}${short(n)}</span>`;
 const pic = (cover, video) => cover ? `<img src="${esc(cover)}" alt="" loading="lazy">` : video ? `<video src="${esc(video)}#t=0.5" preload="metadata" muted playsinline></video>` : '';
+const tag = (t, c) => t ? `<span class="tag ${c || ''}">${t}</span>` : '';
+const stTag = (s) => { s = (s || '').toLowerCase(); return s.includes('posted') ? tag('Posted', 'green') : s.includes('ready') ? tag('Ready for review', 'orange') : s ? tag(esc(cap1(s)), 'blue') : ''; };
 const plays = (v) => v.live.reduce((s, l) => s + (l.plays || 0), 0);
 
 async function load() {
@@ -37,8 +39,9 @@ function route() {
 addEventListener('hashchange', () => { closeCard(); route(); scrollTo(0, 0); });
 
 // the left list + the open item on the right
-const split = (tab, items, cur, body) => `<div class="split"><aside>${items.map((i) => `<a href="#${tab}/${esc(i.id)}" class="${i.id === cur.id ? 'on' : ''}"><b>${esc(i.title)}</b><span>${day(i.date)} · ${i.count}</span></a>`).join('')}</aside><section>${body}</section></div>`;
-const head = (title, facts) => `<h1>${esc(title)}</h1><p class="facts">${facts.filter(Boolean).join('<i>·</i>')}</p>`;
+const split = (tab, label, items, cur, body) => `<div class="split"><aside><h4>${label}</h4>${items.map((i) => `<a href="#${tab}/${esc(i.id)}" class="${i.id === cur.id ? 'on' : ''}">${i.cover ? `<img src="${esc(i.cover)}" alt="" loading="lazy">` : '<img alt="">'}<div><b>${esc(i.title)}</b><span>${day(i.date)} · ${i.count}</span>${i.tag || ''}</div></a>`).join('')}</aside><section>${body}</section></div>`;
+const head = (date, title, tags) => `<p class="over">${date}</p><h1>${esc(title)}</h1><p class="tags">${tags.filter(Boolean).join('')}</p>`;
+const name = (t) => t.replace(/^Batch \d+:\s*/i, '').replace(/^./, (c) => c.toUpperCase());        // the list shows the number apart
 
 const VIEW = {};
 
@@ -47,20 +50,20 @@ VIEW.content = (id) => {
   const b = S.batches.find((q) => q.id === id) || S.batches[0], ins = b.insights || {}, n = b.videos.length;
   LIST = b.videos.map((v) => ({ kind: 'v', v, b }));
   const why = [['What worked for us', ins.own], ['What works for competitors', ins.competitors], ['New things we test', ins.new]].filter(([, a]) => a && a.length);
-  const body = head(b.title, [day(b.date, 1), `${n} video${n === 1 ? '' : 's'}`, b.cost.usd != null && `${usd(b.cost.usd)}${b.cost.per_video != null ? ` (${usd(b.cost.per_video)} each)` : ''}`, b.plays ? `${short(b.plays)} views` : '', cap1(b.status || '')])
+  const body = head(day(b.date, 1), b.title, [stTag(b.status), tag(`${n} video${n === 1 ? '' : 's'}`), b.cost.usd != null && tag(`${usd(b.cost.usd)}${b.cost.per_video != null ? ` · ${usd(b.cost.per_video)} each` : ''}`), b.plays ? tag(`${short(b.plays)} views`) : ''])
     + `<div class="grid">${b.videos.map((v, i) => `<button class="tile" data-i="${i}" title="#${esc(v.n)} ${esc(v.title || v.hook)}">${pic(v.cover || v.cover_fallback, v.video)}${v.live.length ? views(plays(v)) : ''}</button>`).join('')}</div>`
     + (b.summary || why.length ? `<details><summary>Why this batch</summary>${b.summary ? `<p>${esc(b.summary)}</p>` : ''}${why.map(([t, a]) => `<h3>${t}</h3><ul>${a.map((q) => `<li>${esc(q)}</li>`).join('')}</ul>`).join('')}</details>` : '')
     + (b.cost.lines.length ? `<details><summary>Cost</summary><table>${b.cost.lines.map((l) => `<tr><td>${esc(l.what)}</td><td>${esc(l.tool || '')}</td><td class="r">${l.usd != null ? usd(l.usd) : 'not tracked'}</td></tr>`).join('')}</table>${b.cost.note ? `<p class="mute">${esc(b.cost.note)}</p>` : ''}</details>` : '');
-  return split('content', S.batches.map((q) => ({ id: q.id, title: q.title, date: q.date, count: `${q.videos.length} videos` })), b, body);
+  return split('content', 'Batches', S.batches.map((q) => { const c = q.videos.find((v) => v.cover || v.cover_fallback); return { id: q.id, title: name(q.title), date: q.date, count: `${q.videos.length} videos`, cover: c && (c.cover || c.cover_fallback), tag: stTag(q.status) }; }), b, body);
 };
 
 VIEW.research = (id) => {
   if (!S.hunts.length) return '<p class="empty">No research yet.</p>';
   const h = S.hunts.find((q) => q.id === id) || S.hunts[0];
   LIST = h.outliers.map((r) => ({ kind: 'r', r, h }));
-  const body = head(h.title, [day(h.date, 1), `${h.outliers.length} reels`, h.reels_read && `${full(h.reels_read)} read`, h.usd != null && usd(h.usd)])
-    + `<div class="grid wide">${h.outliers.map((r, i) => `<div><button class="tile" data-i="${i}">${pic(r.cover, r.video)}${views(r.plays)}${r.used.length ? '<span class="used">Used</span>' : ''}</button><p class="under"><b>${x(r.score)}</b>@${esc(r.account)}</p><p class="under">${ago(r.date)}</p></div>`).join('')}</div>`;
-  return split('research', S.hunts.map((q) => ({ id: q.id, title: q.title, date: q.date, count: `${q.outliers.length} reels` })), h, body);
+  const body = head(day(h.date, 1), h.title, [tag(`${h.outliers.length} outliers`, 'green'), h.reels_read && tag(`${full(h.reels_read)} reels read`), h.usd != null && tag(usd(h.usd))])
+    + `<div class="grid wide">${h.outliers.map((r, i) => `<div><button class="tile" data-i="${i}">${pic(r.cover, r.video)}${views(r.plays)}${r.used.length ? '<span class="used">Used</span>' : ''}</button><p class="under">${tag(x(r.score), 'green')}@${esc(r.account)}</p><p class="under">${ago(r.date)}</p></div>`).join('')}</div>`;
+  return split('research', 'Hunts', S.hunts.map((q) => ({ id: q.id, title: q.title, date: q.date, count: `${q.outliers.length} reels`, cover: (q.outliers[0] || {}).cover })), h, body);
 };
 
 VIEW.playbook = () => {
@@ -69,7 +72,8 @@ VIEW.playbook = () => {
 };
 
 // ---------- the card: one video, big, with arrows to the next one
-const row = (label, html) => html ? `<div><span class="lbl">${label}</span>${html}</div>` : '';
+const row = (label, c, html) => html ? `<div class="sec">${tag(label, c)}${html}</div>` : '';
+const stats = (a) => `<div class="stats">${a.filter(Boolean).map(([n, l]) => `<div><b>${n}</b><span>${l}</span></div>`).join('')}</div>`;
 const findReel = (url) => { const m = /\/reel\/([^/?]+)/.exec(url || ''); if (!m) return null; for (const h of S.hunts) { const r = h.outliers.find((q) => q.code === m[1]); if (r) return { h, r }; } return null; };
 function openCard(i) {
   const it = LIST[i]; if (!it) return; AT = i;
@@ -77,18 +81,21 @@ function openCard(i) {
   if (it.kind === 'v') {
     const { v, b } = it, cover = v.cover || v.cover_fallback, l = v.live[0], src = v.source || {}, ref = findReel(src.url);
     media = v.video ? `<video src="${esc(v.video)}" ${cover ? `poster="${esc(cover)}"` : ''} controls autoplay playsinline></video>` : `${cover ? `<img src="${esc(cover)}" alt="">` : ''}<p class="nofile">No video file here.${l ? ` <a href="${esc(l.url)}" target="_blank" rel="noopener">Watch on Instagram</a>` : ''}</p>`;
-    info = `<h2><em>#${esc(v.n)}</em> ${esc(v.title || v.hook)}</h2>
-      <p class="facts">${[l ? `${full(plays(v))} views` : 'Not posted', l && `${full(l.likes)} likes`, l && `${full(l.shares)} shares`, l && `${l.x}x our normal`, l && `<a href="${esc(l.url)}" target="_blank" rel="noopener">Instagram</a>`, v.usd != null && usd(v.usd), v.seconds && `${esc(v.seconds)} s`].filter(Boolean).join('<i>·</i>')}</p>
-      ${row('Caption', v.caption && `<p class="pre">${esc(v.caption)}</p>`)}
-      ${row('Why we made it', v.why && `<p class="pre">${esc(v.why)}</p>`)}
-      ${row('Idea from', src.label && `<a class="ref" ${ref ? `href="#research/${esc(ref.h.id)}"` : src.url ? `href="${esc(src.url)}" target="_blank" rel="noopener"` : ''}>${(ref && ref.r.cover) || src.cover ? `<img src="${esc((ref && ref.r.cover) || src.cover)}" alt="">` : ''}<span>${esc(src.label)}${ref ? `<small>${PLAY}${short(ref.r.plays)} views<i>·</i><b>${x(ref.r.score)}</b> their normal<i>·</i>${ago(ref.r.date)}</small>` : ''}</span></a>`)}`;
+    const q = /"([^"]+)"/.exec(src.label || ''), srcTitle = ref ? `@${esc(ref.r.account)}${q ? ` · “${esc(q[1])}”` : ''}` : esc(src.label || '');
+    info = `<p class="over">Video #${esc(v.n)}</p><h2>${esc(v.title || v.hook)}</h2>
+      <p class="tags">${[l ? tag('Posted', 'green') : tag('Not posted', 'orange'), v.usd != null && tag(usd(v.usd)), v.seconds && tag(`${esc(v.seconds)} s`), l && `<a class="tag" href="${esc(l.url)}" target="_blank" rel="noopener">Instagram ↗</a>`].filter(Boolean).join('')}</p>
+      ${l ? stats([[short(plays(v)), 'views'], [full(l.likes), 'likes'], [full(l.shares), 'shares'], [`${l.x}x`, 'our normal']]) : ''}
+      ${row('Caption', 'blue', v.caption && `<p class="pre box">${esc(v.caption)}</p>`)}
+      ${row('Why we made it', 'orange', v.why && `<p class="pre">${esc(v.why)}</p>`)}
+      ${row('Idea from', 'green', src.label && `<a class="ref" ${ref ? `href="#research/${esc(ref.h.id)}"` : src.url ? `href="${esc(src.url)}" target="_blank" rel="noopener"` : ''}>${(ref && ref.r.cover) || src.cover ? `<img src="${esc((ref && ref.r.cover) || src.cover)}" alt="">` : ''}<span>${srcTitle}${ref ? `<small>${PLAY}${short(ref.r.plays)} views<i>·</i><b>${x(ref.r.score)}</b> their normal<i>·</i>${ago(ref.r.date)}</small>` : ''}</span></a>`)}`;
   } else {
     const { r } = it;
     media = r.video ? `<video src="${esc(r.video)}" ${r.cover ? `poster="${esc(r.cover)}"` : ''} controls autoplay playsinline></video>` : `${r.cover ? `<img src="${esc(r.cover)}" alt="">` : ''}<p class="nofile"><a href="${esc(r.url)}" target="_blank" rel="noopener">Watch on Instagram</a></p>`;
-    info = `<h2>@${esc(r.account)}</h2>
-      <p class="facts">${[`<b>${x(r.score)}</b> ${r.source === 'keyword search' ? 'the normal of the search' : 'their normal'}`, `${full(r.plays)} views`, `${full(r.likes)} likes`, day(r.date, 1), r.seconds && `${r.seconds} s`, `<a href="${esc(r.url)}" target="_blank" rel="noopener">Instagram</a>`].filter(Boolean).join('<i>·</i>')}</p>
-      ${row('Caption', r.caption && `<p class="pre">${esc(r.caption)}</p>`)}
-      ${row('Used in', r.used.length && r.used.map((u) => `<a class="ref" href="#content/${esc(u.batch)}"><span>#${esc(u.n)} ${esc(u.title)}</span></a>`).join(''))}`;
+    info = `<p class="over">${day(r.date, 1)} · ${ago(r.date)}</p><h2>@${esc(r.account)}</h2>
+      <p class="tags">${[r.used.length && tag('Used', 'orange'), r.seconds && tag(`${r.seconds} s`), `<a class="tag" href="${esc(r.url)}" target="_blank" rel="noopener">Instagram ↗</a>`].filter(Boolean).join('')}</p>
+      ${stats([[x(r.score), r.source === 'keyword search' ? 'the search normal' : 'their normal'], [short(r.plays), 'views'], [short(r.likes), 'likes'], r.shares != null && [short(r.shares), 'shares']])}
+      ${row('Caption', 'blue', r.caption && `<p class="pre box">${esc(r.caption)}</p>`)}
+      ${row('Used in', 'orange', r.used.length && r.used.map((u) => `<a class="ref" href="#content/${esc(u.batch)}"><span>#${esc(u.n)} ${esc(u.title)}</span></a>`).join(''))}`;
   }
   $('#card').innerHTML = `<button class="nav prev" data-step="-1" ${i ? '' : 'disabled'} aria-label="Previous">‹</button><div class="sheet"><div class="media">${media}</div><div class="info">${info}</div><button class="x" data-close aria-label="Close">×</button></div><button class="nav next" data-step="1" ${i < LIST.length - 1 ? '' : 'disabled'} aria-label="Next">›</button>`;
   $('#card').hidden = false; document.body.style.overflow = 'hidden';
