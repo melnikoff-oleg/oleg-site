@@ -19,8 +19,7 @@ import {
 // onboarding is in the repo, not here. The picture is the Overview board of his own page.
 
 const REPO = "https://github.com/melnikoff-oleg/insta-system";
-const HIGGSFIELD =
-  "https://higgsfield.ai/s/higgsfield-general-campaign-yt-oleg-melnikov-lsRjCF";
+const HIGGSFIELD = "https://higgsfield.ai/ab/czdbcg";
 const PROMPT =
   "Download and unpack https://github.com/melnikoff-oleg/insta-system/archive/refs/heads/main.tar.gz into this folder, then read SETUP.md and follow it to set up Insta System for my Instagram page.";
 const MCP =

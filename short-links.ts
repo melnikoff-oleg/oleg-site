@@ -47,6 +47,9 @@ export const shortLinks: { path: string; to: string }[] = [
   { path: "/li-cy", to: post(BOLDANE + "/cybersecurity-linkedin-formats", "cybersecurity-linkedin-formats") },
   { path: "/li-fo", to: post(BOLDANE + "/founder-linkedin-formats", "founder-linkedin-formats") },
   { path: "/li-de", to: post(BOLDANE + "/design-linkedin-formats", "design-linkedin-formats") },
+  // The Insta System video with Higgsfield (2026-12-09): the setup page, from the description and the pinned comment.
+  { path: "/yt-is", to: guide("/insta-system", "insta-system-higgsfield") },
+  { path: "/yt-ix", to: guide("/insta-system", "insta-system-higgsfield", "pinned-comment") },
   // Ready for the pinned comment on the Instagram pages video, which still has the plain page link.
   { path: "/yt-ic", to: guide("/instagram-viral-pages", "viral-instagram-pages-higgsfield", "pinned-comment") },
 ];
