@@ -114,24 +114,14 @@ VIEW.account = () => {
   </section>`;
 };
 
+const EYE = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17a1 1 0 001.5.86l14-8.5a1 1 0 000-1.72l-14-8.5A1 1 0 006 3.5z"/></svg>';
 function videoCard(v, b) {
-  const state = vidState(v, b), cv = vidCover(v), src = v.source || {};
-  const live = state === 'live'
-    ? v.live.map((l) => `<div><b>${full(l.plays)} plays</b> · ${xText(l.x)} <span class="mute">· live ${day(l.date)}</span></div>`).join('')
-    : `<span class="mute">${{ off: v.note && /posted/i.test(v.note) ? esc(v.note) : 'Not on the page now', ready: 'Ready. Not posted yet', 'being made': 'Being made', planned: 'Planned' }[state]}</span>`;
-  const srcIn = `${src.cover ? `<img src="${esc(src.cover)}" alt="">` : ''}<span><b style="font-weight:600">${{ own: 'From our page', competitor: 'From a competitor', new: 'New idea' }[src.type] || 'Idea'}</b>${src.label ? ': ' + esc(src.label) : ''}</span>`;
-  return `<article class="vid">
-    <button class="cover" data-open="v|${esc(b.id)}|${esc(v.folder)}">${cv ? `<img src="${esc(cv)}" alt="" loading="lazy">` : v.video ? frame(v.video) : placeholder(state === 'planned' ? 'Planned' : state === 'being made' || state === 'ready' ? 'Being made' : 'No picture on this computer', v.title)}
-      ${v.n != null ? `<span class="n">#${esc(v.n)}</span>` : ''}${v.video ? `<span class="go">${PLAY}</span>` : ''}</button>
-    <div class="body">
-      <div class="row">${tag(v.share)}${v.seconds ? `<span class="chip">${esc(v.seconds)} sec</span>` : ''}<span class="chip">${usd(v.usd)}</span></div>
-      <h3>${esc(v.title || v.hook)}</h3>
-      ${v.hook && v.title ? `<div class="why"><b>First line</b>“${esc(v.hook)}”</div>` : ''}
-      ${v.why ? `<div class="why"><b>Why we made it</b>${esc(v.why)}</div>` : ''}
-      ${src.url ? `<a class="src" href="${esc(src.url)}" target="_blank" rel="noopener">${srcIn}</a>` : `<div class="src">${srcIn}</div>`}
-      ${v.caption ? `<div class="cap">${esc(v.caption)}</div>` : ''}
-      <div class="live">${live}</div>
-    </div></article>`;
+  const state = vidState(v, b), cv = vidCover(v), plays = v.live.reduce((s, l) => s + (l.plays || 0), 0);
+  const badge = state === 'live' ? `<span class="vw">${EYE}${short(plays)}</span>` : `<span class="vw st">${{ off: 'Not live', ready: 'Ready', 'being made': 'Being made', planned: 'Planned' }[state]}</span>`;
+  return `<div class="vc">
+    <button class="thumb" data-open="v|${esc(b.id)}|${esc(v.folder)}" aria-label="${esc(v.title || v.hook)}">${cv ? `<img src="${esc(cv)}" alt="" loading="lazy">` : v.video ? frame(v.video) : placeholder(state === 'planned' ? 'Planned' : state === 'being made' || state === 'ready' ? 'Being made' : 'No picture', v.title)}
+      ${v.n != null ? `<span class="n">#${esc(v.n)}</span>` : ''}${badge}</button>
+    <div class="meta"><b>${esc(v.title || v.hook)}</b><div class="row">${tag(v.share)}${v.usd != null ? `<span class="chip">${usd(v.usd)}</span>` : ''}</div></div></div>`;
 }
 
 function splitBar(b) {
@@ -145,21 +135,20 @@ VIEW.batches = () => {
   if (!S.batches.length) return `<div class="page-head"><h1>Batches</h1><p>No batch yet.</p></div>`;
   return `<div class="page-head"><h1>Batches</h1><p>We make videos in batches, about once a week. Each batch shows what we made, why we made it and what it cost.</p></div>` + S.batches.map((b, i) => {
     const ins = b.insights || {}, c = b.cost, st = (b.status || '').toLowerCase();
-    const all = i === 0 || OPEN.has(b.id) || b.videos.length <= 4, vids = all ? b.videos : b.videos.slice(0, 4);
+    const all = i === 0 || OPEN.has(b.id) || b.videos.length <= 6, vids = all ? b.videos : b.videos.slice(0, 6);
     const col = (t, a) => `<div><h3>${t}</h3>${a && a.length ? `<ul>${a.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p class="small mute" style="margin-top:8px">Nothing noted for this batch.</p>'}</div>`;
+    const fact = (k, val) => `<span><b>${val}</b> ${k}</span>`;
     return `<section class="card batch" id="b-${esc(b.id)}">
-      <div class="batch-top"><div class="chips"><span class="chip">${day(b.date)}</span><span class="chip ${st === 'posted' ? 'ok' : 'wait'}">${esc(cap1(b.status || ''))}</span>${b.phase ? `<span class="chip accent">${b.phase === '70/20/10' ? '70 / 20 / 10 plan' : esc(cap1(b.phase))}</span>` : ''}</div>
-        <h2>${esc(b.title)}</h2>${b.summary ? `<p>${esc(b.summary)}</p>` : ''}</div>
-      <div class="facts">
-        <div class="fact"><span>Videos</span><b>${b.videos.length}</b><em>${b.posted_count} live on the page now</em></div>
-        <div class="fact"><span>Batch cost</span><b class="${c.usd == null ? 'na' : ''}">${c.usd == null ? 'not tracked' : usd(c.usd)}</b><em>${c.usd != null && c.partial ? 'some parts not tracked' : c.credits != null ? full(c.credits) + ' credits' : '&nbsp;'}</em></div>
-        <div class="fact"><span>Cost per video</span><b class="${c.per_video == null ? 'na' : ''}">${c.per_video == null ? 'not tracked' : usd(c.per_video)}</b><em>${c.per_video != null ? 'batch cost / videos' : '&nbsp;'}</em></div>
-        <div class="fact"><span>Plays so far</span><b>${b.plays ? short(b.plays) : '0'}</b><em>from its live reels</em></div>
-      </div>
-      ${splitBar(b)}
-      <div class="ins">${col('What worked for us', ins.own)}${col('What works for competitors', ins.competitors)}${col('New things we test', ins.new)}</div>
+      <div class="batch-top"><div class="chips"><span class="chip">${day(b.date)}</span><span class="chip ${st === 'posted' ? 'ok' : 'wait'}">${esc(cap1(b.status || ''))}</span></div>
+        <h2>${esc(b.title)}</h2>
+        <div class="facts-line">${fact(b.videos.length === 1 ? 'video' : 'videos', b.videos.length)}${fact('batch cost', c.usd == null ? '<span class="na">not tracked</span>' : usd(c.usd))}${c.per_video != null ? fact('per video', usd(c.per_video)) : ''}${fact('plays so far', b.plays ? short(b.plays) : '0')}</div></div>
       <div class="vids">${vids.map((v) => videoCard(v, b)).join('')}</div>
       ${all ? '' : `<button class="more" data-more="${esc(b.id)}">Show all ${b.videos.length} videos</button>`}
+      <details class="fold"><summary>Why we made this batch</summary>
+        ${b.summary ? `<p class="sum">${esc(b.summary)}</p>` : ''}${b.phase ? `<p class="small mute" style="padding:6px 24px 0">${b.phase === '70/20/10' ? '70 / 20 / 10 plan' : esc(cap1(b.phase))}</p>` : ''}
+        ${splitBar(b)}
+        <div class="ins">${col('What worked for us', ins.own)}${col('What works for competitors', ins.competitors)}${col('New things we test', ins.new)}</div>
+      </details>
     </section>`;
   }).join('');
 };
@@ -197,9 +186,9 @@ VIEW.competitors = () => {
   const m = S.outliers_meta || {};
   if (!S.outliers.length) return `<div class="page-head"><h1>Competitors</h1><p>No competitor research yet. It shows up here after the next scrape.</p></div>`;
   return `<div class="page-head"><h1>Competitors</h1><p>Reels from other pages that got far more plays than is normal for them. We study these and make our own version.${m.scraped ? ` Last check: ${day(m.scraped)}, ${full(m.reels_read)} reels read, cost ${usd(m.usd)}.` : ''}</p></div>
-  <div class="comps">${S.outliers.map((r) => `<a class="comp" href="${esc(r.url)}" target="_blank" rel="noopener">
-    <div class="cv">${r.cover ? `<img src="${esc(r.cover)}" alt="" loading="lazy">` : placeholder('Reel', '')}<span class="score">${r.score >= 10 ? Math.round(r.score) : r.score}x ${r.source === 'keyword search' ? 'the normal' : 'their normal'}</span></div>
-    <div class="b"><b>@${esc(r.account)}</b><div>${short(r.plays)} plays · ${day(r.date)}</div><p>${esc((r.caption || '').slice(0, 140))}</p></div></a>`).join('')}</div>
+  <div class="comps">${S.outliers.map((r) => `<div class="vc"><a class="thumb" href="${esc(r.url)}" target="_blank" rel="noopener" title="${esc((r.caption || '').slice(0, 200))}">
+    ${r.cover ? `<img src="${esc(r.cover)}" alt="" loading="lazy">` : placeholder('Reel', '')}<span class="score">${r.score >= 10 ? Math.round(r.score) : r.score}x</span><span class="vw">${EYE}${short(r.plays)}</span></a>
+    <div class="meta"><b>@${esc(r.account)}</b><div class="row"><span class="chip">${r.score >= 10 ? Math.round(r.score) : r.score}x ${r.source === 'keyword search' ? 'the normal' : 'their normal'}</span><span class="chip">${day(r.date)}</span></div></div></div>`).join('')}</div>
   <p class="small mute" style="margin-top:16px">“Their normal” = the middle reel of that account. “The normal” = the middle reel of the same Instagram search, for pages we do not follow yet.</p>`;
 };
 
