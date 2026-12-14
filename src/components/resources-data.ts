@@ -163,6 +163,13 @@ export const RESOURCES: Resource[] = [
     icon: Box,
   },
   {
+    slug: "home-designer",
+    title: "Home Designer: AI Interior Design App",
+    description:
+      "Install my interior design app in Claude, or copy the one prompt that builds it with Nano Banana 3 and Higgsfield",
+    icon: Box,
+  },
+  {
     slug: "insta-system",
     title: "Insta System for Claude Code",
     description:

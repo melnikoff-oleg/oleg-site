@@ -42,6 +42,7 @@ export const ROUTES = [
   "/claude-3d-shorts",
   "/magi-2-prompts",
   "/insta-system",
+  "/home-designer",
   // A feed, not a guide: shell + footer, no guide contract.
   "/viral-tweets",
   // The free project behind the "27 Genius Ways to Use Claude" video. A list, not a guide.
@@ -86,6 +87,7 @@ export const GUIDE_ROUTES = [
   "/claude-3d-shorts",
   "/magi-2-prompts",
   "/insta-system",
+  "/home-designer",
   "/claude-content",
   "/claude-marketing",
   "/claude-social-growth",

@@ -50,6 +50,9 @@ export const shortLinks: { path: string; to: string }[] = [
   // The Insta System video with Higgsfield (2026-12-09): the setup page, from the description and the pinned comment.
   { path: "/yt-is", to: guide("/insta-system", "insta-system-higgsfield") },
   { path: "/yt-ix", to: guide("/insta-system", "insta-system-higgsfield", "pinned-comment") },
+  // The Home Designer video with Higgsfield (2026-12-14): the app and its prompt, from the description and the pinned comment.
+  { path: "/yt-hd", to: guide("/home-designer", "home-designer-nano-banana-3") },
+  { path: "/yt-hc", to: guide("/home-designer", "home-designer-nano-banana-3", "pinned-comment") },
   // Ready for the pinned comment on the Instagram pages video, which still has the plain page link.
   { path: "/yt-ic", to: guide("/instagram-viral-pages", "viral-instagram-pages-higgsfield", "pinned-comment") },
 ];

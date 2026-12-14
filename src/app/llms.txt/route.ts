@@ -53,6 +53,8 @@ const SUMMARY: Record<string, string> = {
     "The seven prompts from Oleg's MAGI-2 tutorial on Higgsfield, word for word and in order: a product image of a protein tub from a logo, a first 5-second test video, a voiceover script with voice details, a rooftop gym scene in Dubai, an AI character, and the final 10-second three-shot video ad made in Cinema Studio with MAGI-2. With the settings and the credits each step cost.",
   "/insta-system":
     "Insta System, Oleg's free system for Claude Code that runs an Instagram page with AI-made reels: it finds viral reels in your niche with Apify, plans batches, makes the reels with Higgsfield (clips, voice, music) and shows everything on a local page with four tabs. The one line to paste into Claude Code, how to connect Higgsfield and Apify, the brand questions and what it costs.",
+  "/home-designer":
+    "Home Designer, Oleg's free interior design app built with Claude and Nano Banana 3 and published as a Claude artifact: it furnishes a floor plan with real furniture, shows photo-real rooms, swaps any piece and films a video tour through the viewer's own Higgsfield connector. How to install it in the Claude desktop app with Install as app, and the full prompt to build a similar app.",
   "/viral-tweets":
     "Fourteen viral AI posts from X (late October 2026) as a feed, ranked by outlier score: how far each post beat what an account of its size usually gets. Full text, photos, video clips, quoted posts and the reply, repost, like and view counts.",
   "/claude-use-cases":
