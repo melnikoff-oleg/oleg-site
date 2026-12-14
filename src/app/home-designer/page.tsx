@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { ResourcePageShell } from "@/components/resource-page-shell";
 import { CopyButton } from "@/components/copy-button";
-import { Answer, Block, Figure, Guide, GuideSection, GuideSteps, Out } from "@/components/guide";
+import { Answer, Block, Figure, Guide, GuideSection, Out } from "@/components/guide";
 import { PROMPT } from "./prompt";
 
 // The free page behind Oleg's Home Designer video (2026-12-14, sponsored by Higgsfield): an
@@ -11,7 +11,6 @@ import { PROMPT } from "./prompt";
 
 const APP = "https://claude.ai/artifact/FL2QoMdUggvyU9UJbgeyGP";
 const HIGGSFIELD = "https://higgsfield.ai/ab/qavjcb";
-const MCP = "https://mcp.higgsfield.ai/mcp";
 
 function K({ children }: { children: ReactNode }) {
   return (
@@ -46,83 +45,107 @@ function Paste({ label, text }: { label: string; text: string }) {
   );
 }
 
+const OPEN_MESSAGE = `Open this artifact: ${APP}`;
+
+// Five big steps, in the order he shows them in the video (3:19 to 5:46). One action per step.
 const steps: { title: string; body: ReactNode }[] = [
   {
-    title: "Update the Claude desktop app",
+    title: "Get Higgsfield",
     body: (
       <Do>
         <Step>
-          You need <Out href="https://claude.com/download">Claude for Mac or Windows</Out>. It does not
-          work in the browser
+          The app makes its pictures and videos with Higgsfield. Open{" "}
+          <Out href={HIGGSFIELD}>this Higgsfield page</Out>, make an account and connect it to Claude
         </Step>
         <Step>
-          Open the <K>Claude</K> menu and press <K>Check for Updates</K>
+          The code <K>HIGGSGIFT_75</K> gives up to 75% off
         </Step>
       </Do>
     ),
   },
   {
-    title: "Connect Higgsfield",
-    body: (
-      <div>
-        <Do>
-          <Step>
-            Higgsfield makes every picture and video in the app. Make an account at{" "}
-            <Out href={HIGGSFIELD}>higgsfield.ai</Out> and pick a plan with credits
-          </Step>
-          <Step>
-            In Claude open <K>Settings</K>, then <K>Connectors</K>, and add Higgsfield. If it is not in
-            the list, add a custom connector with this address
-          </Step>
-        </Do>
-        <Paste label="Connector address" text={MCP} />
-      </div>
-    ),
-  },
-  {
-    title: "Open my app in Claude",
-    body: (
-      <div>
-        <Do>
-          <Step>Open this link in the Claude desktop app, in the main window</Step>
-        </Do>
-        <Paste label="The app" text={APP} />
-      </div>
-    ),
-  },
-  {
-    title: "Install it as an app",
+    title: "Open Claude on your computer",
     body: (
       <Do>
         <Step>
-          Click the name of the artifact at the top, or right-click the artifact, and choose{" "}
-          <K>Install as app</K>
+          You need the <Out href="https://claude.com/download">Claude app for Mac or Windows</Out>. The
+          website and the phone app cannot install apps
         </Step>
         <Step>
-          If it is not there, look inside <K>Details</K> in the same menu, or in the <K>Share</K> menu
-        </Step>
-        <Step>
-          Press <K>Install</K>. The app gets its own icon and its own window
+          In the Claude app go to the <K>Code</K> tab
         </Step>
       </Do>
     ),
   },
   {
-    title: "Open it and design a room",
+    title: "Paste this message into the chat",
+    body: (
+      <div>
+        <Paste label="Copy and send it" text={OPEN_MESSAGE} />
+        <div className="mt-4">
+          <Do>
+            <Step>Claude shows a card of the app. Click it. The app opens right next to the chat</Step>
+          </Do>
+        </div>
+      </div>
+    ),
+  },
+  {
+    title: "Install it",
     body: (
       <Do>
         <Step>
-          Find the app in Claude under <K>File</K>, then <K>Apps</K>. You can remove it there too
+          Press the three dots above the app, then <K>Details</K>, then <K>Install as app</K>
         </Step>
-        <Step>It opens with my apartment already furnished. Press Swap on any piece to change it</Step>
         <Step>
-          The first time it makes a picture, Claude asks for your OK. Every button shows the price in
-          Higgsfield credits before you press
+          No such button? Your Claude is old. Open <K>Settings</K>, press <K>Check for Updates</K> and
+          try again
+        </Step>
+      </Do>
+    ),
+  },
+  {
+    title: "Open Home Designer",
+    body: (
+      <Do>
+        <Step>
+          It is now a normal app on your computer. Search for <K>Home Designer</K> and open it
+        </Step>
+        <Step>
+          You see my apartment, already furnished. Press Swap on any piece to change it. Every button
+          shows its price in Higgsfield credits before you press
         </Step>
       </Do>
     ),
   },
 ];
+
+// Bigger than the shared GuideSteps: a large number and a large title per step, so the page reads
+// as five actions at a glance (Oleg, 2026-12-14: steps must be big and clear).
+function BigSteps() {
+  return (
+    <ol className="mt-8 space-y-6">
+      {steps.map((s, i) => (
+        <li
+          key={s.title}
+          id={`step-${i + 1}`}
+          className="scroll-mt-24 rounded-2xl border border-hairline bg-vivid-blue/5 p-5 md:p-7"
+        >
+          <h3 className="flex items-center gap-4 font-display text-2xl font-semibold text-silver md:text-3xl">
+            <span
+              aria-hidden
+              className="flex size-11 shrink-0 items-center justify-center rounded-full bg-vivid-blue text-xl text-white md:size-12"
+            >
+              {i + 1}
+            </span>
+            <span>{s.title}</span>
+          </h3>
+          <div className="mt-4 space-y-4 text-base md:text-lg">{s.body}</div>
+        </li>
+      ))}
+    </ol>
+  );
+}
 
 const faq = [
   {
@@ -135,7 +158,7 @@ const faq = [
   },
   {
     q: "I do not see Install as app",
-    a: "Update the Claude desktop app first. Open the link in the main window, not in the browser. Then click the artifact's name and look in that menu, in Details and in the Share menu. The feature is in beta and comes to accounts step by step.",
+    a: "Update the Claude desktop app first: Settings, then Check for Updates. Then press the three dots above the app and open Details. It does not work in the browser or on a phone. The feature is in beta and comes to accounts step by step.",
   },
   {
     q: "Can I build my own app like this",
@@ -149,8 +172,7 @@ export default function HomeDesignerPage() {
       slug="home-designer"
       eyebrow="Free app + prompt"
       title="Home Designer: an AI interior design app made with Claude"
-      subhead="I built an interior design studio with Claude and Nano Banana 3. Install my app in Claude in two minutes, or copy the one prompt and build your own."
-      repoCta={{ href: APP, label: "Open the app" }}
+      subhead="An interior design app I built with Claude and Nano Banana 3. Follow five steps to install it on your computer. Or copy my prompt at the bottom and build your own."
       steps={steps.map((s) => ({ title: s.title, content: s.body }))}
       beforeSetup={
         <div className="mx-auto max-w-4xl px-6 pb-14 md:pb-16">
@@ -161,11 +183,11 @@ export default function HomeDesignerPage() {
           />
         </div>
       }
-      setupContent={<GuideSteps steps={steps} />}
+      setupContent={<BigSteps />}
       howTo={{
         name: "Install Home Designer as an app in Claude",
         description:
-          "Update the Claude desktop app, connect Higgsfield, open the app link in Claude and choose Install as app.",
+          "Get Higgsfield, open the Claude desktop app, paste one message, press Install as app and open Home Designer.",
         steps: steps.map((s) => ({ name: s.title, text: s.title })),
       }}
       faq={faq}
