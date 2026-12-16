@@ -37,13 +37,6 @@ input::placeholder{color:#656a62}
 #success p{margin-bottom:12px;font-weight:600;outline:none}
 #success .primary,.open{display:inline-flex;align-items:center;font-size:15px;min-height:44px}
 .open{margin:0 0 0 12px;color:var(--green)}
-figure{padding:46px 4px 8px;min-width:0}
-.sample{position:relative;text-align:left;isolation:isolate;margin:auto;max-width:400px;padding:28px 26px 32px;transform:rotate(2deg);background:var(--paper);border-radius:14px;box-shadow:0 2px 5px #142d2321,0 24px 55px -12px #1f422d38}
-.sample img{display:block;margin:18px auto 20px;width:119px;height:auto}
-.sample .tag{display:flex;align-items:center;gap:18px;font-size:11px}
-.sample .tag:after{content:"";height:1px;flex:1;background:#c3cec2}
-.sample h2{font-weight:610;font-size:clamp(24px,6.6vw,31px);letter-spacing:-.044em;line-height:1.09;margin:0;text-wrap:balance}
-blockquote{color:var(--green);font-size:clamp(17px,4.9vw,21px);letter-spacing:-.025em;line-height:1.4;margin:14px 0 0;text-wrap:pretty}
 @media(min-width:500px){.fields{flex-direction:row}}
 @media(min-width:920px){
   header,main{width:min(100% - 112px,1110px)}
@@ -54,17 +47,39 @@ blockquote{color:var(--green);font-size:clamp(17px,4.9vw,21px);letter-spacing:-.
   .copy{font-size:17px;line-height:1.58;max-width:490px}
   .author{margin:26px 0 30px}
   figure{padding:0 0 0 5%}
-  .sample{padding:32px 36px 26px;transform:rotate(3deg)}
-  .sample img{margin:23px auto;width:128px}
+
+
   .fields{max-width:515px}
 }
 @media(max-height:770px) and (min-width:920px){main{padding:30px 0 49px}h1{font-size:min(5vw,60px)}}
 @media(max-width:365px){#success .open{margin-left:0}}
 
-.sample h2{min-height:2.18em}
-.sample blockquote{min-height:4.2em}
-.controls:not([hidden]){display:flex;align-items:center;justify-content:space-between;margin-top:13px;color:var(--green);font:500 13px JetBrains,monospace}
-.controls button{width:44px;height:44px;border-radius:50%;border:1px solid #bdccbf;display:grid;place-items:center;font:500 21px Inter,Arial,sans-serif}
+
+@font-face{font-family:Newsreader;src:url(newsreader.woff2) format('woff2');font-weight:485;font-display:swap}
+@font-face{font-family:Newsreader;src:url(newsreader-italic.woff2) format('woff2');font-weight:485;font-style:italic;font-display:swap}
+h1{font:485 clamp(39px,11vw,62px)/1.01 Newsreader,Georgia,serif;letter-spacing:-.039em;margin:25px 0 22px;text-wrap:balance}
+h1 em{display:block;color:var(--green)}
+.intro{max-width:445px;text-wrap:pretty}
+.copy{max-width:455px;text-wrap:pretty}
+figure{padding:44px 0 0;min-width:0;display:flex;flex-direction:column;align-items:center}
+.preview{width:min(90%,374px);cursor:zoom-in;transform:rotate(2.25deg);isolation:isolate;position:relative}
+.preview img,.preview:before{border-radius:4px;box-shadow:0 2px 3px #19372212,0 12px 21px #1839240e,0 25px 55px -17px #1c382f44}
+.preview:before{content:"";position:absolute;inset:0;transform:rotate(-5.5deg);background:#fffef6;z-index:-1}
+.preview img{display:block;width:100%;height:auto}
+.controls:not([hidden]){display:flex;align-items:center;justify-content:center;gap:20px;margin-top:27px;color:var(--green);font:500 12px JetBrains,monospace;letter-spacing:.035em}
+#position{min-width:112px;text-align:center;white-space:pre}
+.controls button,dialog button{width:44px;height:44px;border-radius:50%;border:1px solid #b4c7b6;display:grid;place-items:center;font:500 21px Inter,Arial,sans-serif}
 .controls button:hover{background:#dfebdf}
-@media(max-width:499px){.sample{transform:none;padding:24px}.sample img{width:98px}.sample blockquote{min-height:5.6em}}
-@media(min-width:920px) and (max-width:1120px){.sample{padding:26px}.sample h2{font-size:26px}.sample blockquote{font-size:18px}}
+dialog{border:0;padding:0;background:var(--paper);border-radius:6px;overflow:visible}
+dialog::backdrop{background:#152e23bf;backdrop-filter:blur(6px)}
+dialog img{display:block;width:min(93vw,60svh,700px);height:auto;border-radius:6px}
+dialog button{background:var(--green);color:white;position:absolute;right:0;top:-50px;font-size:26px}
+@media(min-width:920px){
+  h1{font-size:clamp(53px,5.2vw,71px);margin:32px 0 26px;line-height:.99}
+  figure{padding:32px 0 0 5%}
+  main{padding:25px 0 62px}
+  .preview{width:min(90%,365px,46svh)}
+}
+@media(min-width:920px) and (max-width:1100px){h1{font-size:4.95vw}}
+@media(max-width:370px){h1{font-size:10.3vw}}
+@media(prefers-reduced-motion:no-preference){.preview{transition:transform .25s}.preview:hover{transform:rotate(0deg)}}

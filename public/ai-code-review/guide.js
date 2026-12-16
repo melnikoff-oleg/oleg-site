@@ -47,29 +47,32 @@
   });
 })();
 
-// Readers can browse the short examples. The PDF includes the stories and follow-up questions.
+// Preview the cover and first two lessons, keeping the complete download on the form.
 (() => {
-  const habit = document.getElementById('habit');
-  const picture = habit.querySelector('img');
-  const heading = habit.querySelector('h2');
-  const quote = habit.querySelector('blockquote');
-  const items = [
-    [picture.src, heading.textContent, quote.textContent],
-    ['/ai-code-review/judgment.png', 'They know when to ignore AI.',
-     '“AI suggested a new dashboard. We already have a report that does the job.”'],
-    ['/ai-code-review/limits.png', 'They give AI clear limits.',
-     '“I asked AI to make photos load faster without losing image quality.”'],
+  const sheet = document.getElementById('sheet');
+  const pages = [
+    sheet.alt,
+    'Start with the result you actually want. Karpathy asked Claude for a video site based on recommendations from Hacker News. Ask which problem your engineer wanted to solve.',
+    'Too much to read? Ask for a picture. A cancellation flow shows who keeps access and for how long. Ask what the customer sees.',
   ];
+  const dialog = document.querySelector('dialog');
+  const enlarged = dialog.querySelector('img');
   let index = 0;
   function show(offset) {
-    index = (index + offset + items.length) % items.length;
-    const [src, title, line] = items[index];
-    picture.src = src;
-    heading.textContent = title;
-    quote.textContent = line;
-    document.getElementById('position').textContent = (index + 1) + ' / ' + items.length;
+    index = (index + offset + pages.length) % pages.length;
+    sheet.src = '/ai-code-review/karpathy-' + (index + 1) + '.webp';
+    sheet.alt = pages[index];
+    document.getElementById('position').textContent = 'Preview  ' + (index + 1) + ' / ' + pages.length;
   }
   document.getElementById('previous').addEventListener('click', () => show(-1));
   document.getElementById('next').addEventListener('click', () => show(1));
   document.querySelector('.controls').hidden = false;
+  document.querySelector('.preview').addEventListener('click', () => {
+    enlarged.src = sheet.src;
+    enlarged.alt = sheet.alt;
+    dialog.showModal();
+  });
+  dialog.addEventListener('click', e => {
+    if (e.target === dialog || e.target.closest('button')) dialog.close();
+  });
 })();
