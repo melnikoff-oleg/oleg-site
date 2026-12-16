@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("Quala one-page guide, retry and download", async ({ page }) => {
+test("Quala five-page guide, retry and download", async ({ page }) => {
   let attempts = 0;
   await page.route("**/api/ai-interview-playbook/lead", async route => {
     expect(route.request().postDataJSON()).toEqual({
@@ -15,6 +15,16 @@ test("Quala one-page guide, retry and download", async ({ page }) => {
   await expect(page.getByRole("heading", {level: 1})).toHaveText("How well does your team use AI?");
   await expect(page.locator("blockquote")).toContainText("I tapped Send twice");
   expect(await page.locator("figure img").evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
+  await expect(page.getByText(/5 pages/i)).toBeVisible();
+  const next = page.getByRole("button", { name: "Next habit" });
+  await next.click();
+  await expect(page.locator("blockquote")).toContainText("new dashboard");
+  await next.click();
+  await expect(page.locator("blockquote")).toContainText("image quality");
+  await next.click();
+  await expect(page.locator("blockquote")).toContainText("I tapped Send twice");
+  await page.getByRole("button", { name: "Previous habit" }).click();
+  await expect(page.locator("blockquote")).toContainText("image quality");
   await page.getByLabel("Work email").fill("reader@example.com");
   const submit = page.getByRole("button", {name: /Get the free PDF/});
   await submit.click();

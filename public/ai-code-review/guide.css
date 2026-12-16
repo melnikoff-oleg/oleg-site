@@ -54,9 +54,17 @@ blockquote{color:var(--green);font-size:clamp(17px,4.9vw,21px);letter-spacing:-.
   .copy{font-size:17px;line-height:1.58;max-width:490px}
   .author{margin:26px 0 30px}
   figure{padding:0 0 0 5%}
-  .sample{padding:36px 38px 42px;transform:rotate(3deg)}
-  .sample img{margin:32px auto;width:146px}
+  .sample{padding:32px 36px 26px;transform:rotate(3deg)}
+  .sample img{margin:23px auto;width:128px}
   .fields{max-width:515px}
 }
 @media(max-height:770px) and (min-width:920px){main{padding:30px 0 49px}h1{font-size:min(5vw,60px)}}
 @media(max-width:365px){#success .open{margin-left:0}}
+
+.sample h2{min-height:2.18em}
+.sample blockquote{min-height:4.2em}
+.controls:not([hidden]){display:flex;align-items:center;justify-content:space-between;margin-top:13px;color:var(--green);font:500 13px JetBrains,monospace}
+.controls button{width:44px;height:44px;border-radius:50%;border:1px solid #bdccbf;display:grid;place-items:center;font:500 21px Inter,Arial,sans-serif}
+.controls button:hover{background:#dfebdf}
+@media(max-width:499px){.sample{transform:none;padding:24px}.sample img{width:98px}.sample blockquote{min-height:5.6em}}
+@media(min-width:920px) and (max-width:1120px){.sample{padding:26px}.sample h2{font-size:26px}.sample blockquote{font-size:18px}}

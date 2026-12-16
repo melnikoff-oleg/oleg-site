@@ -46,3 +46,30 @@
     }
   });
 })();
+
+// Readers can browse the short examples. The PDF includes the stories and follow-up questions.
+(() => {
+  const habit = document.getElementById('habit');
+  const picture = habit.querySelector('img');
+  const heading = habit.querySelector('h2');
+  const quote = habit.querySelector('blockquote');
+  const items = [
+    [picture.src, heading.textContent, quote.textContent],
+    ['/ai-code-review/judgment.png', 'They know when to ignore AI.',
+     '“AI suggested a new dashboard. We already have a report that does the job.”'],
+    ['/ai-code-review/limits.png', 'They give AI clear limits.',
+     '“I asked AI to make photos load faster without losing image quality.”'],
+  ];
+  let index = 0;
+  function show(offset) {
+    index = (index + offset + items.length) % items.length;
+    const [src, title, line] = items[index];
+    picture.src = src;
+    heading.textContent = title;
+    quote.textContent = line;
+    document.getElementById('position').textContent = (index + 1) + ' / ' + items.length;
+  }
+  document.getElementById('previous').addEventListener('click', () => show(-1));
+  document.getElementById('next').addEventListener('click', () => show(1));
+  document.querySelector('.controls').hidden = false;
+})();
