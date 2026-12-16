@@ -15,20 +15,20 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The 10-minute AI code review | Anastasia Koroleva, Quala</title>
-<meta name="description" content="A free four-page guide for engineering leaders. Use three questions and a worked example to review an AI-assisted pull request with your team.">
+<title>How to tell if your team uses AI well | Anastasia Koroleva, Quala</title>
+<meta name="description" content="A one-page guide for engineering leaders. Three habits that show good judgment with AI and what each one sounds like in a team update.">
 <meta name="robots" content="noindex,follow">
 <meta name="theme-color" content="#e7ece2">
 <link rel="icon" href="/ai-code-review/leaf.svg">
 <link rel="canonical" href="https://www.oleg.ae/ai-code-review">
 <meta property="og:url" content="https://www.oleg.ae/ai-code-review">
 <meta property="og:type" content="website">
-<meta property="og:title" content="The 10-minute AI code review | Quala">
-<meta property="og:description" content="Both tests passed. The customer still paid $5 too much. Three questions for your next engineering 1:1.">
-<meta property="og:image" content="https://www.oleg.ae/ai-code-review/share.png">
+<meta property="og:title" content="How to tell if your team uses AI well | Quala">
+<meta property="og:description" content="Three habits to listen for in your next team update. A one-page guide from Anastasia Koroleva.">
+<meta property="og:image" content="https://www.oleg.ae/ai-code-review/habits.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The 10-minute AI code review by Anastasia Koroleva, founder of Quala">
+<meta property="og:image:alt" content="How to tell if your team uses AI well by Anastasia Koroleva, founder of Quala">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/ai-code-review/inter.woff2">
 <link rel="stylesheet" href="/ai-code-review/guide.css">
@@ -41,10 +41,10 @@ const html = `<!doctype html>
 </header>
 <main>
   <section>
-    <p class="tag">Free guide &nbsp; / &nbsp; 4 pages</p>
-    <h1>Would your team catch this AI coding mistake?</h1>
-    <p class="intro">Both tests passed. The customer still paid $5 too much.</p>
-    <p class="copy">Use this example and three questions in your next 1:1 to see how an engineer guides an AI agent, checks its code and fixes a bug.</p>
+    <p class="tag">Free one-page guide</p>
+    <h1>How well does your team use AI?</h1>
+    <p class="intro">“I used AI” tells you very little.</p>
+    <p class="copy">Here are three habits to listen for in your next team update, with an example of each.</p>
     <div class="author">
       <img src="/ai-code-review/author.webp" alt="" width="46" height="46">
       <p>Anastasia Koroleva<span>Founder of Quala</span></p>
@@ -59,21 +59,19 @@ const html = `<!doctype html>
     </form>
     <div id="success" hidden>
       <p tabindex="-1">Your guide is ready.</p>
-      <a id="download" class="primary" href="/ai-code-review/Quala-AI-Code-Review.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
-      <a class="open" href="/ai-code-review/Quala-AI-Code-Review.pdf" target="_blank" rel="noopener">Open in browser ↗</a>
+      <a id="download" class="primary" href="/ai-code-review/Quala-AI-Code-Review.pdf?v=habits" download>Download PDF <span aria-hidden="true">↓</span></a>
+      <a class="open" href="/ai-code-review/Quala-AI-Code-Review.pdf?v=habits" target="_blank" rel="noopener">Open in browser ↗</a>
     </div>
-    <noscript><a href="/ai-code-review/Quala-AI-Code-Review.pdf">Read the PDF</a></noscript>
+    <noscript><a href="/ai-code-review/Quala-AI-Code-Review.pdf?v=habits">Read the PDF</a></noscript>
   </section>
   <figure>
-    <button class="preview" type="button" aria-haspopup="dialog" aria-label="Enlarge the first page">
-      <span class="pages"><img src="/ai-code-review/cover.webp" width="1200" height="1550" alt="The 10-minute AI code review. Free shipping starts at $50, but the receipt shows a $5 shipping fee on a $50 order."></span>
-      <span class="hint"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></svg>Preview page 1</span>
-    </button>
+    <div class="sample">
+      <figcaption class="tag">From the guide</figcaption>
+      <img src="/ai-code-review/plane.png" width="150" height="150" alt="">
+      <h2>They check what could go wrong.</h2>
+      <blockquote>“I tapped Send twice to make sure only one email went out.”</blockquote>
+    </div>
   </figure>
 </main>
-<dialog aria-label="First page of The 10-minute AI code review">
-  <button type="button" aria-label="Close preview">×</button>
-  <img src="/ai-code-review/cover.webp" alt="The 10-minute AI code review. Bring one AI-assisted pull request to your next 1:1. Free shipping starts at $50. The agent’s code passed both tests. Why did this customer still pay $5 for shipping?">
-</dialog>
 </body>
 </html>`;

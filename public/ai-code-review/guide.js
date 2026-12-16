@@ -1,10 +1,4 @@
 (() => {
-  const dialog = document.querySelector('dialog');
-  document.querySelector('.preview').addEventListener('click', () => dialog.showModal());
-  dialog.addEventListener('click', e => {
-    if (e.target === dialog || e.target.closest('button')) dialog.close();
-  });
-
   const form = document.getElementById('lead');
   const email = document.getElementById('email');
   const button = form.querySelector('button');

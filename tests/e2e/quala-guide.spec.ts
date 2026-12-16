@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("Quala guide preview, retry and download", async ({ page }) => {
+test("Quala one-page guide, retry and download", async ({ page }) => {
   let attempts = 0;
   await page.route("**/api/ai-interview-playbook/lead", async route => {
     expect(route.request().postDataJSON()).toEqual({
@@ -12,9 +12,9 @@ test("Quala guide preview, retry and download", async ({ page }) => {
   await page.goto("/ai-code-review?src=linkedin");
   await page.evaluate(() => document.fonts.ready);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-  await page.getByRole("button", {name: "Enlarge the first page"}).click();
-  await expect(page.getByRole("dialog")).toBeVisible();
-  await page.keyboard.press("Escape");
+  await expect(page.getByRole("heading", {level: 1})).toHaveText("How well does your team use AI?");
+  await expect(page.locator("blockquote")).toContainText("I tapped Send twice");
+  expect(await page.locator("figure img").evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
   await page.getByLabel("Work email").fill("reader@example.com");
   const submit = page.getByRole("button", {name: /Get the free PDF/});
   await submit.click();
