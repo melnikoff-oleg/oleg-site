@@ -289,3 +289,7 @@ Resource pages follow a shared pattern: minimal header, embedded YouTube video, 
 - Plans live in `plans/` with dated filenames for history
 - Outputs are organized by type/purpose in `outputs/`
 - Reference materials go in `reference/` for reuse
+
+## Quala guide delivery (2026-12-17)
+
+The standalone noindex page at /ai-native-engineer uses the eight-page Quala PDF, its sample images and local fonts from public/ai-native-engineer. POST /api/ai-native-engineer saves an opt-in to the existing private Quala bucket with source ai-native-<src>. A dedicated production-only QUALA_RESEND_KEY sends a single email from Boldane with the PDF attached and a fallback link. Accepted means Resend accepted the message. No newsletter. Keep /ai-code-review, /ai-interview-playbook and their resources unchanged. See plans/2026-12-17-quala-ai-native.md.
