@@ -1,0 +1,42 @@
+import { createHmac } from "node:crypto";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+
+export const runtime = "nodejs";
+export const maxDuration = 30;
+
+type Entry = { email:string; at:string; src:string; status:"pending"|"accepted"; messageId?:string };
+
+// Replace these two functions together to use a different private lead store.
+// Supabase Storage REST, private bucket. Also supports modern sb_secret_* keys.
+async function storage(file:string, method:"GET"|"POST"|"PUT", value?:Entry) {
+  const url = process.env.QUALA_STORAGE_URL?.replace(/\/$/, "");
+  const key = process.env.QUALA_STORAGE_KEY;
+  if (!url || !key || !url.startsWith("https://")) throw new Error("Configure private storage");
+  const headers: Record<string,string> = { apikey:key, "Content-Type":"application/json" };
+  if (!key.startsWith("sb_secret_")) headers.Authorization = "Bearer "+key;
+  const endpoint = url+"/storage/v1/object/"+"quala-guide-requests/"+file;
+  return fetch(endpoint, {method, headers, cache:"no-store", signal:AbortSignal.timeout(4000),
+    body:value ? JSON.stringify(value) : undefined});
+}
+
+async function reserve(file:string, entry:Entry): Promise<Entry> {
+  const created = await storage(file,"POST",entry);
+  if (created.ok) return entry;
+  const previous = await storage(file,"GET");
+  if (!previous.ok) throw new Error("Could not reserve delivery");
+  const stored = await previous.json() as Entry;
+  if (stored.email !== entry.email) throw new Error("Invalid reservation");
+  return stored;
+}
+
+// Backup per-instance protection. Use the host's trusted IP and shared limiter if available.
+const counters = new Map<string,number>();
+let windowStart = 0;
+function allow(id:string, max:number) {
+  const now = Date.now();
+  if (now-windowStart >= 3600000) { counters.clear(); windowStart = now; }
+  const n = (counters.get(id) || 0) + 1;
+  counters.set(id,n);
+  return n <= max;
+}

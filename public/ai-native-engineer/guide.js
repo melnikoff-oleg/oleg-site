@@ -1,6 +1,7 @@
 (() => {
   const $ = selector => document.querySelector(selector);
   const sample = $('.book img');
+  const folder = sample.getAttribute('src').replace(/sample-1\.webp$/, '');
   const modal = $('dialog');
   const descriptions = [
     sample.alt,
@@ -10,7 +11,7 @@
   let current = 0;
   function render(step) {
     current = (current + step + descriptions.length) % descriptions.length;
-    sample.src = '/ai-native-engineer/sample-' + (current + 1) + '.webp';
+    sample.src = folder + 'sample-' + (current + 1) + '.webp';
     sample.alt = descriptions[current];
     $('dialog img').src = sample.src;
     $('dialog img').alt = sample.alt;

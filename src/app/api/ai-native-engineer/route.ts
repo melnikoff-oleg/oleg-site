@@ -11,7 +11,7 @@ const filename = "The-five-levels-of-an-AI-native-engineer.pdf";
 const guide = "https://www.oleg.ae/ai-native-engineer/" + filename;
 const subject = "Your PDF from Quala | The five levels of an AI-native engineer";
 const tip = "Start on page 2. Find the row that sounds like your team, then open that level to see what to try next.";
-const reason = "You requested this guide from Quala on oleg.ae. Boldane sent this one email to deliver it.";
+const reason = "You received this email because you requested the free guide from Quala.";
 const text = [
   "Here’s your copy of The five levels of an AI-native engineer by Anastasia Koroleva, founder of Quala.",
   "The PDF is attached. You can also read it here: " + guide, tip, reason,
@@ -72,7 +72,7 @@ export async function POST(req: Request) {
       headers:{Authorization:"Bearer "+sendKey,"Content-Type":"application/json","Idempotency-Key":"quala-ai-native/"+id},
       signal:AbortSignal.timeout(12500),
       body:JSON.stringify({
-        from:"Boldane <oleg@boldane.com>",to:[email],subject,html,text,
+        from:"AI-native engineer guide <oleg@boldane.com>",to:[email],subject,html,text,
         attachments:[{filename,content:pdf.toString("base64")}],
         tags:[{name:"resource",value:"quala_ai_native"}]
       })

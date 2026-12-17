@@ -1,0 +1,45 @@
+function reply(status: number) {
+  return Response.json({ok: status === 200}, {status, headers: {"Cache-Control":"no-store"}});
+}
+
+export async function POST(req: Request) {
+  const origin = req.headers.get("origin");
+  if (origin && origin !== new URL(req.url).origin) return reply(403);
+  if (req.headers.get("content-type")?.split(";")[0] !== "application/json") return reply(415);
+  if (Number(req.headers.get("content-length")) > 1024) return reply(413);
+  const body = await req.json().catch(() => null);
+  if (body?.website) return reply(200);
+  const email = typeof body?.email === "string" ? body.email.trim().toLowerCase() : "";
+  const valid = /^[a-z0-9_+%-]+(\.[a-z0-9_+%-]+)*@[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$/;
+  if (email.length > 254 || email.indexOf("@") > 64 || !valid.test(email)) return reply(400);
+  const key = process.env.RESEND_API_KEY;
+  const sender = process.env.QUALA_GUIDE_FROM?.trim();
+  if (!key || !sender || !valid.test(sender.toLowerCase())) return reply(503);
+  const digest = createHmac("sha256",key).update(email).digest("hex");
+  const ip = req.headers.get("x-real-ip") || "unknown";
+  if (!allow("ip:"+ip,20) || !allow("recipient:"+digest,5)) return reply(429);
+  const now = new Date();
+  const id = Math.floor(now.getTime()/900000) + "-" + digest;
+  const file = now.toISOString().slice(0,10)+"/"+id+".json";
+  const src = typeof body.src === "string" && /^[a-z0-9_-]{1,24}$/i.test(body.src) ? body.src : "direct";
+  try {
+    const pdf = await readFile(path.join(process.cwd(),"public/ai-native-engineer/The-five-levels-of-an-AI-native-engineer.pdf"));
+    const entry = await reserve(file,{email,at:now.toISOString(),src,status:"pending"});
+    if (entry.status === "accepted") return reply(200);
+    const res = await fetch("https://api.resend.com/emails", {
+      method:"POST", signal:AbortSignal.timeout(11000),
+      headers:{Authorization:"Bearer "+key,"Content-Type":"application/json","Idempotency-Key":"quala-ai-native/"+id},
+      body:JSON.stringify({from:"Quala <"+sender+">",to:[email],subject,html,text,
+        attachments:[{filename,content:pdf.toString("base64")}],
+        tags:[{name:"resource",value:"quala_ai_native"}]})
+    });
+    const messageId = res.ok ? (await res.json()).id : null;
+    if (!messageId) return reply(502);
+    const saved = await storage(file,"PUT",{...entry,status:"accepted",messageId});
+    if (!saved.ok) console.error("Guide submission accepted but lead status could not be updated");
+    return reply(200);
+  } catch {
+    console.error("Guide request could not be completed");
+    return reply(503);
+  }
+}

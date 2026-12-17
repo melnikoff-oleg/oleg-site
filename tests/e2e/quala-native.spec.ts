@@ -38,3 +38,33 @@ test("Refuse invalid addresses and cross-site form submissions", async ({request
   expect((await request.post(url, {headers:{origin:"https://example.org"},data:{}})).status()).toBe(403);
   expect((await request.post(url, {data:""})).status()).toBe(415);
 });
+
+test("Guide preview precedes the form on phones and the page uses Quala branding", async ({page}) => {
+  await page.goto("/ai-native-engineer");
+  await page.evaluate(() => document.fonts.ready);
+  await expect(page.locator("body")).not.toContainText(/boldane/i);
+  await expect(page.locator('footer a')).toHaveAttribute('href','https://quala.dev/privacy');
+  if (page.viewportSize()!.width <= 780) {
+    const book = await page.locator('.book').boundingBox();
+    const input = await page.locator('#email').boundingBox();
+    expect(book!.y + book!.height).toBeLessThan(Math.min(input!.y, page.viewportSize()!.height));
+  }
+});
+
+test("Setup prompt copies the verified public kit", async ({page, request})=>{
+  await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', {
+    value:{writeText:async (v:string)=>{ document.documentElement.dataset.testCopy=v; }}
+  }));
+  await page.goto("/quala-setup");
+  const prompt = (await (await request.get("/quala-setup/claude-code.txt")).text()).trim();
+  await page.locator('#copy').click();
+  await expect(page.locator('html')).toHaveAttribute("data-test-copy",prompt);
+  await page.locator('#show').click();
+  await expect(page.locator('#prompt pre')).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  const {createHash} = await import("node:crypto");
+  const link = await page.locator('a[download="quala-guide.zip"]').getAttribute('href');
+  expect(prompt).toContain('https://www.oleg.ae'+link);
+  const bytes = await (await request.get(link!)).body();
+  expect(prompt).toContain(createHash('sha256').update(bytes).digest('hex'));
+});
