@@ -47,7 +47,6 @@ export const SITEMAP_ROUTES: SitemapRoute[] = [
   { path: "/instagram-viral-pages", lastModified: "2026-10-29", changeFrequency: "monthly", priority: GUIDE },
   { path: "/claude-opus-5.5-3d", lastModified: "2026-11-01", changeFrequency: "monthly", priority: GUIDE },
   { path: "/claude-3d-shorts", lastModified: "2026-11-18", changeFrequency: "monthly", priority: GUIDE },
-  { path: "/christmas", lastModified: "2026-12-18", changeFrequency: "monthly", priority: GUIDE },
   { path: "/magi-2-prompts", lastModified: "2026-12-03", changeFrequency: "monthly", priority: GUIDE },
   { path: "/insta-system", lastModified: "2026-12-09", changeFrequency: "monthly", priority: GUIDE },
   { path: "/home-designer", lastModified: "2026-12-14", changeFrequency: "monthly", priority: GUIDE },

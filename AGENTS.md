@@ -298,4 +298,4 @@ The unlisted Russian handoff page /quala-setup includes an English Claude Code p
 
 ## Christmas film case study (2026-12-18)
 
-`/christmas` is an English YouTube resource. The 30-day board is a dated sales snapshot with sync pending, never a claim of take-home pay. Keep the 56 prompts in `src/app/christmas/prompts.json` and the plain text download in `public/christmas/` in sync. The bakery couple has aliases. Keep client images, job URLs and originals out of the public files. The calculator uses made-up costs.
+`/christmas` was closed on 2026-12-19 and forwards to `/christmas-playbook`, where the same breakdown goes out as a PDF for a name and an email. The PDF is built in the dantane vault, `projects/christmas_videos_research/guide`.
