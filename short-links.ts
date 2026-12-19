@@ -53,9 +53,9 @@ export const shortLinks: { path: string; to: string }[] = [
   // The Home Designer video with Higgsfield (2026-12-14): the app and its prompt, from the description and the pinned comment.
   { path: "/yt-hd", to: guide("/home-designer", "home-designer-nano-banana-3") },
   { path: "/yt-hc", to: guide("/home-designer", "home-designer-nano-banana-3", "pinned-comment") },
-  // The AI Christmas movies video (2026-12-19): the breakdown with the prompts, from the description and the pinned comment.
-  { path: "/yt-xm", to: guide("/christmas", "ai-christmas-movies") },
-  { path: "/yt-xp", to: guide("/christmas", "ai-christmas-movies", "pinned-comment") },
+  // The AI Christmas movies video (2026-12-19): the playbook PDF sent for an email, from the description and the pinned comment.
+  { path: "/yt-xm", to: guide("/christmas-playbook", "ai-christmas-movies") },
+  { path: "/yt-xp", to: guide("/christmas-playbook", "ai-christmas-movies", "pinned-comment") },
   // Ready for the pinned comment on the Instagram pages video, which still has the plain page link.
   { path: "/yt-ic", to: guide("/instagram-viral-pages", "viral-instagram-pages-higgsfield", "pinned-comment") },
 ];
